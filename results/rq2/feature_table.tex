@@ -1,0 +1,19 @@
+\begin{tabular}{lrrlrrrr}
+\toprule
+Feature (initial-state change) & Fail. & \% & Plan first fails at & Pos. & Rec. & Unrec. & Unk. \\
+\midrule
+remove can\_traverse used by plan & 82 & 20 & navigate 82 & 0.25 & 36 & 46 & 0 \\
+remove visible used by communicate & 72 & 17 & communicate\_soil\_data 37; communicate\_image\_data 24; communicate\_rock\_data 8 & 0.38 & 67 & 3 & 2 \\
+remove at\_soil\_sample used by plan & 64 & 15 & sample\_soil 64 & 0.38 & 0 & 64 & 0 \\
+lower energy below plan need & 64 & 15 & navigate 21; communicate\_image\_data 13; communicate\_soil\_data 8 & 0.59 & 54 & 6 & 4 \\
+remove on\_board used by plan & 49 & 12 & calibrate 49 & 0.1 & 16 & 29 & 4 \\
+remove at\_rock\_sample used by plan & 32 & 8 & sample\_rock 32 & 0.4 & 0 & 32 & 0 \\
+remove equipped\_for\_imaging used by plan & 28 & 7 & calibrate 28 & 0.08 & 13 & 12 & 3 \\
+remove equipped\_for\_soil\_analysis used by plan & 11 & 3 & sample\_soil 11 & 0.17 & 6 & 5 & 0 \\
+remove in\_sun where plan recharges & 7 & 2 & recharge 7 & 0.92 & 7 & 0 & 0 \\
+remove equipped\_for\_rock\_analysis used by plan & 6 & 1 & sample\_rock 6 & 0.42 & 2 & 4 & 0 \\
+remove visible used by navigate & 3 & 1 & navigate 3 & 0.64 & 0 & 3 & 0 \\
+remove calibration\_target used by plan & 1 & 0 & calibrate 1 & 0.07 & 1 & 0 & 0 \\
+remove supports used by plan & 1 & 0 & calibrate 1 & 0.07 & 1 & 0 & 0 \\
+\bottomrule
+\end{tabular}

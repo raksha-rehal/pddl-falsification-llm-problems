@@ -1,0 +1,14 @@
+feature,n_changes,causal_answers,share_of_failures,categories,fail_actions,median_fail_position,recoverable,unrecoverable,unknown,recoverable_pct
+remove can_traverse used by plan,95,82,19.8,blocked_path 82,navigate 82,0.25,36,46,0,44
+remove visible used by communicate,72,72,17.3,communication_loss 66; blocked_path 6,communicate_soil_data 37; communicate_image_data 24; communicate_rock_data 8,0.38,67,3,2,96
+remove at_soil_sample used by plan,64,64,15.4,displaced_object 64,sample_soil 64,0.38,0,64,0,0
+lower energy below plan need,64,64,15.4,power_loss 64,navigate 21; communicate_image_data 13; communicate_soil_data 8,0.59,54,6,4,90
+remove on_board used by plan,49,49,11.8,equipment_fault 49,calibrate 49,0.1,16,29,4,36
+remove at_rock_sample used by plan,32,32,7.7,displaced_object 32,sample_rock 32,0.4,0,32,0,0
+remove equipped_for_imaging used by plan,28,28,6.7,equipment_fault 28,calibrate 28,0.08,13,12,3,52
+remove equipped_for_soil_analysis used by plan,11,11,2.7,equipment_fault 11,sample_soil 11,0.17,6,5,0,55
+remove in_sun where plan recharges,7,7,1.7,power_loss 7,recharge 7,0.92,7,0,0,100
+remove equipped_for_rock_analysis used by plan,6,6,1.4,equipment_fault 6,sample_rock 6,0.42,2,4,0,33
+remove visible used by navigate,3,3,0.7,communication_loss 3,navigate 3,0.64,0,3,0,0
+remove calibration_target used by plan,1,1,0.2,equipment_fault 1,calibrate 1,0.07,1,0,0,100
+remove supports used by plan,2,1,0.2,equipment_fault 1,calibrate 1,0.07,1,0,0,100

@@ -1,0 +1,9 @@
+feature,n_changes,categories
+remove can_traverse not used by plan,36,blocked_path 36
+add at_rock_sample,25,displaced_object 25
+add at_soil_sample,54,displaced_object 54
+remove in_sun not used by plan,6,power_loss 5; displaced_object 1
+"lower energy, still enough",17,power_loss 17
+remove visible not used by plan,18,communication_loss 17; blocked_path 1
+remove equipped_for_soil_analysis not used by plan,1,equipment_fault 1
+remove supports not used by plan,1,equipment_fault 1
