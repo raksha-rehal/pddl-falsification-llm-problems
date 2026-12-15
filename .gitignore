@@ -4,7 +4,7 @@ __pycache__/
 results/generations/_*/
 results/_*.log
 .claude/settings.local.json
-results/rq2/_progress.*
+results/rq2/_progress*
 *.zip
 report/*.aux
 report/*.log

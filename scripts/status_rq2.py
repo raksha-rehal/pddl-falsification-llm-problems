@@ -11,7 +11,7 @@ import sys
 import time
 from pathlib import Path
 
-PROGRESS = Path(__file__).resolve().parent.parent / "results" / "rq2" / "_progress.json"
+PROGRESS_DIR = Path(__file__).resolve().parent.parent / "results" / "rq2"
 BAR = 10
 
 
@@ -37,18 +37,22 @@ def main():
         sys.stdin.read()                      # Claude Code sends session JSON; not needed
     except Exception:
         pass
-    try:
-        s = json.loads(PROGRESS.read_text())
-    except Exception:
-        s = {}
-    if not s or s.get("finished") or not alive(s.get("pid")):
-        print("RQ2 · idle")
-        return
+    lines = []
+    for f in sorted(PROGRESS_DIR.glob("_progress_*.json")):
+        try:
+            s = json.loads(f.read_text())
+        except Exception:
+            continue
+        if not s.get("finished") and alive(s.get("pid")):
+            lines.append(describe(s))
+    print(" | ".join(lines) if lines else "idle")
 
+
+def describe(s) -> str:
     done, total = s.get("done", 0), max(s.get("total", 0), 1)
     bar = "█" * round(BAR * done / total) + "░" * (BAR - round(BAR * done / total))
     task = s.get("step", "RQ2").split(" (")[0]          # "Step 4: recoverability (replanning)" -> "Step 4: recoverability"
-    unit = "runs" if s.get("job_limit") else "items"
+    unit = s.get("unit") or ("runs" if s.get("job_limit") else "items")
 
     now = time.time()
     elapsed = now - s.get("started", now)
@@ -62,7 +66,7 @@ def main():
         eta = fmt(e)
     else:
         eta = f"≤{fmt(s['deadline'] - now)}" if s.get("deadline") else "…"
-    print(f"RQ2 ▶ {task} · {done}/{total} {unit} {bar} · ETA {eta}")
+    return f"▶ {task} · {done}/{total} {unit} {bar} · ETA {eta}"
 
 
 if __name__ == "__main__":

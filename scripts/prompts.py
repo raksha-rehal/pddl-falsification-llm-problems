@@ -90,22 +90,43 @@ Nominal plan:
 ```"""
 
 
-def _task_block(problem_text: str, plan_text: str) -> str:
+# ---- Plan-hidden ablation -----------------------------------------------------------------------
+# The same prompt without the nominal plan: it measures how much seeing the plan helps the LLM.
+# Only the two sentences that mention the plan change; everything else is identical.
+INSTRUCTIONS_NO_PLAN = INSTRUCTIONS.replace(
+    "Below are a PDDL domain for planetary rovers, a nominal problem file, and a nominal plan that is "
+    "valid for the nominal problem.",
+    "Below are a PDDL domain for planetary rovers and a nominal problem file. A nominal plan that "
+    "solves the nominal problem exists, but it is not shown.").replace(
+    "4. The nominal plan must no longer work on the perturbed problem, and it should first break at "
+    "an action that is affected by the anomaly.",
+    "4. A plan that solves the nominal problem must no longer work on the perturbed problem, and it "
+    "should first break at an action that is affected by the anomaly.")
+assert INSTRUCTIONS_NO_PLAN.count("not shown") == 1 and "4. A plan that solves" in INSTRUCTIONS_NO_PLAN
+
+TASK_NO_PLAN = TASK.split("\n\nNominal plan:")[0]
+
+
+def _task_block(problem_text: str, plan_text: str, show_plan: bool = True) -> str:
+    if not show_plan:
+        return TASK_NO_PLAN.format(domain=DOMAIN_TEXT.strip(), problem=problem_text.strip())
     return TASK.format(domain=DOMAIN_TEXT.strip(), problem=problem_text.strip(), plan=plan_text.strip())
 
 
-def build_messages(problem_text: str, plan_text: str, category: str, variant: str) -> list:
-    """Chat messages for one generation request. variant is 'zero_shot' or 'few_shot'."""
-    instr = INSTRUCTIONS.format(category=CATEGORIES[category])
+def build_messages(problem_text: str, plan_text: str, category: str, variant: str,
+                   show_plan: bool = True) -> list:
+    """Chat messages for one generation request. variant is 'zero_shot' or 'few_shot'.
+    show_plan=False is the plan-hidden ablation (no plan in the prompt or in the few-shot example)."""
+    instr = (INSTRUCTIONS if show_plan else INSTRUCTIONS_NO_PLAN).format(category=CATEGORIES[category])
     msgs = [{"role": "system", "content": SYSTEM}]
     if variant == "few_shot":
         ex_problem = (DATA / "rovers-numeric" / "instance-12.pddl").read_text()
         ex_plan = (DATA / "fewshot" / "instance-12.plan").read_text()
         ex_answer = (f"CHANGE: {FEWSHOT_CHANGES[category]}\n```pddl\n"
                      f"{(DATA / 'fewshot' / f'{category}.pddl').read_text().strip()}\n```")
-        msgs += [{"role": "user", "content": instr + "\n\n" + _task_block(ex_problem, ex_plan)},
+        msgs += [{"role": "user", "content": instr + "\n\n" + _task_block(ex_problem, ex_plan, show_plan)},
                  {"role": "assistant", "content": ex_answer}]
     elif variant != "zero_shot":
         raise ValueError(variant)
-    msgs.append({"role": "user", "content": instr + "\n\n" + _task_block(problem_text, plan_text)})
+    msgs.append({"role": "user", "content": instr + "\n\n" + _task_block(problem_text, plan_text, show_plan)})
     return msgs

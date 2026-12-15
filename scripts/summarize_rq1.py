@@ -94,7 +94,15 @@ def main():
 
     # ---- LaTeX ------------------------------------------------------------------------
     def mode(run):
-        return run.split("_", 1)[-1].replace("nothinking", "Thinking off").replace("thinking", "Thinking on")
+        """'qwen3.8-27b_thinking_noplan' -> 'Thinking on, plan hidden'. Run names are
+        <model>_<thinking|nothinking>[_noplan]; the model name is added when there are several."""
+        parts = run.split("_")
+        label = "Thinking off" if "nothinking" in parts else "Thinking on"
+        if "noplan" in parts:
+            label += ", plan hidden"
+        if len({r.split("_")[0] for r in runs}) > 1:
+            label = f"{parts[0]}, {label}"
+        return label
 
     def var_name(v):
         return {"zero_shot": "Zero-shot", "few_shot": "Few-shot", "all": "Both"}[v]
@@ -124,10 +132,10 @@ def main():
     (OUT / "category_table.tex").write_text("\n".join(tex) + "\n")
 
     # ---- console ----------------------------------------------------------------------
-    print(f"{'run':26s} {'variant':10s} {'n':>4s} {'valid':>6s} {'unchg':>6s} {'fails':>6s} {'agree':>6s} "
+    print(f"{'run':34s} {'variant':10s} {'n':>4s} {'valid':>6s} {'unchg':>6s} {'fails':>6s} {'agree':>6s} "
           f"{'non-trivial [95% CI]':>22s} {'tok':>6s} {'sec':>5s} {'div':>5s}")
     for r in main_rows:
-        print(f"{r['run']:26s} {r['variant']:10s} {r['n']:4d} {r['valid_perturbation']:5.0f}% {r['unchanged_file']:5.0f}% "
+        print(f"{r['run']:34s} {r['variant']:10s} {r['n']:4d} {r['valid_perturbation']:5.0f}% {r['unchanged_file']:5.0f}% "
               f"{r['plan_fails']:5.0f}% {r['category_agree']:5.0f}% "
               f"{r['nontrivial_failure']:7.0f}% [{r['ci_lo']:.0f}-{r['ci_hi']:.0f}]{'':6s} "
               f"{r['median_tokens']:6d} {r['median_seconds']:5d} {r['diversity_of_3']:5.2f}")
