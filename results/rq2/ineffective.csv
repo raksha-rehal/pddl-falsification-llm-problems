@@ -1,9 +1,17 @@
 feature,n_changes,categories
-remove can_traverse not used by plan,36,blocked_path 36
-add at_rock_sample,25,displaced_object 25
-add at_soil_sample,54,displaced_object 54
-remove in_sun not used by plan,6,power_loss 5; displaced_object 1
-"lower energy, still enough",17,power_loss 17
-remove visible not used by plan,18,communication_loss 17; blocked_path 1
-remove equipped_for_soil_analysis not used by plan,1,equipment_fault 1
-remove supports not used by plan,1,equipment_fault 1
+remove visible not used by plan,58,communication_loss 56; blocked_path 2
+add at_rock_sample,104,displaced_object 104
+add at_soil_sample,139,displaced_object 139
+remove can_traverse not used by plan,121,blocked_path 121
+remove in_sun not used by plan,22,power_loss 21; displaced_object 1
+"lower energy, still enough",29,power_loss 29
+remove equipped_for_soil_analysis not used by plan,3,equipment_fault 3
+remove supports not used by plan,4,equipment_fault 4
+remove equipped_for_imaging not used by plan,3,equipment_fault 3
+remove at_rock_sample not used by plan,1,displaced_object 1
+add in_sun,1,power_loss 1
+remove on_board not used by plan,2,equipment_fault 2
+remove calibration_target not used by plan,1,equipment_fault 1
+remove at_soil_sample not used by plan,2,displaced_object 2
+remove equipped_for_rock_analysis not used by plan,1,equipment_fault 1
+add calibration_target,1,equipment_fault 1
