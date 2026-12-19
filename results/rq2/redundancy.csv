@@ -1,0 +1,7 @@
+resource,spare_exists,recoverable,unrecoverable,unknown,distinct_changes
+camera: another covers its modes,False,0,61,0,4
+camera: another covers its modes,True,75,0,9,9
+equipment: another rover has it,False,0,74,0,10
+equipment: another rover has it,True,101,21,15,24
+link: another waypoint sees lander,True,234,0,23,26
+path: same rover has a detour,False,92,155,12,33

@@ -2,7 +2,7 @@
 
 Reads results/generations/<run>/scored.csv for every run (pilot runs starting with "_" skipped).
 All rates use eligible (instance, category) pairs only (see ELIGIBLE_ACTIONS in score.py) and
-come with 95% Wilson intervals.
+come with 95% Wilson intervals. The few-shot source, instance 12, is left out (HELD_OUT).
 
 Tables:
   main_table    one row per (run, variant): validity, unchanged-file answers, plan-failure rate,
@@ -17,6 +17,7 @@ import statistics as st
 from collections import defaultdict
 from pathlib import Path
 
+from pddl_utils import HELD_OUT
 from score import wilson
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -30,7 +31,7 @@ def load():
     runs = {}
     for d in sorted(GEN.glob("*")):
         if d.is_dir() and not d.name.startswith("_") and (d / "scored.csv").exists():
-            runs[d.name] = list(csv.DictReader(open(d / "scored.csv")))
+            runs[d.name] = [r for r in csv.DictReader(open(d / "scored.csv")) if r["instance"] != HELD_OUT]
     return runs
 
 

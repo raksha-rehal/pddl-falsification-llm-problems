@@ -1,0 +1,3135 @@
+instance,category,changed,nontrivial,fail_step
+instance-1,displaced_object,(at_rock_sample waypoint1),False,
+instance-1,displaced_object,(at_rock_sample waypoint1),False,
+instance-1,displaced_object,(at_rock_sample waypoint1),False,
+instance-1,displaced_object,(at_rock_sample waypoint2),False,
+instance-1,displaced_object,(at_rock_sample waypoint2),False,
+instance-1,displaced_object,(at_rock_sample waypoint2),False,
+instance-1,displaced_object,(at_rock_sample waypoint3),True,4
+instance-1,displaced_object,(at_rock_sample waypoint3),True,4
+instance-1,displaced_object,(at_rock_sample waypoint3),True,4
+instance-1,displaced_object,(at_soil_sample waypoint0),False,
+instance-1,displaced_object,(at_soil_sample waypoint0),False,
+instance-1,displaced_object,(at_soil_sample waypoint0),False,
+instance-1,displaced_object,(at_soil_sample waypoint2),True,9
+instance-1,displaced_object,(at_soil_sample waypoint2),True,9
+instance-1,displaced_object,(at_soil_sample waypoint2),True,9
+instance-1,displaced_object,(at_soil_sample waypoint3),False,
+instance-1,displaced_object,(at_soil_sample waypoint3),False,
+instance-1,displaced_object,(at_soil_sample waypoint3),False,
+instance-1,blocked_path,(can_traverse rover0 waypoint0 waypoint3),False,
+instance-1,blocked_path,(can_traverse rover0 waypoint1 waypoint2),True,8
+instance-1,blocked_path,(can_traverse rover0 waypoint1 waypoint3),False,
+instance-1,blocked_path,(can_traverse rover0 waypoint2 waypoint1),False,
+instance-1,blocked_path,(can_traverse rover0 waypoint3 waypoint0),False,
+instance-1,blocked_path,(can_traverse rover0 waypoint3 waypoint1),True,7
+instance-1,power_loss,(energy rover0),True,1
+instance-1,power_loss,(energy rover0),True,1
+instance-1,power_loss,(energy rover0),True,2
+instance-1,power_loss,(energy rover0),True,3
+instance-1,power_loss,(energy rover0),True,3
+instance-1,power_loss,(energy rover0),True,3
+instance-1,power_loss,(energy rover0),True,3
+instance-1,power_loss,(energy rover0),True,3
+instance-1,power_loss,(energy rover0),True,3
+instance-1,power_loss,(energy rover0),True,4
+instance-1,power_loss,(energy rover0),True,4
+instance-1,power_loss,(energy rover0),True,4
+instance-1,power_loss,(energy rover0),True,4
+instance-1,power_loss,(energy rover0),True,4
+instance-1,power_loss,(energy rover0),True,6
+instance-1,power_loss,(energy rover0),True,6
+instance-1,power_loss,(energy rover0),True,6
+instance-1,power_loss,(energy rover0),True,6
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,7
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,8
+instance-1,power_loss,(energy rover0),True,9
+instance-1,power_loss,(energy rover0),True,9
+instance-1,power_loss,(energy rover0),True,9
+instance-1,power_loss,(energy rover0),True,10
+instance-1,power_loss,(energy rover0),True,10
+instance-1,power_loss,(energy rover0),True,10
+instance-1,power_loss,(energy rover0),True,10
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(energy rover0),False,
+instance-1,power_loss,(in_sun waypoint0),False,
+instance-1,communication_loss,(visible waypoint1 waypoint0),False,
+instance-1,communication_loss,(visible waypoint2 waypoint0),True,10
+instance-1,communication_loss,(visible waypoint3 waypoint0),True,3
+instance-1,equipment_fault,(calibration_target camera0 objective1),True,1
+instance-1,equipment_fault,(equipped_for_imaging rover0),True,1
+instance-1,equipment_fault,(equipped_for_rock_analysis rover0),True,4
+instance-1,equipment_fault,(equipped_for_soil_analysis rover0),True,9
+instance-1,equipment_fault,(on_board camera0 rover0),True,1
+instance-1,equipment_fault,(supports camera0 colour),False,
+instance-1,equipment_fault,(supports camera0 high_res),True,2
+instance-2,displaced_object,(at_rock_sample waypoint0),True,6
+instance-2,displaced_object,(at_rock_sample waypoint0),True,6
+instance-2,displaced_object,(at_rock_sample waypoint0),True,6
+instance-2,displaced_object,(at_soil_sample waypoint0),True,4
+instance-2,displaced_object,(at_soil_sample waypoint0),True,4
+instance-2,displaced_object,(at_soil_sample waypoint0),True,4
+instance-2,power_loss,(energy rover0),True,1
+instance-2,power_loss,(energy rover0),True,1
+instance-2,power_loss,(energy rover0),True,2
+instance-2,power_loss,(energy rover0),True,3
+instance-2,power_loss,(energy rover0),True,3
+instance-2,power_loss,(energy rover0),True,3
+instance-2,power_loss,(energy rover0),True,3
+instance-2,power_loss,(energy rover0),True,3
+instance-2,power_loss,(energy rover0),True,3
+instance-2,power_loss,(energy rover0),True,4
+instance-2,power_loss,(energy rover0),True,4
+instance-2,power_loss,(energy rover0),True,4
+instance-2,power_loss,(energy rover0),True,6
+instance-2,power_loss,(energy rover0),True,6
+instance-2,power_loss,(energy rover0),True,6
+instance-2,power_loss,(energy rover0),True,6
+instance-2,power_loss,(energy rover0),True,6
+instance-2,power_loss,(energy rover0),True,7
+instance-2,power_loss,(energy rover0),True,7
+instance-2,power_loss,(energy rover0),True,7
+instance-2,power_loss,(energy rover0),True,7
+instance-2,power_loss,(energy rover0),True,8
+instance-2,power_loss,(energy rover0),True,8
+instance-2,power_loss,(energy rover0),True,8
+instance-2,power_loss,(energy rover0),True,8
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(energy rover0),False,
+instance-2,power_loss,(in_sun waypoint1),False,
+instance-2,power_loss,(in_sun waypoint3),False,
+instance-2,communication_loss,(visible waypoint0 waypoint1),True,3
+instance-2,communication_loss,(visible waypoint2 waypoint1),False,
+instance-2,communication_loss,(visible waypoint3 waypoint1),False,
+instance-2,equipment_fault,(calibration_target camera0 objective0),True,1
+instance-2,equipment_fault,(calibration_target camera1 objective1),False,
+instance-2,equipment_fault,(equipped_for_imaging rover0),True,1
+instance-2,equipment_fault,(equipped_for_rock_analysis rover0),True,6
+instance-2,equipment_fault,(equipped_for_soil_analysis rover0),True,4
+instance-2,equipment_fault,(on_board camera0 rover0),True,1
+instance-2,equipment_fault,(on_board camera1 rover0),False,
+instance-2,equipment_fault,(supports camera0 colour),False,
+instance-2,equipment_fault,(supports camera0 high_res),False,
+instance-2,equipment_fault,(supports camera0 low_res),True,2
+instance-2,equipment_fault,(supports camera1 high_res),False,
+instance-3,displaced_object,(at_rock_sample waypoint0),True,4
+instance-3,displaced_object,(at_rock_sample waypoint0),True,4
+instance-3,displaced_object,(at_rock_sample waypoint0),True,4
+instance-3,displaced_object,(at_rock_sample waypoint1),False,
+instance-3,displaced_object,(at_rock_sample waypoint1),False,
+instance-3,displaced_object,(at_rock_sample waypoint1),False,
+instance-3,displaced_object,(at_rock_sample waypoint2),False,
+instance-3,displaced_object,(at_rock_sample waypoint2),False,
+instance-3,displaced_object,(at_rock_sample waypoint2),False,
+instance-3,displaced_object,(at_soil_sample waypoint2),True,8
+instance-3,displaced_object,(at_soil_sample waypoint2),True,8
+instance-3,displaced_object,(at_soil_sample waypoint2),True,8
+instance-3,blocked_path,(can_traverse rover0 waypoint0 waypoint1),False,
+instance-3,blocked_path,(can_traverse rover0 waypoint1 waypoint0),False,
+instance-3,blocked_path,(can_traverse rover0 waypoint1 waypoint3),False,
+instance-3,blocked_path,(can_traverse rover0 waypoint3 waypoint1),False,
+instance-3,blocked_path,(can_traverse rover1 waypoint0 waypoint1),False,
+instance-3,blocked_path,(can_traverse rover1 waypoint0 waypoint3),True,5
+instance-3,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-3,blocked_path,(can_traverse rover1 waypoint2 waypoint3),False,
+instance-3,blocked_path,(can_traverse rover1 waypoint3 waypoint0),True,1
+instance-3,blocked_path,(can_traverse rover1 waypoint3 waypoint2),True,7
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover0),False,
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,1
+instance-3,power_loss,(energy rover1),True,2
+instance-3,power_loss,(energy rover1),True,2
+instance-3,power_loss,(energy rover1),True,3
+instance-3,power_loss,(energy rover1),True,4
+instance-3,power_loss,(energy rover1),True,4
+instance-3,power_loss,(energy rover1),True,4
+instance-3,power_loss,(energy rover1),True,4
+instance-3,power_loss,(energy rover1),True,4
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,5
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,7
+instance-3,power_loss,(energy rover1),True,8
+instance-3,power_loss,(energy rover1),True,8
+instance-3,power_loss,(energy rover1),True,8
+instance-3,power_loss,(energy rover1),True,9
+instance-3,power_loss,(energy rover1),True,9
+instance-3,power_loss,(energy rover1),True,9
+instance-3,power_loss,(energy rover1),True,9
+instance-3,power_loss,(energy rover1),True,10
+instance-3,power_loss,(energy rover1),True,10
+instance-3,power_loss,(energy rover1),True,10
+instance-3,power_loss,(energy rover1),True,10
+instance-3,power_loss,(energy rover1),True,11
+instance-3,power_loss,(energy rover1),True,11
+instance-3,power_loss,(energy rover1),True,11
+instance-3,power_loss,(energy rover1),True,11
+instance-3,power_loss,(energy rover1),True,11
+instance-3,power_loss,(energy rover1),True,11
+instance-3,power_loss,(energy rover1),False,
+instance-3,power_loss,(in_sun waypoint0),False,
+instance-3,power_loss,(in_sun waypoint1),False,
+instance-3,communication_loss,(visible waypoint1 waypoint0),False,
+instance-3,communication_loss,(visible waypoint2 waypoint0),True,9
+instance-3,communication_loss,(visible waypoint3 waypoint0),False,1
+instance-3,equipment_fault,(calibration_target camera0 objective1),False,
+instance-3,equipment_fault,(calibration_target camera1 objective0),True,2
+instance-3,equipment_fault,(equipped_for_imaging rover0),False,
+instance-3,equipment_fault,(equipped_for_imaging rover1),True,2
+instance-3,equipment_fault,(equipped_for_rock_analysis rover0),False,
+instance-3,equipment_fault,(equipped_for_rock_analysis rover1),True,4
+instance-3,equipment_fault,(equipped_for_soil_analysis rover0),False,
+instance-3,equipment_fault,(equipped_for_soil_analysis rover1),True,8
+instance-3,equipment_fault,(on_board camera0 rover0),False,
+instance-3,equipment_fault,(on_board camera1 rover1),True,2
+instance-3,equipment_fault,(supports camera0 low_res),False,
+instance-3,equipment_fault,(supports camera1 colour),True,3
+instance-3,equipment_fault,(supports camera1 high_res),False,
+instance-3,equipment_fault,(supports camera1 low_res),False,
+instance-4,displaced_object,(at_rock_sample waypoint1),True,4
+instance-4,displaced_object,(at_rock_sample waypoint1),True,4
+instance-4,displaced_object,(at_rock_sample waypoint1),True,4
+instance-4,displaced_object,(at_rock_sample waypoint3),False,
+instance-4,displaced_object,(at_rock_sample waypoint3),False,
+instance-4,displaced_object,(at_rock_sample waypoint3),False,
+instance-4,displaced_object,(at_soil_sample waypoint2),False,
+instance-4,displaced_object,(at_soil_sample waypoint2),False,
+instance-4,displaced_object,(at_soil_sample waypoint2),False,
+instance-4,displaced_object,(at_soil_sample waypoint3),True,3
+instance-4,displaced_object,(at_soil_sample waypoint3),True,3
+instance-4,displaced_object,(at_soil_sample waypoint3),True,3
+instance-4,blocked_path,(can_traverse rover0 waypoint1 waypoint3),False,
+instance-4,blocked_path,(can_traverse rover0 waypoint3 waypoint1),False,
+instance-4,blocked_path,(can_traverse rover1 waypoint0 waypoint1),False,
+instance-4,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-4,blocked_path,(can_traverse rover1 waypoint1 waypoint2),False,
+instance-4,blocked_path,(can_traverse rover1 waypoint2 waypoint1),True,2
+instance-4,blocked_path,(can_traverse rover1 waypoint2 waypoint3),False,
+instance-4,blocked_path,(can_traverse rover1 waypoint3 waypoint2),False,
+instance-4,power_loss,(energy rover0),True,3
+instance-4,power_loss,(energy rover0),True,3
+instance-4,power_loss,(energy rover0),True,3
+instance-4,power_loss,(energy rover0),True,6
+instance-4,power_loss,(energy rover0),True,6
+instance-4,power_loss,(energy rover0),True,6
+instance-4,power_loss,(energy rover0),True,6
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover0),False,
+instance-4,power_loss,(energy rover1),True,1
+instance-4,power_loss,(energy rover1),True,1
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,2
+instance-4,power_loss,(energy rover1),True,4
+instance-4,power_loss,(energy rover1),True,4
+instance-4,power_loss,(energy rover1),True,4
+instance-4,power_loss,(energy rover1),True,4
+instance-4,power_loss,(energy rover1),True,4
+instance-4,power_loss,(energy rover1),True,5
+instance-4,power_loss,(energy rover1),True,7
+instance-4,power_loss,(energy rover1),True,7
+instance-4,power_loss,(energy rover1),True,7
+instance-4,power_loss,(energy rover1),True,7
+instance-4,power_loss,(energy rover1),True,8
+instance-4,power_loss,(energy rover1),True,8
+instance-4,power_loss,(energy rover1),True,8
+instance-4,power_loss,(energy rover1),True,8
+instance-4,power_loss,(energy rover1),True,8
+instance-4,power_loss,(energy rover1),True,8
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(energy rover1),False,
+instance-4,power_loss,(in_sun waypoint1),False,
+instance-4,power_loss,(in_sun waypoint2),False,
+instance-4,communication_loss,(visible waypoint1 waypoint2),True,7
+instance-4,communication_loss,(visible waypoint3 waypoint2),True,6
+instance-4,equipment_fault,(calibration_target camera0 objective0),True,1
+instance-4,equipment_fault,(calibration_target camera1 objective0),False,
+instance-4,equipment_fault,(calibration_target camera2 objective1),False,
+instance-4,equipment_fault,(equipped_for_imaging rover0),False,
+instance-4,equipment_fault,(equipped_for_imaging rover1),True,1
+instance-4,equipment_fault,(equipped_for_rock_analysis rover1),True,4
+instance-4,equipment_fault,(equipped_for_soil_analysis rover0),True,3
+instance-4,equipment_fault,(equipped_for_soil_analysis rover1),False,
+instance-4,equipment_fault,(on_board camera0 rover1),True,1
+instance-4,equipment_fault,(on_board camera1 rover0),False,
+instance-4,equipment_fault,(on_board camera2 rover0),False,
+instance-4,equipment_fault,(supports camera0 colour),False,
+instance-4,equipment_fault,(supports camera0 high_res),True,5
+instance-4,equipment_fault,(supports camera1 colour),False,
+instance-4,equipment_fault,(supports camera1 low_res),False,
+instance-4,equipment_fault,(supports camera2 low_res),False,
+instance-5,displaced_object,(at_rock_sample waypoint0),True,13
+instance-5,displaced_object,(at_rock_sample waypoint0),True,13
+instance-5,displaced_object,(at_rock_sample waypoint0),True,13
+instance-5,displaced_object,(at_rock_sample waypoint1),True,10
+instance-5,displaced_object,(at_rock_sample waypoint1),True,10
+instance-5,displaced_object,(at_rock_sample waypoint1),True,10
+instance-5,displaced_object,(at_soil_sample waypoint1),True,4
+instance-5,displaced_object,(at_soil_sample waypoint1),True,4
+instance-5,displaced_object,(at_soil_sample waypoint1),True,4
+instance-5,displaced_object,(at_soil_sample waypoint2),True,7
+instance-5,displaced_object,(at_soil_sample waypoint2),True,7
+instance-5,displaced_object,(at_soil_sample waypoint2),True,7
+instance-5,displaced_object,(at_soil_sample waypoint3),False,
+instance-5,displaced_object,(at_soil_sample waypoint3),False,
+instance-5,displaced_object,(at_soil_sample waypoint3),False,
+instance-5,blocked_path,(can_traverse rover0 waypoint0 waypoint1),True,1
+instance-5,blocked_path,(can_traverse rover0 waypoint0 waypoint3),False,
+instance-5,blocked_path,(can_traverse rover0 waypoint1 waypoint0),True,12
+instance-5,blocked_path,(can_traverse rover0 waypoint3 waypoint0),False,
+instance-5,blocked_path,(can_traverse rover1 waypoint0 waypoint1),True,3
+instance-5,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-5,blocked_path,(can_traverse rover1 waypoint1 waypoint2),True,6
+instance-5,blocked_path,(can_traverse rover1 waypoint1 waypoint3),False,
+instance-5,blocked_path,(can_traverse rover1 waypoint2 waypoint1),False,
+instance-5,blocked_path,(can_traverse rover1 waypoint3 waypoint1),False,
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,1
+instance-5,power_loss,(energy rover0),True,2
+instance-5,power_loss,(energy rover0),True,2
+instance-5,power_loss,(energy rover0),True,10
+instance-5,power_loss,(energy rover0),True,10
+instance-5,power_loss,(energy rover0),True,10
+instance-5,power_loss,(energy rover0),True,10
+instance-5,power_loss,(energy rover0),True,10
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,12
+instance-5,power_loss,(energy rover0),True,13
+instance-5,power_loss,(energy rover0),True,13
+instance-5,power_loss,(energy rover0),True,13
+instance-5,power_loss,(energy rover0),True,13
+instance-5,power_loss,(energy rover0),True,13
+instance-5,power_loss,(energy rover0),True,14
+instance-5,power_loss,(energy rover0),True,14
+instance-5,power_loss,(energy rover0),True,14
+instance-5,power_loss,(energy rover0),True,14
+instance-5,power_loss,(energy rover0),True,15
+instance-5,power_loss,(energy rover0),True,15
+instance-5,power_loss,(energy rover0),True,15
+instance-5,power_loss,(energy rover0),True,15
+instance-5,power_loss,(energy rover0),True,16
+instance-5,power_loss,(energy rover0),True,17
+instance-5,power_loss,(energy rover0),True,17
+instance-5,power_loss,(energy rover0),True,18
+instance-5,power_loss,(energy rover0),True,19
+instance-5,power_loss,(energy rover0),True,19
+instance-5,power_loss,(energy rover0),True,20
+instance-5,power_loss,(energy rover0),True,21
+instance-5,power_loss,(energy rover0),True,21
+instance-5,power_loss,(energy rover0),True,21
+instance-5,power_loss,(energy rover0),True,21
+instance-5,power_loss,(energy rover0),True,21
+instance-5,power_loss,(energy rover0),True,21
+instance-5,power_loss,(energy rover0),False,
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,3
+instance-5,power_loss,(energy rover1),True,4
+instance-5,power_loss,(energy rover1),True,4
+instance-5,power_loss,(energy rover1),True,4
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,6
+instance-5,power_loss,(energy rover1),True,7
+instance-5,power_loss,(energy rover1),True,7
+instance-5,power_loss,(energy rover1),True,7
+instance-5,power_loss,(energy rover1),True,8
+instance-5,power_loss,(energy rover1),True,8
+instance-5,power_loss,(energy rover1),True,8
+instance-5,power_loss,(energy rover1),True,8
+instance-5,power_loss,(energy rover1),True,9
+instance-5,power_loss,(energy rover1),True,9
+instance-5,power_loss,(energy rover1),True,9
+instance-5,power_loss,(energy rover1),True,9
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(energy rover1),False,
+instance-5,power_loss,(in_sun waypoint0),True,22
+instance-5,communication_loss,(visible waypoint0 waypoint3),True,14
+instance-5,communication_loss,(visible waypoint1 waypoint3),False,
+instance-5,communication_loss,(visible waypoint2 waypoint3),True,8
+instance-5,equipment_fault,(calibration_target camera0 objective1),False,
+instance-5,equipment_fault,(calibration_target camera1 objective1),False,
+instance-5,equipment_fault,(calibration_target camera2 objective1),True,2
+instance-5,equipment_fault,(equipped_for_imaging rover0),True,2
+instance-5,equipment_fault,(equipped_for_imaging rover1),False,
+instance-5,equipment_fault,(equipped_for_rock_analysis rover0),True,10
+instance-5,equipment_fault,(equipped_for_soil_analysis rover1),True,4
+instance-5,equipment_fault,(on_board camera0 rover1),False,
+instance-5,equipment_fault,(on_board camera1 rover1),False,
+instance-5,equipment_fault,(on_board camera2 rover0),True,2
+instance-5,equipment_fault,(supports camera0 high_res),False,
+instance-5,equipment_fault,(supports camera0 low_res),False,
+instance-5,equipment_fault,(supports camera1 colour),False,
+instance-5,equipment_fault,(supports camera1 high_res),False,
+instance-5,equipment_fault,(supports camera2 colour),True,20
+instance-5,equipment_fault,(supports camera2 high_res),True,16
+instance-5,equipment_fault,(supports camera2 low_res),False,
+instance-7,displaced_object,(at_rock_sample waypoint2),True,12
+instance-7,displaced_object,(at_rock_sample waypoint2),True,12
+instance-7,displaced_object,(at_rock_sample waypoint2),True,12
+instance-7,displaced_object,(at_rock_sample waypoint2),True,12
+instance-7,displaced_object,(at_rock_sample waypoint2),True,12
+instance-7,displaced_object,(at_rock_sample waypoint3),True,6
+instance-7,displaced_object,(at_rock_sample waypoint3),True,6
+instance-7,displaced_object,(at_rock_sample waypoint3),True,6
+instance-7,displaced_object,(at_rock_sample waypoint3),True,6
+instance-7,displaced_object,(at_rock_sample waypoint3),True,6
+instance-7,displaced_object,(at_rock_sample waypoint4),True,9
+instance-7,displaced_object,(at_rock_sample waypoint4),True,9
+instance-7,displaced_object,(at_rock_sample waypoint4),True,9
+instance-7,displaced_object,(at_rock_sample waypoint4),True,9
+instance-7,displaced_object,(at_rock_sample waypoint4),True,9
+instance-7,displaced_object,(at_rock_sample waypoint5),False,
+instance-7,displaced_object,(at_rock_sample waypoint5),False,
+instance-7,displaced_object,(at_rock_sample waypoint5),False,
+instance-7,displaced_object,(at_rock_sample waypoint5),False,
+instance-7,displaced_object,(at_rock_sample waypoint5),False,
+instance-7,displaced_object,(at_soil_sample waypoint1),True,16
+instance-7,displaced_object,(at_soil_sample waypoint1),True,16
+instance-7,displaced_object,(at_soil_sample waypoint1),True,16
+instance-7,displaced_object,(at_soil_sample waypoint1),True,16
+instance-7,displaced_object,(at_soil_sample waypoint1),True,16
+instance-7,displaced_object,(at_soil_sample waypoint4),True,2
+instance-7,displaced_object,(at_soil_sample waypoint4),True,2
+instance-7,displaced_object,(at_soil_sample waypoint4),True,2
+instance-7,displaced_object,(at_soil_sample waypoint4),True,2
+instance-7,displaced_object,(at_soil_sample waypoint4),True,2
+instance-7,blocked_path,(can_traverse rover0 waypoint0 waypoint2),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint0 waypoint4),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint1 waypoint2),True,17
+instance-7,blocked_path,(can_traverse rover0 waypoint2 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint2 waypoint1),True,15
+instance-7,blocked_path,(can_traverse rover0 waypoint2 waypoint3),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint2 waypoint5),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint3 waypoint2),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint4 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover0 waypoint5 waypoint2),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint0 waypoint1),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint0 waypoint3),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint0 waypoint5),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint2 waypoint3),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint3 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint3 waypoint2),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint3 waypoint4),True,8
+instance-7,blocked_path,(can_traverse rover1 waypoint4 waypoint3),False,
+instance-7,blocked_path,(can_traverse rover1 waypoint5 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint0 waypoint1),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint0 waypoint3),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint0 waypoint4),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint1 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint2 waypoint5),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint3 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint4 waypoint0),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint4 waypoint5),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint5 waypoint2),False,
+instance-7,blocked_path,(can_traverse rover2 waypoint5 waypoint4),False,
+instance-7,power_loss,(energy rover0),True,1
+instance-7,power_loss,(energy rover0),True,1
+instance-7,power_loss,(energy rover0),True,3
+instance-7,power_loss,(energy rover0),True,5
+instance-7,power_loss,(energy rover0),True,5
+instance-7,power_loss,(energy rover0),True,5
+instance-7,power_loss,(energy rover0),True,5
+instance-7,power_loss,(energy rover0),True,5
+instance-7,power_loss,(energy rover0),True,5
+instance-7,power_loss,(energy rover0),True,12
+instance-7,power_loss,(energy rover0),True,12
+instance-7,power_loss,(energy rover0),True,12
+instance-7,power_loss,(energy rover0),True,12
+instance-7,power_loss,(energy rover0),True,12
+instance-7,power_loss,(energy rover0),True,14
+instance-7,power_loss,(energy rover0),True,14
+instance-7,power_loss,(energy rover0),True,14
+instance-7,power_loss,(energy rover0),True,14
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,15
+instance-7,power_loss,(energy rover0),True,16
+instance-7,power_loss,(energy rover0),True,16
+instance-7,power_loss,(energy rover0),True,16
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,17
+instance-7,power_loss,(energy rover0),True,18
+instance-7,power_loss,(energy rover0),True,18
+instance-7,power_loss,(energy rover0),True,18
+instance-7,power_loss,(energy rover0),True,18
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover0),False,
+instance-7,power_loss,(energy rover1),True,6
+instance-7,power_loss,(energy rover1),True,6
+instance-7,power_loss,(energy rover1),True,6
+instance-7,power_loss,(energy rover1),True,6
+instance-7,power_loss,(energy rover1),True,6
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,8
+instance-7,power_loss,(energy rover1),True,9
+instance-7,power_loss,(energy rover1),True,9
+instance-7,power_loss,(energy rover1),True,9
+instance-7,power_loss,(energy rover1),True,9
+instance-7,power_loss,(energy rover1),True,9
+instance-7,power_loss,(energy rover1),True,10
+instance-7,power_loss,(energy rover1),True,10
+instance-7,power_loss,(energy rover1),True,10
+instance-7,power_loss,(energy rover1),True,10
+instance-7,power_loss,(energy rover1),True,11
+instance-7,power_loss,(energy rover1),True,11
+instance-7,power_loss,(energy rover1),True,11
+instance-7,power_loss,(energy rover1),True,11
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover1),False,
+instance-7,power_loss,(energy rover2),True,2
+instance-7,power_loss,(energy rover2),True,2
+instance-7,power_loss,(energy rover2),True,2
+instance-7,power_loss,(energy rover2),True,4
+instance-7,power_loss,(energy rover2),True,4
+instance-7,power_loss,(energy rover2),True,4
+instance-7,power_loss,(energy rover2),True,4
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(energy rover2),False,
+instance-7,power_loss,(in_sun waypoint2),False,
+instance-7,communication_loss,(visible waypoint0 waypoint3),False,
+instance-7,communication_loss,(visible waypoint2 waypoint3),True,5
+instance-7,communication_loss,(visible waypoint4 waypoint3),True,4
+instance-7,equipment_fault,(calibration_target camera0 objective0),True,1
+instance-7,equipment_fault,(calibration_target camera1 objective1),False,
+instance-7,equipment_fault,(equipped_for_imaging rover0),True,1
+instance-7,equipment_fault,(equipped_for_imaging rover2),False,
+instance-7,equipment_fault,(equipped_for_rock_analysis rover0),True,12
+instance-7,equipment_fault,(equipped_for_rock_analysis rover1),True,6
+instance-7,equipment_fault,(equipped_for_rock_analysis rover2),False,
+instance-7,equipment_fault,(equipped_for_soil_analysis rover0),True,16
+instance-7,equipment_fault,(equipped_for_soil_analysis rover2),True,2
+instance-7,equipment_fault,(on_board camera0 rover0),True,1
+instance-7,equipment_fault,(on_board camera1 rover2),False,
+instance-7,equipment_fault,(supports camera0 colour),False,
+instance-7,equipment_fault,(supports camera0 high_res),True,3
+instance-7,equipment_fault,(supports camera1 high_res),False,
+instance-8,displaced_object,(at_rock_sample waypoint2),False,
+instance-8,displaced_object,(at_rock_sample waypoint2),False,
+instance-8,displaced_object,(at_rock_sample waypoint2),False,
+instance-8,displaced_object,(at_rock_sample waypoint2),False,
+instance-8,displaced_object,(at_rock_sample waypoint2),False,
+instance-8,displaced_object,(at_rock_sample waypoint3),False,
+instance-8,displaced_object,(at_rock_sample waypoint3),False,
+instance-8,displaced_object,(at_rock_sample waypoint3),False,
+instance-8,displaced_object,(at_rock_sample waypoint3),False,
+instance-8,displaced_object,(at_rock_sample waypoint3),False,
+instance-8,displaced_object,(at_rock_sample waypoint4),True,25
+instance-8,displaced_object,(at_rock_sample waypoint4),True,25
+instance-8,displaced_object,(at_rock_sample waypoint4),True,25
+instance-8,displaced_object,(at_rock_sample waypoint4),True,25
+instance-8,displaced_object,(at_rock_sample waypoint4),True,25
+instance-8,displaced_object,(at_rock_sample waypoint5),True,4
+instance-8,displaced_object,(at_rock_sample waypoint5),True,4
+instance-8,displaced_object,(at_rock_sample waypoint5),True,4
+instance-8,displaced_object,(at_rock_sample waypoint5),True,4
+instance-8,displaced_object,(at_rock_sample waypoint5),True,4
+instance-8,displaced_object,(at_soil_sample waypoint1),True,20
+instance-8,displaced_object,(at_soil_sample waypoint1),True,20
+instance-8,displaced_object,(at_soil_sample waypoint1),True,20
+instance-8,displaced_object,(at_soil_sample waypoint1),True,20
+instance-8,displaced_object,(at_soil_sample waypoint1),True,20
+instance-8,displaced_object,(at_soil_sample waypoint3),True,3
+instance-8,displaced_object,(at_soil_sample waypoint3),True,3
+instance-8,displaced_object,(at_soil_sample waypoint3),True,3
+instance-8,displaced_object,(at_soil_sample waypoint3),True,3
+instance-8,displaced_object,(at_soil_sample waypoint3),True,3
+instance-8,displaced_object,(at_soil_sample waypoint4),True,23
+instance-8,displaced_object,(at_soil_sample waypoint4),True,23
+instance-8,displaced_object,(at_soil_sample waypoint4),True,23
+instance-8,displaced_object,(at_soil_sample waypoint4),True,23
+instance-8,displaced_object,(at_soil_sample waypoint4),True,23
+instance-8,blocked_path,(can_traverse rover0 waypoint0 waypoint1),True,17
+instance-8,blocked_path,(can_traverse rover0 waypoint0 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint1 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint2 waypoint0),True,16
+instance-8,blocked_path,(can_traverse rover0 waypoint2 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint2 waypoint4),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint3 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint3 waypoint5),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint4 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover0 waypoint5 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint0 waypoint1),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint0 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint2 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint2 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint2 waypoint5),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint3 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint3 waypoint4),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint4 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover1 waypoint5 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint0 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint0 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint1 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint2 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint2 waypoint1),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint2 waypoint4),True,24
+instance-8,blocked_path,(can_traverse rover2 waypoint2 waypoint5),True,1
+instance-8,blocked_path,(can_traverse rover2 waypoint3 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint4 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover2 waypoint5 waypoint2),True,5
+instance-8,blocked_path,(can_traverse rover3 waypoint0 waypoint1),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint0 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint1 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint2 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint2 waypoint5),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint3 waypoint0),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint3 waypoint2),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint3 waypoint4),True,21
+instance-8,blocked_path,(can_traverse rover3 waypoint4 waypoint3),False,
+instance-8,blocked_path,(can_traverse rover3 waypoint5 waypoint2),False,
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,16
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,17
+instance-8,power_loss,(energy rover0),True,20
+instance-8,power_loss,(energy rover0),True,20
+instance-8,power_loss,(energy rover0),True,20
+instance-8,power_loss,(energy rover0),True,22
+instance-8,power_loss,(energy rover0),True,22
+instance-8,power_loss,(energy rover0),True,22
+instance-8,power_loss,(energy rover0),True,22
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover0),False,
+instance-8,power_loss,(energy rover1),True,2
+instance-8,power_loss,(energy rover1),True,2
+instance-8,power_loss,(energy rover1),True,8
+instance-8,power_loss,(energy rover1),True,9
+instance-8,power_loss,(energy rover1),True,9
+instance-8,power_loss,(energy rover1),True,10
+instance-8,power_loss,(energy rover1),True,10
+instance-8,power_loss,(energy rover1),True,10
+instance-8,power_loss,(energy rover1),True,10
+instance-8,power_loss,(energy rover1),True,10
+instance-8,power_loss,(energy rover1),True,10
+instance-8,power_loss,(energy rover1),True,11
+instance-8,power_loss,(energy rover1),True,12
+instance-8,power_loss,(energy rover1),True,12
+instance-8,power_loss,(energy rover1),True,13
+instance-8,power_loss,(energy rover1),True,14
+instance-8,power_loss,(energy rover1),True,14
+instance-8,power_loss,(energy rover1),True,14
+instance-8,power_loss,(energy rover1),True,14
+instance-8,power_loss,(energy rover1),True,14
+instance-8,power_loss,(energy rover1),True,14
+instance-8,power_loss,(energy rover1),True,15
+instance-8,power_loss,(energy rover1),True,15
+instance-8,power_loss,(energy rover1),True,15
+instance-8,power_loss,(energy rover1),True,15
+instance-8,power_loss,(energy rover1),True,15
+instance-8,power_loss,(energy rover1),True,15
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover1),False,
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,1
+instance-8,power_loss,(energy rover2),True,4
+instance-8,power_loss,(energy rover2),True,4
+instance-8,power_loss,(energy rover2),True,4
+instance-8,power_loss,(energy rover2),True,4
+instance-8,power_loss,(energy rover2),True,4
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,5
+instance-8,power_loss,(energy rover2),True,7
+instance-8,power_loss,(energy rover2),True,7
+instance-8,power_loss,(energy rover2),True,7
+instance-8,power_loss,(energy rover2),True,7
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,24
+instance-8,power_loss,(energy rover2),True,25
+instance-8,power_loss,(energy rover2),True,25
+instance-8,power_loss,(energy rover2),True,25
+instance-8,power_loss,(energy rover2),True,25
+instance-8,power_loss,(energy rover2),True,25
+instance-8,power_loss,(energy rover2),True,27
+instance-8,power_loss,(energy rover2),True,27
+instance-8,power_loss,(energy rover2),True,27
+instance-8,power_loss,(energy rover2),True,27
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover2),False,
+instance-8,power_loss,(energy rover3),True,3
+instance-8,power_loss,(energy rover3),True,3
+instance-8,power_loss,(energy rover3),True,3
+instance-8,power_loss,(energy rover3),True,6
+instance-8,power_loss,(energy rover3),True,6
+instance-8,power_loss,(energy rover3),True,6
+instance-8,power_loss,(energy rover3),True,6
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,21
+instance-8,power_loss,(energy rover3),True,23
+instance-8,power_loss,(energy rover3),True,23
+instance-8,power_loss,(energy rover3),True,23
+instance-8,power_loss,(energy rover3),True,26
+instance-8,power_loss,(energy rover3),True,26
+instance-8,power_loss,(energy rover3),True,26
+instance-8,power_loss,(energy rover3),True,26
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(energy rover3),False,
+instance-8,power_loss,(in_sun waypoint0),False,
+instance-8,power_loss,(in_sun waypoint3),False,
+instance-8,power_loss,(in_sun waypoint4),False,
+instance-8,communication_loss,(visible waypoint1 waypoint0),True,22
+instance-8,communication_loss,(visible waypoint2 waypoint0),True,7
+instance-8,communication_loss,(visible waypoint3 waypoint0),True,6
+instance-8,communication_loss,(visible waypoint4 waypoint0),True,26
+instance-8,equipment_fault,(calibration_target camera0 objective1),False,
+instance-8,equipment_fault,(calibration_target camera1 objective0),False,
+instance-8,equipment_fault,(calibration_target camera2 objective0),True,2
+instance-8,equipment_fault,(calibration_target camera3 objective1),False,
+instance-8,equipment_fault,(equipped_for_imaging rover1),True,2
+instance-8,equipment_fault,(equipped_for_imaging rover2),False,
+instance-8,equipment_fault,(equipped_for_imaging rover3),False,
+instance-8,equipment_fault,(equipped_for_rock_analysis rover0),False,
+instance-8,equipment_fault,(equipped_for_rock_analysis rover1),False,
+instance-8,equipment_fault,(equipped_for_rock_analysis rover2),True,4
+instance-8,equipment_fault,(equipped_for_rock_analysis rover3),False,
+instance-8,equipment_fault,(equipped_for_soil_analysis rover0),True,20
+instance-8,equipment_fault,(equipped_for_soil_analysis rover3),True,3
+instance-8,equipment_fault,(on_board camera0 rover3),False,
+instance-8,equipment_fault,(on_board camera1 rover3),False,
+instance-8,equipment_fault,(on_board camera2 rover1),True,2
+instance-8,equipment_fault,(on_board camera3 rover2),False,
+instance-8,equipment_fault,(supports camera0 colour),False,
+instance-8,equipment_fault,(supports camera0 high_res),False,
+instance-8,equipment_fault,(supports camera0 low_res),False,
+instance-8,equipment_fault,(supports camera1 colour),False,
+instance-8,equipment_fault,(supports camera1 high_res),False,
+instance-8,equipment_fault,(supports camera2 colour),False,
+instance-8,equipment_fault,(supports camera2 high_res),True,11
+instance-8,equipment_fault,(supports camera2 low_res),True,8
+instance-8,equipment_fault,(supports camera3 colour),False,
+instance-8,equipment_fault,(supports camera3 low_res),False,
+instance-10,displaced_object,(at_rock_sample waypoint0),True,12
+instance-10,displaced_object,(at_rock_sample waypoint0),True,12
+instance-10,displaced_object,(at_rock_sample waypoint0),True,12
+instance-10,displaced_object,(at_rock_sample waypoint0),True,12
+instance-10,displaced_object,(at_rock_sample waypoint0),True,12
+instance-10,displaced_object,(at_rock_sample waypoint0),True,12
+instance-10,displaced_object,(at_rock_sample waypoint1),True,33
+instance-10,displaced_object,(at_rock_sample waypoint1),True,33
+instance-10,displaced_object,(at_rock_sample waypoint1),True,33
+instance-10,displaced_object,(at_rock_sample waypoint1),True,33
+instance-10,displaced_object,(at_rock_sample waypoint1),True,33
+instance-10,displaced_object,(at_rock_sample waypoint1),True,33
+instance-10,displaced_object,(at_rock_sample waypoint3),True,4
+instance-10,displaced_object,(at_rock_sample waypoint3),True,4
+instance-10,displaced_object,(at_rock_sample waypoint3),True,4
+instance-10,displaced_object,(at_rock_sample waypoint3),True,4
+instance-10,displaced_object,(at_rock_sample waypoint3),True,4
+instance-10,displaced_object,(at_rock_sample waypoint3),True,4
+instance-10,displaced_object,(at_rock_sample waypoint4),True,19
+instance-10,displaced_object,(at_rock_sample waypoint4),True,19
+instance-10,displaced_object,(at_rock_sample waypoint4),True,19
+instance-10,displaced_object,(at_rock_sample waypoint4),True,19
+instance-10,displaced_object,(at_rock_sample waypoint4),True,19
+instance-10,displaced_object,(at_rock_sample waypoint4),True,19
+instance-10,displaced_object,(at_rock_sample waypoint6),False,
+instance-10,displaced_object,(at_rock_sample waypoint6),False,
+instance-10,displaced_object,(at_rock_sample waypoint6),False,
+instance-10,displaced_object,(at_rock_sample waypoint6),False,
+instance-10,displaced_object,(at_rock_sample waypoint6),False,
+instance-10,displaced_object,(at_rock_sample waypoint6),False,
+instance-10,displaced_object,(at_soil_sample waypoint0),True,3
+instance-10,displaced_object,(at_soil_sample waypoint0),True,3
+instance-10,displaced_object,(at_soil_sample waypoint0),True,3
+instance-10,displaced_object,(at_soil_sample waypoint0),True,3
+instance-10,displaced_object,(at_soil_sample waypoint0),True,3
+instance-10,displaced_object,(at_soil_sample waypoint0),True,3
+instance-10,displaced_object,(at_soil_sample waypoint3),True,39
+instance-10,displaced_object,(at_soil_sample waypoint3),True,39
+instance-10,displaced_object,(at_soil_sample waypoint3),True,39
+instance-10,displaced_object,(at_soil_sample waypoint3),True,39
+instance-10,displaced_object,(at_soil_sample waypoint3),True,39
+instance-10,displaced_object,(at_soil_sample waypoint3),True,39
+instance-10,displaced_object,(at_soil_sample waypoint4),True,16
+instance-10,displaced_object,(at_soil_sample waypoint4),True,16
+instance-10,displaced_object,(at_soil_sample waypoint4),True,16
+instance-10,displaced_object,(at_soil_sample waypoint4),True,16
+instance-10,displaced_object,(at_soil_sample waypoint4),True,16
+instance-10,displaced_object,(at_soil_sample waypoint4),True,16
+instance-10,displaced_object,(at_soil_sample waypoint6),True,7
+instance-10,displaced_object,(at_soil_sample waypoint6),True,7
+instance-10,displaced_object,(at_soil_sample waypoint6),True,7
+instance-10,displaced_object,(at_soil_sample waypoint6),True,7
+instance-10,displaced_object,(at_soil_sample waypoint6),True,7
+instance-10,displaced_object,(at_soil_sample waypoint6),True,7
+instance-10,blocked_path,(can_traverse rover0 waypoint0 waypoint4),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint1 waypoint4),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint1 waypoint5),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint2 waypoint4),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint3 waypoint4),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint4 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint4 waypoint1),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint4 waypoint2),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint4 waypoint3),True,30
+instance-10,blocked_path,(can_traverse rover0 waypoint4 waypoint6),True,1
+instance-10,blocked_path,(can_traverse rover0 waypoint5 waypoint1),False,
+instance-10,blocked_path,(can_traverse rover0 waypoint6 waypoint4),True,10
+instance-10,blocked_path,(can_traverse rover1 waypoint0 waypoint1),False,
+instance-10,blocked_path,(can_traverse rover1 waypoint0 waypoint2),True,5
+instance-10,blocked_path,(can_traverse rover1 waypoint0 waypoint6),False,
+instance-10,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover1 waypoint2 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover1 waypoint6 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint0 waypoint4),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint1 waypoint4),True,34
+instance-10,blocked_path,(can_traverse rover2 waypoint2 waypoint4),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint3 waypoint4),True,9
+instance-10,blocked_path,(can_traverse rover2 waypoint3 waypoint5),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint4 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint4 waypoint1),True,31
+instance-10,blocked_path,(can_traverse rover2 waypoint4 waypoint2),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint4 waypoint3),False,
+instance-10,blocked_path,(can_traverse rover2 waypoint5 waypoint3),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint0 waypoint1),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint0 waypoint2),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint0 waypoint4),True,36
+instance-10,blocked_path,(can_traverse rover3 waypoint0 waypoint6),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint1 waypoint0),True,11
+instance-10,blocked_path,(can_traverse rover3 waypoint2 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint3 waypoint4),True,40
+instance-10,blocked_path,(can_traverse rover3 waypoint4 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint4 waypoint3),True,38
+instance-10,blocked_path,(can_traverse rover3 waypoint5 waypoint6),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint6 waypoint0),False,
+instance-10,blocked_path,(can_traverse rover3 waypoint6 waypoint5),False,
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,1
+instance-10,power_loss,(energy rover0),True,7
+instance-10,power_loss,(energy rover0),True,7
+instance-10,power_loss,(energy rover0),True,7
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,10
+instance-10,power_loss,(energy rover0),True,13
+instance-10,power_loss,(energy rover0),True,13
+instance-10,power_loss,(energy rover0),True,13
+instance-10,power_loss,(energy rover0),True,13
+instance-10,power_loss,(energy rover0),True,16
+instance-10,power_loss,(energy rover0),True,16
+instance-10,power_loss,(energy rover0),True,16
+instance-10,power_loss,(energy rover0),True,18
+instance-10,power_loss,(energy rover0),True,18
+instance-10,power_loss,(energy rover0),True,18
+instance-10,power_loss,(energy rover0),True,18
+instance-10,power_loss,(energy rover0),True,19
+instance-10,power_loss,(energy rover0),True,19
+instance-10,power_loss,(energy rover0),True,19
+instance-10,power_loss,(energy rover0),True,19
+instance-10,power_loss,(energy rover0),True,19
+instance-10,power_loss,(energy rover0),True,21
+instance-10,power_loss,(energy rover0),True,21
+instance-10,power_loss,(energy rover0),True,21
+instance-10,power_loss,(energy rover0),True,21
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),True,30
+instance-10,power_loss,(energy rover0),False,
+instance-10,power_loss,(energy rover0),False,
+instance-10,power_loss,(energy rover0),False,
+instance-10,power_loss,(energy rover1),True,2
+instance-10,power_loss,(energy rover1),True,2
+instance-10,power_loss,(energy rover1),True,3
+instance-10,power_loss,(energy rover1),True,3
+instance-10,power_loss,(energy rover1),True,3
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,5
+instance-10,power_loss,(energy rover1),True,6
+instance-10,power_loss,(energy rover1),True,6
+instance-10,power_loss,(energy rover1),True,6
+instance-10,power_loss,(energy rover1),True,6
+instance-10,power_loss,(energy rover1),True,22
+instance-10,power_loss,(energy rover1),True,23
+instance-10,power_loss,(energy rover1),True,23
+instance-10,power_loss,(energy rover1),True,24
+instance-10,power_loss,(energy rover1),True,24
+instance-10,power_loss,(energy rover1),True,24
+instance-10,power_loss,(energy rover1),True,24
+instance-10,power_loss,(energy rover1),True,24
+instance-10,power_loss,(energy rover1),True,24
+instance-10,power_loss,(energy rover1),True,25
+instance-10,power_loss,(energy rover1),True,26
+instance-10,power_loss,(energy rover1),True,26
+instance-10,power_loss,(energy rover1),True,27
+instance-10,power_loss,(energy rover1),True,28
+instance-10,power_loss,(energy rover1),True,28
+instance-10,power_loss,(energy rover1),True,28
+instance-10,power_loss,(energy rover1),True,28
+instance-10,power_loss,(energy rover1),True,28
+instance-10,power_loss,(energy rover1),True,28
+instance-10,power_loss,(energy rover1),True,29
+instance-10,power_loss,(energy rover1),True,29
+instance-10,power_loss,(energy rover1),True,29
+instance-10,power_loss,(energy rover1),True,29
+instance-10,power_loss,(energy rover1),True,29
+instance-10,power_loss,(energy rover1),True,29
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover1),False,
+instance-10,power_loss,(energy rover2),True,4
+instance-10,power_loss,(energy rover2),True,4
+instance-10,power_loss,(energy rover2),True,4
+instance-10,power_loss,(energy rover2),True,4
+instance-10,power_loss,(energy rover2),True,4
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,9
+instance-10,power_loss,(energy rover2),True,14
+instance-10,power_loss,(energy rover2),True,14
+instance-10,power_loss,(energy rover2),True,14
+instance-10,power_loss,(energy rover2),True,14
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,31
+instance-10,power_loss,(energy rover2),True,33
+instance-10,power_loss,(energy rover2),True,33
+instance-10,power_loss,(energy rover2),True,33
+instance-10,power_loss,(energy rover2),True,33
+instance-10,power_loss,(energy rover2),True,33
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,34
+instance-10,power_loss,(energy rover2),True,37
+instance-10,power_loss,(energy rover2),True,37
+instance-10,power_loss,(energy rover2),True,37
+instance-10,power_loss,(energy rover2),True,37
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover2),False,
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,11
+instance-10,power_loss,(energy rover3),True,12
+instance-10,power_loss,(energy rover3),True,12
+instance-10,power_loss,(energy rover3),True,12
+instance-10,power_loss,(energy rover3),True,12
+instance-10,power_loss,(energy rover3),True,12
+instance-10,power_loss,(energy rover3),True,15
+instance-10,power_loss,(energy rover3),True,15
+instance-10,power_loss,(energy rover3),True,15
+instance-10,power_loss,(energy rover3),True,15
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,36
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,38
+instance-10,power_loss,(energy rover3),True,39
+instance-10,power_loss,(energy rover3),True,39
+instance-10,power_loss,(energy rover3),True,39
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,40
+instance-10,power_loss,(energy rover3),True,41
+instance-10,power_loss,(energy rover3),True,41
+instance-10,power_loss,(energy rover3),True,41
+instance-10,power_loss,(energy rover3),True,41
+instance-10,power_loss,(energy rover3),False,
+instance-10,power_loss,(energy rover3),False,
+instance-10,power_loss,(in_sun waypoint4),False,
+instance-10,power_loss,(in_sun waypoint6),False,
+instance-10,communication_loss,(visible waypoint0 waypoint1),True,15
+instance-10,communication_loss,(visible waypoint2 waypoint1),True,6
+instance-10,communication_loss,(visible waypoint4 waypoint1),True,13
+instance-10,communication_loss,(visible waypoint5 waypoint1),False,
+instance-10,equipment_fault,(calibration_target camera0 objective2),False,
+instance-10,equipment_fault,(calibration_target camera1 objective3),False,
+instance-10,equipment_fault,(calibration_target camera2 objective1),True,2
+instance-10,equipment_fault,(calibration_target camera3 objective2),True,26
+instance-10,equipment_fault,(calibration_target camera4 objective0),False,
+instance-10,equipment_fault,(calibration_target camera5 objective0),False,
+instance-10,equipment_fault,(equipped_for_imaging rover1),True,2
+instance-10,equipment_fault,(equipped_for_imaging rover2),False,
+instance-10,equipment_fault,(equipped_for_imaging rover3),False,
+instance-10,equipment_fault,(equipped_for_rock_analysis rover0),True,19
+instance-10,equipment_fault,(equipped_for_rock_analysis rover2),True,4
+instance-10,equipment_fault,(equipped_for_rock_analysis rover3),True,12
+instance-10,equipment_fault,(equipped_for_soil_analysis rover0),True,7
+instance-10,equipment_fault,(equipped_for_soil_analysis rover1),True,3
+instance-10,equipment_fault,(equipped_for_soil_analysis rover3),True,39
+instance-10,equipment_fault,(on_board camera0 rover1),False,
+instance-10,equipment_fault,(on_board camera1 rover1),False,
+instance-10,equipment_fault,(on_board camera2 rover1),True,2
+instance-10,equipment_fault,(on_board camera3 rover1),True,26
+instance-10,equipment_fault,(on_board camera4 rover2),False,
+instance-10,equipment_fault,(on_board camera5 rover3),False,
+instance-10,equipment_fault,(supports camera0 low_res),False,
+instance-10,equipment_fault,(supports camera1 colour),False,
+instance-10,equipment_fault,(supports camera2 colour),True,22
+instance-10,equipment_fault,(supports camera2 low_res),False,
+instance-10,equipment_fault,(supports camera3 high_res),False,
+instance-10,equipment_fault,(supports camera3 low_res),True,27
+instance-10,equipment_fault,(supports camera4 colour),False,
+instance-10,equipment_fault,(supports camera5 colour),False,
+instance-10,equipment_fault,(supports camera5 high_res),False,
+instance-10,equipment_fault,(supports camera5 low_res),False,
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint0),True,21
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint1),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint2),False,
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint4),True,33
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint6),True,25
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_rock_sample waypoint7),True,42
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint0),True,9
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint1),True,12
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint3),True,16
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,displaced_object,(at_soil_sample waypoint6),True,4
+instance-11,blocked_path,(can_traverse rover0 waypoint0 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint0 waypoint6),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint0 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint1 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint1 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint1 waypoint4),True,13
+instance-11,blocked_path,(can_traverse rover0 waypoint1 waypoint5),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint2 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint3 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint3 waypoint2),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint4 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint5 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint6 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover0 waypoint7 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint0 waypoint3),True,11
+instance-11,blocked_path,(can_traverse rover1 waypoint0 waypoint6),True,24
+instance-11,blocked_path,(can_traverse rover1 waypoint1 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint2 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint3 waypoint0),True,1
+instance-11,blocked_path,(can_traverse rover1 waypoint3 waypoint7),True,41
+instance-11,blocked_path,(can_traverse rover1 waypoint4 waypoint6),True,35
+instance-11,blocked_path,(can_traverse rover1 waypoint5 waypoint6),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint6 waypoint0),True,28
+instance-11,blocked_path,(can_traverse rover1 waypoint6 waypoint4),True,32
+instance-11,blocked_path,(can_traverse rover1 waypoint6 waypoint5),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint7 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint7 waypoint2),False,
+instance-11,blocked_path,(can_traverse rover1 waypoint7 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint0 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint0 waypoint4),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint1 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint2 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint3 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint3 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint3 waypoint2),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint3 waypoint5),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint3 waypoint6),True,2
+instance-11,blocked_path,(can_traverse rover2 waypoint3 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint4 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint5 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover2 waypoint6 waypoint3),True,5
+instance-11,blocked_path,(can_traverse rover2 waypoint7 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint0 waypoint4),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint0 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint1 waypoint2),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint1 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint2 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint3 waypoint6),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint3 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint4 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint5 waypoint7),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint6 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint7 waypoint0),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint7 waypoint1),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint7 waypoint3),False,
+instance-11,blocked_path,(can_traverse rover3 waypoint7 waypoint5),False,
+instance-11,power_loss,(energy rover0),True,12
+instance-11,power_loss,(energy rover0),True,12
+instance-11,power_loss,(energy rover0),True,12
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,13
+instance-11,power_loss,(energy rover0),True,15
+instance-11,power_loss,(energy rover0),True,15
+instance-11,power_loss,(energy rover0),True,15
+instance-11,power_loss,(energy rover0),True,15
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover0),False,
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,1
+instance-11,power_loss,(energy rover1),True,3
+instance-11,power_loss,(energy rover1),True,3
+instance-11,power_loss,(energy rover1),True,6
+instance-11,power_loss,(energy rover1),True,8
+instance-11,power_loss,(energy rover1),True,8
+instance-11,power_loss,(energy rover1),True,8
+instance-11,power_loss,(energy rover1),True,8
+instance-11,power_loss,(energy rover1),True,8
+instance-11,power_loss,(energy rover1),True,8
+instance-11,power_loss,(energy rover1),True,9
+instance-11,power_loss,(energy rover1),True,9
+instance-11,power_loss,(energy rover1),True,9
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,11
+instance-11,power_loss,(energy rover1),True,14
+instance-11,power_loss,(energy rover1),True,14
+instance-11,power_loss,(energy rover1),True,14
+instance-11,power_loss,(energy rover1),True,14
+instance-11,power_loss,(energy rover1),True,16
+instance-11,power_loss,(energy rover1),True,16
+instance-11,power_loss,(energy rover1),True,16
+instance-11,power_loss,(energy rover1),True,18
+instance-11,power_loss,(energy rover1),True,18
+instance-11,power_loss,(energy rover1),True,18
+instance-11,power_loss,(energy rover1),True,18
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,19
+instance-11,power_loss,(energy rover1),True,25
+instance-11,power_loss,(energy rover1),True,25
+instance-11,power_loss,(energy rover1),True,35
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,2
+instance-11,power_loss,(energy rover2),True,4
+instance-11,power_loss,(energy rover2),True,4
+instance-11,power_loss,(energy rover2),True,4
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,5
+instance-11,power_loss,(energy rover2),True,7
+instance-11,power_loss,(energy rover2),True,7
+instance-11,power_loss,(energy rover2),True,7
+instance-11,power_loss,(energy rover2),True,7
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover2),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(energy rover3),False,
+instance-11,power_loss,(in_sun waypoint0),True,20
+instance-11,power_loss,(in_sun waypoint5),False,
+instance-11,power_loss,(in_sun waypoint6),True,27
+instance-11,power_loss,(in_sun waypoint7),False,
+instance-11,communication_loss,(visible waypoint0 waypoint1),True,8
+instance-11,communication_loss,(visible waypoint2 waypoint1),False,
+instance-11,communication_loss,(visible waypoint3 waypoint1),True,7
+instance-11,communication_loss,(visible waypoint4 waypoint1),True,15
+instance-11,communication_loss,(visible waypoint5 waypoint1),False,
+instance-11,communication_loss,(visible waypoint7 waypoint1),True,43
+instance-11,equipment_fault,(calibration_target camera0 objective1),True,3
+instance-11,equipment_fault,(calibration_target camera1 objective0),False,
+instance-11,equipment_fault,(calibration_target camera2 objective0),False,
+instance-11,equipment_fault,(calibration_target camera3 objective1),False,
+instance-11,equipment_fault,(equipped_for_imaging rover0),False,
+instance-11,equipment_fault,(equipped_for_imaging rover1),True,3
+instance-11,equipment_fault,(equipped_for_imaging rover2),False,
+instance-11,equipment_fault,(equipped_for_imaging rover3),False,
+instance-11,equipment_fault,(equipped_for_rock_analysis rover1),True,21
+instance-11,equipment_fault,(equipped_for_soil_analysis rover0),True,12
+instance-11,equipment_fault,(equipped_for_soil_analysis rover1),True,9
+instance-11,equipment_fault,(equipped_for_soil_analysis rover2),True,4
+instance-11,equipment_fault,(equipped_for_soil_analysis rover3),False,
+instance-11,equipment_fault,(on_board camera0 rover1),True,3
+instance-11,equipment_fault,(on_board camera1 rover2),False,
+instance-11,equipment_fault,(on_board camera2 rover3),False,
+instance-11,equipment_fault,(on_board camera3 rover0),False,
+instance-11,equipment_fault,(supports camera0 high_res),True,6
+instance-11,equipment_fault,(supports camera0 low_res),False,
+instance-11,equipment_fault,(supports camera1 colour),False,
+instance-11,equipment_fault,(supports camera1 high_res),False,
+instance-11,equipment_fault,(supports camera2 high_res),False,
+instance-11,equipment_fault,(supports camera3 colour),False,
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint1),True,22
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint10),False,
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint2),True,17
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint8),True,57
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_rock_sample waypoint9),False,
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint0),True,35
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint10),True,4
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint2),True,26
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint4),False,
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint5),True,7
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint7),False,
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,displaced_object,(at_soil_sample waypoint8),True,42
+instance-15,blocked_path,(can_traverse rover0 waypoint0 waypoint3),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint0 waypoint4),True,31
+instance-15,blocked_path,(can_traverse rover0 waypoint0 waypoint7),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint1 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint1 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint10 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint2 waypoint4),True,27
+instance-15,blocked_path,(can_traverse rover0 waypoint3 waypoint0),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint0),True,29
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint10),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint2),True,24
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint5),True,1
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint8),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint4 waypoint9),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint5 waypoint4),True,8
+instance-15,blocked_path,(can_traverse rover0 waypoint6 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint7 waypoint0),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint8 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover0 waypoint9 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint0 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint1 waypoint0),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint1 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint1 waypoint7),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint1 waypoint8),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint10 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint2 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint3 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint3 waypoint9),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint4 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint5 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint6 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint6 waypoint10),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint6 waypoint2),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint6 waypoint3),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint6 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint6 waypoint5),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint7 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint8 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover1 waypoint9 waypoint3),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint0 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint1 waypoint0),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint1 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint1 waypoint7),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint10 waypoint6),True,5
+instance-15,blocked_path,(can_traverse rover2 waypoint2 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint3 waypoint9),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint4 waypoint2),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint4 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint5 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint6 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint6 waypoint10),True,3
+instance-15,blocked_path,(can_traverse rover2 waypoint6 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint6 waypoint5),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint6 waypoint9),True,39
+instance-15,blocked_path,(can_traverse rover2 waypoint7 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint8 waypoint9),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint9 waypoint3),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint9 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover2 waypoint9 waypoint8),True,41
+instance-15,blocked_path,(can_traverse rover3 waypoint0 waypoint4),True,50
+instance-15,blocked_path,(can_traverse rover3 waypoint0 waypoint7),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint1 waypoint10),True,44
+instance-15,blocked_path,(can_traverse rover3 waypoint1 waypoint3),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint1 waypoint4),True,47
+instance-15,blocked_path,(can_traverse rover3 waypoint10 waypoint1),True,46
+instance-15,blocked_path,(can_traverse rover3 waypoint2 waypoint4),True,18
+instance-15,blocked_path,(can_traverse rover3 waypoint3 waypoint1),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint0),True,48
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint1),True,21
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint2),True,16
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint5),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint6),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint8),True,56
+instance-15,blocked_path,(can_traverse rover3 waypoint4 waypoint9),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint5 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint6 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint7 waypoint0),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint8 waypoint4),False,
+instance-15,blocked_path,(can_traverse rover3 waypoint9 waypoint4),False,
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,1
+instance-15,power_loss,(energy rover0),True,2
+instance-15,power_loss,(energy rover0),True,2
+instance-15,power_loss,(energy rover0),True,7
+instance-15,power_loss,(energy rover0),True,7
+instance-15,power_loss,(energy rover0),True,7
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,8
+instance-15,power_loss,(energy rover0),True,10
+instance-15,power_loss,(energy rover0),True,10
+instance-15,power_loss,(energy rover0),True,10
+instance-15,power_loss,(energy rover0),True,10
+instance-15,power_loss,(energy rover0),True,11
+instance-15,power_loss,(energy rover0),True,12
+instance-15,power_loss,(energy rover0),True,12
+instance-15,power_loss,(energy rover0),True,13
+instance-15,power_loss,(energy rover0),True,14
+instance-15,power_loss,(energy rover0),True,14
+instance-15,power_loss,(energy rover0),True,14
+instance-15,power_loss,(energy rover0),True,14
+instance-15,power_loss,(energy rover0),True,14
+instance-15,power_loss,(energy rover0),True,14
+instance-15,power_loss,(energy rover0),True,15
+instance-15,power_loss,(energy rover0),True,15
+instance-15,power_loss,(energy rover0),True,15
+instance-15,power_loss,(energy rover0),True,15
+instance-15,power_loss,(energy rover0),True,15
+instance-15,power_loss,(energy rover0),True,15
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),True,24
+instance-15,power_loss,(energy rover0),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover1),False,
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,3
+instance-15,power_loss,(energy rover2),True,4
+instance-15,power_loss,(energy rover2),True,4
+instance-15,power_loss,(energy rover2),True,4
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,5
+instance-15,power_loss,(energy rover2),True,6
+instance-15,power_loss,(energy rover2),True,6
+instance-15,power_loss,(energy rover2),True,6
+instance-15,power_loss,(energy rover2),True,6
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,39
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,41
+instance-15,power_loss,(energy rover2),True,42
+instance-15,power_loss,(energy rover2),True,42
+instance-15,power_loss,(energy rover2),True,42
+instance-15,power_loss,(energy rover2),True,43
+instance-15,power_loss,(energy rover2),True,43
+instance-15,power_loss,(energy rover2),True,43
+instance-15,power_loss,(energy rover2),True,43
+instance-15,power_loss,(energy rover2),False,
+instance-15,power_loss,(energy rover2),False,
+instance-15,power_loss,(energy rover2),False,
+instance-15,power_loss,(energy rover2),False,
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,16
+instance-15,power_loss,(energy rover3),True,17
+instance-15,power_loss,(energy rover3),True,17
+instance-15,power_loss,(energy rover3),True,17
+instance-15,power_loss,(energy rover3),True,17
+instance-15,power_loss,(energy rover3),True,17
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,18
+instance-15,power_loss,(energy rover3),True,20
+instance-15,power_loss,(energy rover3),True,20
+instance-15,power_loss,(energy rover3),True,20
+instance-15,power_loss,(energy rover3),True,20
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,21
+instance-15,power_loss,(energy rover3),True,22
+instance-15,power_loss,(energy rover3),True,22
+instance-15,power_loss,(energy rover3),True,22
+instance-15,power_loss,(energy rover3),True,22
+instance-15,power_loss,(energy rover3),True,22
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,44
+instance-15,power_loss,(energy rover3),True,48
+instance-15,power_loss,(energy rover3),True,48
+instance-15,power_loss,(energy rover3),True,48
+instance-15,power_loss,(energy rover3),True,48
+instance-15,power_loss,(in_sun waypoint0),True,30
+instance-15,power_loss,(in_sun waypoint10),True,45
+instance-15,power_loss,(in_sun waypoint2),True,25
+instance-15,power_loss,(in_sun waypoint3),False,
+instance-15,power_loss,(in_sun waypoint5),False,
+instance-15,power_loss,(in_sun waypoint9),False,
+instance-15,communication_loss,(visible waypoint3 waypoint9),False,
+instance-15,communication_loss,(visible waypoint4 waypoint9),True,10
+instance-15,communication_loss,(visible waypoint6 waypoint9),True,6
+instance-15,communication_loss,(visible waypoint7 waypoint9),False,
+instance-15,communication_loss,(visible waypoint8 waypoint9),True,43
+instance-15,equipment_fault,(calibration_target camera0 objective2),False,
+instance-15,equipment_fault,(calibration_target camera1 objective4),True,2
+instance-15,equipment_fault,(calibration_target camera2 objective4),False,
+instance-15,equipment_fault,(calibration_target camera3 objective3),False,
+instance-15,equipment_fault,(equipped_for_imaging rover0),True,2
+instance-15,equipment_fault,(equipped_for_imaging rover1),False,
+instance-15,equipment_fault,(equipped_for_imaging rover3),False,
+instance-15,equipment_fault,(equipped_for_rock_analysis rover3),True,17
+instance-15,equipment_fault,(equipped_for_soil_analysis rover0),True,7
+instance-15,equipment_fault,(equipped_for_soil_analysis rover2),True,4
+instance-15,equipment_fault,(on_board camera0 rover3),False,
+instance-15,equipment_fault,(on_board camera1 rover0),True,2
+instance-15,equipment_fault,(on_board camera2 rover1),False,
+instance-15,equipment_fault,(on_board camera3 rover1),False,
+instance-15,equipment_fault,(supports camera0 low_res),False,
+instance-15,equipment_fault,(supports camera1 colour),False,
+instance-15,equipment_fault,(supports camera1 high_res),True,13
+instance-15,equipment_fault,(supports camera1 low_res),True,11
+instance-15,equipment_fault,(supports camera2 high_res),False,
+instance-15,equipment_fault,(supports camera2 low_res),False,
+instance-15,equipment_fault,(supports camera3 colour),False,
+instance-15,equipment_fault,(supports camera3 high_res),False,
+instance-15,equipment_fault,(supports camera3 low_res),False,
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint17),True,6
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint19),True,75
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint3),True,65
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint4),True,69
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint6),True,36
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_rock_sample waypoint9),True,41
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint11),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint12),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint14),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint15),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint16),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint17),False,
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint18),True,12
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint3),False,
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint5),True,58
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,displaced_object,(at_soil_sample waypoint8),True,55
+instance-19,blocked_path,(can_traverse rover0 waypoint0 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint0 waypoint19),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint0 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint0 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint1 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint10 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint11 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint12 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint13 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint14 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint15 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint16 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint17 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint18 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint18 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint19 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint2 waypoint0),True,85
+instance-19,blocked_path,(can_traverse rover0 waypoint2 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint2 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint2 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint2 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint2 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint3 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint3 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint4 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint4 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint4 waypoint17),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint4 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint4 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint5 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint5 waypoint15),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint5 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint6 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint6 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint7 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint8 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint9 waypoint10),False,
+instance-19,blocked_path,(can_traverse rover0 waypoint9 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint0 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint0 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint0 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint0 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint1 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint10 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint11 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint11 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint12 waypoint15),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint13 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint13 waypoint7),True,3
+instance-19,blocked_path,(can_traverse rover1 waypoint14 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint15 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint15 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint16 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint16 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint17 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint18 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint19 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint2 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint2 waypoint10),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint2 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint2 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint2 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint3 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint4 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint5 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint5 waypoint17),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint6 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint6 waypoint13),True,2
+instance-19,blocked_path,(can_traverse rover1 waypoint6 waypoint15),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint6 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint6 waypoint19),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint6 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint7 waypoint13),True,25
+instance-19,blocked_path,(can_traverse rover1 waypoint8 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint8 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover1 waypoint9 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint0 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint0 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint0 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint0 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint1 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint10 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint11 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint12 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint13 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint13 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint13 waypoint19),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint13 waypoint6),True,52
+instance-19,blocked_path,(can_traverse rover2 waypoint13 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint14 waypoint19),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint15 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint16 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint16 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint16 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint17 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint18 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint18 waypoint17),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint19 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint19 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint2 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint3 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint4 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint5 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint5 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint6 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint6 waypoint15),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint6 waypoint8),True,54
+instance-19,blocked_path,(can_traverse rover2 waypoint7 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint7 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint7 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint7 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint8 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint9 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover2 waypoint9 waypoint10),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint0 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint1 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint1 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint10 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint11 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint11 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint11 waypoint16),True,8
+instance-19,blocked_path,(can_traverse rover3 waypoint11 waypoint17),True,1
+instance-19,blocked_path,(can_traverse rover3 waypoint11 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint11 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint12 waypoint15),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint12 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint13 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint14 waypoint10),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint14 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint14 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint15 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint16 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint16 waypoint5),True,57
+instance-19,blocked_path,(can_traverse rover3 waypoint16 waypoint6),True,35
+instance-19,blocked_path,(can_traverse rover3 waypoint17 waypoint11),True,7
+instance-19,blocked_path,(can_traverse rover3 waypoint18 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint19 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint2 waypoint19),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint2 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint3 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint4 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint5 waypoint16),True,60
+instance-19,blocked_path,(can_traverse rover3 waypoint6 waypoint16),True,38
+instance-19,blocked_path,(can_traverse rover3 waypoint7 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint7 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint7 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint7 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint7 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint7 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint8 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint9 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover3 waypoint9 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint0 waypoint18),True,11
+instance-19,blocked_path,(can_traverse rover4 waypoint0 waypoint2),True,48
+instance-19,blocked_path,(can_traverse rover4 waypoint0 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint0 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint1 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint10 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint11 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint12 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint13 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint14 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint15 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint16 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint17 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint18 waypoint0),True,13
+instance-19,blocked_path,(can_traverse rover4 waypoint18 waypoint10),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint19 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint2 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint2 waypoint17),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint2 waypoint19),True,74
+instance-19,blocked_path,(can_traverse rover4 waypoint2 waypoint3),True,50
+instance-19,blocked_path,(can_traverse rover4 waypoint2 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint2 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint3 waypoint2),True,62
+instance-19,blocked_path,(can_traverse rover4 waypoint3 waypoint4),True,67
+instance-19,blocked_path,(can_traverse rover4 waypoint3 waypoint9),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint4 waypoint3),True,70
+instance-19,blocked_path,(can_traverse rover4 waypoint5 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint5 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint5 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint5 waypoint15),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint5 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint6 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint6 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint6 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint7 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint8 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint8 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover4 waypoint9 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint0 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint1 waypoint11),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint1 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint1 waypoint6),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint10 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint11 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint10),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint14),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint15),True,44
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint16),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint7),True,47
+instance-19,blocked_path,(can_traverse rover5 waypoint12 waypoint9),True,40
+instance-19,blocked_path,(can_traverse rover5 waypoint13 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint14 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint15 waypoint12),True,46
+instance-19,blocked_path,(can_traverse rover5 waypoint16 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint17 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint18 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint19 waypoint5),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint2 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint3 waypoint4),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint4 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint4 waypoint17),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint4 waypoint3),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint5 waypoint0),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint5 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint5 waypoint13),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint5 waypoint19),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint6 waypoint1),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint7 waypoint12),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint7 waypoint18),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint7 waypoint2),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint7 waypoint8),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint8 waypoint7),False,
+instance-19,blocked_path,(can_traverse rover5 waypoint9 waypoint12),True,42
+instance-19,power_loss,(energy rover0),True,84
+instance-19,power_loss,(energy rover0),True,84
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,85
+instance-19,power_loss,(energy rover0),True,86
+instance-19,power_loss,(energy rover0),True,87
+instance-19,power_loss,(energy rover0),True,87
+instance-19,power_loss,(energy rover0),True,87
+instance-19,power_loss,(energy rover0),True,87
+instance-19,power_loss,(energy rover0),True,87
+instance-19,power_loss,(energy rover0),True,87
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover0),False,
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,2
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,3
+instance-19,power_loss,(energy rover1),True,4
+instance-19,power_loss,(energy rover1),True,4
+instance-19,power_loss,(energy rover1),True,15
+instance-19,power_loss,(energy rover1),True,16
+instance-19,power_loss,(energy rover1),True,16
+instance-19,power_loss,(energy rover1),True,17
+instance-19,power_loss,(energy rover1),True,18
+instance-19,power_loss,(energy rover1),True,18
+instance-19,power_loss,(energy rover1),True,22
+instance-19,power_loss,(energy rover1),True,23
+instance-19,power_loss,(energy rover1),True,23
+instance-19,power_loss,(energy rover1),True,24
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,25
+instance-19,power_loss,(energy rover1),True,26
+instance-19,power_loss,(energy rover1),True,26
+instance-19,power_loss,(energy rover1),True,26
+instance-19,power_loss,(energy rover1),True,26
+instance-19,power_loss,(energy rover1),True,26
+instance-19,power_loss,(energy rover1),True,26
+instance-19,power_loss,(energy rover1),True,80
+instance-19,power_loss,(energy rover1),True,80
+instance-19,power_loss,(energy rover1),True,80
+instance-19,power_loss,(energy rover1),True,80
+instance-19,power_loss,(energy rover1),True,80
+instance-19,power_loss,(energy rover1),True,80
+instance-19,power_loss,(energy rover1),False,
+instance-19,power_loss,(energy rover1),False,
+instance-19,power_loss,(energy rover2),True,5
+instance-19,power_loss,(energy rover2),True,5
+instance-19,power_loss,(energy rover2),True,19
+instance-19,power_loss,(energy rover2),True,20
+instance-19,power_loss,(energy rover2),True,20
+instance-19,power_loss,(energy rover2),True,21
+instance-19,power_loss,(energy rover2),True,21
+instance-19,power_loss,(energy rover2),True,21
+instance-19,power_loss,(energy rover2),True,21
+instance-19,power_loss,(energy rover2),True,21
+instance-19,power_loss,(energy rover2),True,21
+instance-19,power_loss,(energy rover2),True,27
+instance-19,power_loss,(energy rover2),True,28
+instance-19,power_loss,(energy rover2),True,28
+instance-19,power_loss,(energy rover2),True,29
+instance-19,power_loss,(energy rover2),True,29
+instance-19,power_loss,(energy rover2),True,29
+instance-19,power_loss,(energy rover2),True,29
+instance-19,power_loss,(energy rover2),True,29
+instance-19,power_loss,(energy rover2),True,29
+instance-19,power_loss,(energy rover2),True,30
+instance-19,power_loss,(energy rover2),True,31
+instance-19,power_loss,(energy rover2),True,31
+instance-19,power_loss,(energy rover2),True,32
+instance-19,power_loss,(energy rover2),True,33
+instance-19,power_loss,(energy rover2),True,33
+instance-19,power_loss,(energy rover2),True,33
+instance-19,power_loss,(energy rover2),True,33
+instance-19,power_loss,(energy rover2),True,33
+instance-19,power_loss,(energy rover2),True,33
+instance-19,power_loss,(energy rover2),True,34
+instance-19,power_loss,(energy rover2),True,34
+instance-19,power_loss,(energy rover2),True,34
+instance-19,power_loss,(energy rover2),True,34
+instance-19,power_loss,(energy rover2),True,34
+instance-19,power_loss,(energy rover2),True,34
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,52
+instance-19,power_loss,(energy rover2),True,83
+instance-19,power_loss,(energy rover2),True,83
+instance-19,power_loss,(energy rover2),True,83
+instance-19,power_loss,(energy rover2),True,83
+instance-19,power_loss,(energy rover2),False,
+instance-19,power_loss,(energy rover2),False,
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,1
+instance-19,power_loss,(energy rover3),True,6
+instance-19,power_loss,(energy rover3),True,6
+instance-19,power_loss,(energy rover3),True,6
+instance-19,power_loss,(energy rover3),True,6
+instance-19,power_loss,(energy rover3),True,6
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,7
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,8
+instance-19,power_loss,(energy rover3),True,10
+instance-19,power_loss,(energy rover3),True,10
+instance-19,power_loss,(energy rover3),True,10
+instance-19,power_loss,(energy rover3),True,10
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,35
+instance-19,power_loss,(energy rover3),True,36
+instance-19,power_loss,(energy rover3),True,36
+instance-19,power_loss,(energy rover3),True,36
+instance-19,power_loss,(energy rover3),True,36
+instance-19,power_loss,(energy rover3),True,36
+instance-19,power_loss,(energy rover3),True,58
+instance-19,power_loss,(energy rover3),True,58
+instance-19,power_loss,(energy rover3),True,58
+instance-19,power_loss,(energy rover3),False,
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,11
+instance-19,power_loss,(energy rover4),True,12
+instance-19,power_loss,(energy rover4),True,12
+instance-19,power_loss,(energy rover4),True,12
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,13
+instance-19,power_loss,(energy rover4),True,14
+instance-19,power_loss,(energy rover4),True,14
+instance-19,power_loss,(energy rover4),True,14
+instance-19,power_loss,(energy rover4),True,14
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,48
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,50
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,62
+instance-19,power_loss,(energy rover4),True,67
+instance-19,power_loss,(energy rover4),True,72
+instance-19,power_loss,(energy rover4),True,77
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,40
+instance-19,power_loss,(energy rover5),True,41
+instance-19,power_loss,(energy rover5),True,41
+instance-19,power_loss,(energy rover5),True,41
+instance-19,power_loss,(energy rover5),True,41
+instance-19,power_loss,(energy rover5),True,41
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,42
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,44
+instance-19,power_loss,(energy rover5),True,45
+instance-19,power_loss,(energy rover5),True,45
+instance-19,power_loss,(energy rover5),True,45
+instance-19,power_loss,(energy rover5),True,45
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,46
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),True,47
+instance-19,power_loss,(energy rover5),False,
+instance-19,power_loss,(in_sun waypoint0),False,
+instance-19,power_loss,(in_sun waypoint11),False,
+instance-19,power_loss,(in_sun waypoint16),False,
+instance-19,power_loss,(in_sun waypoint18),False,
+instance-19,power_loss,(in_sun waypoint19),True,78
+instance-19,power_loss,(in_sun waypoint2),True,63
+instance-19,power_loss,(in_sun waypoint4),True,68
+instance-19,power_loss,(in_sun waypoint5),True,59
+instance-19,power_loss,(in_sun waypoint6),True,37
+instance-19,communication_loss,(visible waypoint0 waypoint6),True,14
+instance-19,communication_loss,(visible waypoint1 waypoint6),False,
+instance-19,communication_loss,(visible waypoint13 waypoint6),True,21
+instance-19,communication_loss,(visible waypoint15 waypoint6),True,45
+instance-19,communication_loss,(visible waypoint16 waypoint6),True,10
+instance-19,communication_loss,(visible waypoint19 waypoint6),True,76
+instance-19,communication_loss,(visible waypoint8 waypoint6),True,56
+instance-19,equipment_fault,(calibration_target camera0 objective0),True,5
+instance-19,equipment_fault,(calibration_target camera1 objective1),False,
+instance-19,equipment_fault,(calibration_target camera2 objective0),True,4
+instance-19,equipment_fault,(calibration_target camera3 objective5),True,84
+instance-19,equipment_fault,(calibration_target camera4 objective2),False,
+instance-19,equipment_fault,(calibration_target camera5 objective0),False,
+instance-19,equipment_fault,(calibration_target camera6 objective6),False,
+instance-19,equipment_fault,(equipped_for_imaging rover0),True,84
+instance-19,equipment_fault,(equipped_for_imaging rover1),True,4
+instance-19,equipment_fault,(equipped_for_imaging rover2),True,5
+instance-19,equipment_fault,(equipped_for_imaging rover3),False,
+instance-19,equipment_fault,(equipped_for_imaging rover4),False,
+instance-19,equipment_fault,(equipped_for_imaging rover5),False,
+instance-19,equipment_fault,(equipped_for_rock_analysis rover3),True,6
+instance-19,equipment_fault,(equipped_for_rock_analysis rover4),True,65
+instance-19,equipment_fault,(equipped_for_rock_analysis rover5),True,41
+instance-19,equipment_fault,(equipped_for_soil_analysis rover2),True,55
+instance-19,equipment_fault,(equipped_for_soil_analysis rover3),True,58
+instance-19,equipment_fault,(equipped_for_soil_analysis rover4),True,12
+instance-19,equipment_fault,(equipped_for_soil_analysis rover5),False,
+instance-19,equipment_fault,(on_board camera0 rover2),True,5
+instance-19,equipment_fault,(on_board camera1 rover1),False,
+instance-19,equipment_fault,(on_board camera2 rover1),True,4
+instance-19,equipment_fault,(on_board camera3 rover0),True,84
+instance-19,equipment_fault,(on_board camera4 rover4),False,
+instance-19,equipment_fault,(on_board camera5 rover3),False,
+instance-19,equipment_fault,(on_board camera6 rover5),False,
+instance-19,equipment_fault,(supports camera0 colour),True,19
+instance-19,equipment_fault,(supports camera0 high_res),True,30
+instance-19,equipment_fault,(supports camera0 low_res),True,82
+instance-19,equipment_fault,(supports camera1 high_res),False,
+instance-19,equipment_fault,(supports camera2 high_res),True,17
+instance-19,equipment_fault,(supports camera2 low_res),True,15
+instance-19,equipment_fault,(supports camera3 high_res),True,86
+instance-19,equipment_fault,(supports camera4 colour),False,
+instance-19,equipment_fault,(supports camera4 low_res),False,
+instance-19,equipment_fault,(supports camera5 colour),False,
+instance-19,equipment_fault,(supports camera5 low_res),False,
+instance-19,equipment_fault,(supports camera6 colour),False,
+instance-19,equipment_fault,(supports camera6 high_res),False,
+instance-19,equipment_fault,(supports camera6 low_res),False,

@@ -10,7 +10,7 @@ Output (results/rq2/):
                             unknown counts
   ineffective.csv           features that never caused a failure (changes that broke nothing)
   category_recovery.csv     recoverability per requested category and thinking mode
-All valid answers from both runs are used. An answer whose failure has several causal changes
+All valid answers from all runs are used, except those for the few-shot source (HELD_OUT). An answer whose failure has several causal changes
 counts once for each of its causal features.
 
 Usage: python scripts/rq2_patterns.py
@@ -20,13 +20,15 @@ import statistics as st
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from pddl_utils import HELD_OUT
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "results" / "rq2"
 STATUSES = ("recoverable", "unrecoverable", "unknown")
 
 
 def main():
-    feats = list(csv.DictReader(open(OUT / "features.csv")))
+    feats = [f for f in csv.DictReader(open(OUT / "features.csv")) if f["instance"] != HELD_OUT]
     status = {(r["run"], r["job_id"]): r["status"] for r in csv.DictReader(open(OUT / "replan.csv"))}
     failing = {(f["run"], f["job_id"]) for f in feats if f["plan_fails"] == "True"}
 

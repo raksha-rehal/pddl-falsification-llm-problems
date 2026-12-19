@@ -1,19 +1,19 @@
 feature,n_changes,categories
-remove visible not used by plan,98,communication_loss 96; blocked_path 2
-add at_rock_sample,160,displaced_object 160
-add at_soil_sample,210,displaced_object 210
-remove can_traverse not used by plan,157,blocked_path 157
-remove in_sun not used by plan,35,power_loss 33; displaced_object 2
-"lower energy, still enough",33,power_loss 33
+remove visible not used by plan,84,communication_loss 82; blocked_path 2
+add at_rock_sample,149,displaced_object 149
+add at_soil_sample,186,displaced_object 186
+remove can_traverse not used by plan,149,blocked_path 149
+remove in_sun not used by plan,29,power_loss 27; displaced_object 2
+"lower energy, still enough",31,power_loss 31
 add visible_from,40,power_loss 12; displaced_object 10; blocked_path 7; equipment_fault 7; communication_loss 4
 remove equipped_for_soil_analysis not used by plan,3,equipment_fault 3
-remove supports not used by plan,6,equipment_fault 6
-remove equipped_for_imaging not used by plan,7,equipment_fault 7
-remove on_board not used by plan,6,equipment_fault 6
+remove supports not used by plan,4,equipment_fault 4
+remove equipped_for_imaging not used by plan,6,equipment_fault 6
+remove on_board not used by plan,3,equipment_fault 3
 remove at_soil_sample not used by plan,3,displaced_object 3
 remove at_rock_sample not used by plan,1,displaced_object 1
 add in_sun,1,power_loss 1
-remove calibration_target not used by plan,2,equipment_fault 2
+remove calibration_target not used by plan,1,equipment_fault 1
 remove equipped_for_rock_analysis not used by plan,1,equipment_fault 1
 remove visible_from not used by plan,22,power_loss 11; blocked_path 7; equipment_fault 3; displaced_object 1
 add calibration_target,1,equipment_fault 1

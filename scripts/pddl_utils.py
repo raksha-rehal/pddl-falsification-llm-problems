@@ -10,6 +10,11 @@ PDDL is case-insensitive, so everything is lowercased.
 """
 import re
 
+# Source of the few-shot examples (data/fewshot/). It must never be evaluated: a few-shot prompt would
+# show the model a worked answer for the same problem. Answers for it exist in raw.jsonl, but every
+# table and statistic leaves them out.
+HELD_OUT = "instance-12"
+
 
 def tokenize(text: str):
     text = re.sub(r";[^\n]*", "", text.lower())          # drop comments, lowercase

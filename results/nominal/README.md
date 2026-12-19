@@ -25,3 +25,8 @@ Produced by `scripts/make_nominal.py` (Metric-FF v2.1, default search, 300 s lim
   (it is case-sensitive about type names), and drop the paired `(not (available ?r))`/`(available ?r)`
   and `(not (channel_free ?l))`/`(channel_free ?l)` effects in the communicate actions (it otherwise
   applies the delete last and reports instance-1 unsolvable).
+
+## Instance 12 is not evaluated
+The few-shot examples (`data/fewshot/`) are built from instance 12, so a few-shot prompt would show the model a worked
+answer for the same problem. Its nominal plan and the answers for it are kept, but `HELD_OUT` in `scripts/pddl_utils.py`
+leaves it out of every table and statistic. The evaluated set is 1, 2, 3, 4, 5, 7, 8, 10, 11, 15, 19 (11 problems).

@@ -1,0 +1,77 @@
+== 1. differences in non-trivial failure rate (points) [95% cluster bootstrap]
+  Qwen: thinking on - off, plan shown      +22.5 [+16.4, +28.9]
+  Qwen: thinking on - off, plan hidden     +29.0 [+13.6, +41.8]
+  Gemma: thinking on - off                 +9.9 [+5.9, +13.6]
+  Qwen off: plan shown - hidden            +17.3 [+10.5, +23.9]
+  Qwen on: plan shown - hidden             +10.8 [+3.0, +22.5]
+  Gemma off - Qwen off                     +11.7 [+2.1, +21.7]
+  qwen3.8-27b_nothinking_noplan: few - zero shot +21.6 [+11.1, +31.5]
+  qwen3.8-27b_nothinking_noplan - random edit +7.7 [+3.1, +13.4]
+  qwen3.8-27b_nothinking: few - zero shot  +5.6 [-2.5, +13.9]
+  qwen3.8-27b_nothinking - random edit     +25.0 [+17.7, +32.3]
+  qwen3.8-27b_thinking_noplan: few - zero shot +5.6 [-0.6, +12.1]
+  qwen3.8-27b_thinking_noplan - random edit +36.7 [+21.7, +48.4]
+  qwen3.8-27b_thinking: few - zero shot    +2.5 [-0.6, +6.2]
+  qwen3.8-27b_thinking - random edit       +47.5 [+43.3, +52.2]
+  gemma-4-31b_nothinking: few - zero shot  +5.6 [+0.6, +10.5]
+  gemma-4-31b_nothinking - random edit     +36.7 [+29.3, +43.8]
+  gemma-4-31b_thinking: few - zero shot    +0.6 [-3.1, +4.2]
+  gemma-4-31b_thinking - random edit       +46.6 [+41.5, +51.6]
+
+== 2. reasons for misses
+  qwen3.8-27b_nothinking_noplan       135/324 {'plan still works': 94, 'file unchanged': 34, 'fails for another reason': 5, 'too many changes': 2}
+      by category: {('power_loss', 'plan still works'): 35, ('blocked_path', 'plan still works'): 34, ('communication_loss', 'file unchanged'): 30, ('equipment_fault', 'plan still works'): 14}
+  qwen3.8-27b_nothinking               79/324 {'file unchanged': 41, 'plan still works': 30, 'too many changes': 4, 'fails for another reason': 4}
+      by category: {('communication_loss', 'file unchanged'): 35, ('power_loss', 'plan still works'): 22, ('communication_loss', 'plan still works'): 6, ('power_loss', 'file unchanged'): 4}
+  qwen3.8-27b_thinking_noplan          41/324 {'cut off at token limit': 32, 'plan still works': 5, 'fails for another reason': 2, 'too many changes': 2}
+      by category: {('blocked_path', 'cut off at token limit'): 10, ('communication_loss', 'cut off at token limit'): 8, ('equipment_fault', 'cut off at token limit'): 7, ('power_loss', 'cut off at token limit'): 7}
+  qwen3.8-27b_thinking                  6/324 {'too many changes': 4, 'file unchanged': 2}
+      by category: {('blocked_path', 'too many changes'): 1, ('equipment_fault', 'too many changes'): 1, ('displaced_object', 'too many changes'): 1, ('power_loss', 'too many changes'): 1}
+  gemma-4-31b_nothinking               41/324 {'file unchanged': 32, 'invalid file': 5, 'plan still works': 4}
+      by category: {('communication_loss', 'file unchanged'): 26, ('communication_loss', 'invalid file'): 5, ('communication_loss', 'plan still works'): 4, ('equipment_fault', 'file unchanged'): 3}
+  gemma-4-31b_thinking                  9/324 {'file unchanged': 8, 'invalid file': 1}
+      by category: {('communication_loss', 'file unchanged'): 6, ('blocked_path', 'file unchanged'): 2, ('communication_loss', 'invalid file'): 1}
+  valid answers that change something: 1789, with 1-3 changes: 1772
+  by problem (thinking, plan shown / hidden):
+    qwen3.8-27b_thinking {'1': '29/30', '2': '24/24', '3': '30/30', '4': '30/30', '5': '30/30', '7': '29/30', '8': '30/30', '10': '30/30', '11': '30/30', '15': '28/30', '19': '28/30'}
+    qwen3.8-27b_thinking_noplan {'1': '29/30', '2': '24/24', '3': '30/30', '4': '30/30', '5': '26/30', '7': '26/30', '8': '27/30', '10': '26/30', '11': '30/30', '15': '26/30', '19': '9/30'}
+    gemma-4-31b_thinking {'1': '30/30', '2': '24/24', '3': '29/30', '4': '30/30', '5': '30/30', '7': '30/30', '8': '30/30', '10': '28/30', '11': '30/30', '15': '28/30', '19': '26/30'}
+
+== 3. RQ2 totals
+  answers: 1980  valid changed answers: 1824  failing: 1672  with a causal change: 1672
+  files replanned: 1959 Counter({'recoverable': 1051, 'unrecoverable': 782, 'unknown': 126})
+  replanning of failing answers: Counter({'unrecoverable': 782, 'recoverable': 776, 'unknown': 114})
+  causal changes per failing answer: Counter({1: 1597, 2: 71, 4: 3, 3: 1})
+  single-change answers: 1257
+   removed facts (used by plan, fails): Counter({('True', 'True'): 880, ('False', 'False'): 84})
+   energy (feature, fails): Counter({('lower energy below plan need', 'True'): 262, ('lower energy, still enough', 'False'): 31})
+  category shares of failing answers by setting:
+   qwen3.8-27b_nothinking_noplan      {'displaced_object': 61, 'equipment_fault': 50, 'power_loss': 30, 'communication_loss': 29, 'blocked_path': 26}
+   qwen3.8-27b_nothinking             {'displaced_object': 66, 'equipment_fault': 64, 'blocked_path': 58, 'power_loss': 40, 'communication_loss': 25}
+   qwen3.8-27b_thinking_noplan        {'displaced_object': 66, 'equipment_fault': 59, 'power_loss': 58, 'communication_loss': 54, 'blocked_path': 51}
+   qwen3.8-27b_thinking               {'displaced_object': 66, 'equipment_fault': 66, 'power_loss': 66, 'blocked_path': 65, 'communication_loss': 65}
+   gemma-4-31b_nothinking             {'displaced_object': 66, 'power_loss': 64, 'equipment_fault': 63, 'blocked_path': 62, 'communication_loss': 31}
+   gemma-4-31b_thinking               {'displaced_object': 66, 'equipment_fault': 66, 'power_loss': 66, 'blocked_path': 64, 'communication_loss': 59}
+  top features by group (% of that group's failures):
+   Qwen shown   n=581 {'remove can_traverse used by plan': 20, 'remove visible used by communicate': 16, 'remove at_soil_sample used by plan': 15, 'lower energy below plan need': 14, 'remove on_board used by plan': 12, 'remove at_rock_sample used by plan': 8, 'remove equipped_for_imaging used by plan': 7, 'remove in_sun where plan recharges': 4}
+   Qwen hidden  n=484 {'remove visible used by communicate': 17, 'lower energy below plan need': 16, 'remove can_traverse used by plan': 16, 'remove at_soil_sample used by plan': 14, 'remove at_rock_sample used by plan': 12, 'remove equipped_for_imaging used by plan': 6, 'remove equipped_for_soil_analysis used by plan': 6, 'remove equipped_for_rock_analysis used by plan': 5}
+   Gemma        n=607 {'remove can_traverse used by plan': 19, 'lower energy below plan need': 18, 'remove visible used by communicate': 16, 'remove at_rock_sample used by plan': 12, 'remove equipped_for_imaging used by plan': 10, 'remove at_soil_sample used by plan': 10, 'remove on_board used by plan': 10, 'remove in_sun where plan recharges': 3}
+
+== 4. redundancy (failing answers with exactly one causal change)
+   {'resource': 'camera: another covers its modes', 'spare_exists': False, 'recoverable': 0, 'unrecoverable': 61, 'unknown': 0, 'distinct_changes': 4}
+   {'resource': 'camera: another covers its modes', 'spare_exists': True, 'recoverable': 75, 'unrecoverable': 0, 'unknown': 9, 'distinct_changes': 9}
+   {'resource': 'equipment: another rover has it', 'spare_exists': False, 'recoverable': 0, 'unrecoverable': 74, 'unknown': 0, 'distinct_changes': 10}
+   {'resource': 'equipment: another rover has it', 'spare_exists': True, 'recoverable': 101, 'unrecoverable': 21, 'unknown': 15, 'distinct_changes': 24}
+   {'resource': 'link: another waypoint sees lander', 'spare_exists': True, 'recoverable': 234, 'unrecoverable': 0, 'unknown': 23, 'distinct_changes': 26}
+   {'resource': 'path: same rover has a detour', 'spare_exists': False, 'recoverable': 92, 'unrecoverable': 155, 'unknown': 12, 'distinct_changes': 33}
+
+== 5. which working edits do the models pick? (median position of the first failure, 0-1)
+  blocked_path         mean position: models 0.27, random working edit 0.48; problems where models are earlier 9/10; facts that work 85, picked at least once 50
+  communication_loss   mean position: models 0.41, random working edit 0.49; problems where models are earlier 9/11; facts that work 30, picked at least once 29
+  displaced_object     mean position: models 0.38, random working edit 0.50; problems where models are earlier 10/11; facts that work 55, picked at least once 48
+  equipment_fault      mean position: models 0.16, random working edit 0.29; problems where models are earlier 11/11; facts that work 97, picked at least once 56
+  power_loss           mean position: models 0.43, random working edit 0.53; problems where models are earlier 8/11; facts that work 41, picked at least once 35
+  share of a pair's non-trivial answers that hit its most popular fact: median 0.56
+  distinct (instance, changed fact) among causal changes: 218
+  energy left vs replanning: {'10-19': {'recoverable': 49, 'unknown': 12, 'unrecoverable': 11}, '1-9': {'recoverable': 60, 'unrecoverable': 31, 'unknown': 7}, '20+': {'unknown': 11, 'recoverable': 72}, '0': {'recoverable': 7, 'unrecoverable': 4, 'unknown': 2}}
+  rovers whose path graph is a tree: 33/33

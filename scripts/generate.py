@@ -20,6 +20,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
+from pddl_utils import HELD_OUT
 from prompts import CATEGORIES, build_messages
 from rq2_progress import Progress
 
@@ -46,7 +47,7 @@ def family(model: str) -> str:
 def nominal_instances():
     """Instances whose nominal plan VAL accepted (from results/nominal/summary.csv)."""
     with open(NOMINAL / "summary.csv") as f:
-        return [int(r["problem"].split("-")[1]) for r in csv.DictReader(f) if r["val_valid"] == "True"]
+        return [int(r["problem"].split("-")[1]) for r in csv.DictReader(f) if r["val_valid"] == "True" and r["problem"] != HELD_OUT]
 
 
 def call(url, body, timeout):
