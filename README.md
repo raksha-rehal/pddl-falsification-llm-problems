@@ -13,7 +13,7 @@ so that a correct ("nominal") plan fails. The plan validator VAL checks every an
 You need Linux, Python 3.12 or newer, `git`, `curl`, `cmake`, `make`, a C/C++ compiler, `flex`, `bison` and `patch`.
 
 ```bash
-pip install matplotlib
+pip install matplotlib==3.10.9
 bash scripts/setup_tools.sh   # downloads and builds VAL and Metric-FF into tools/ (about 1 minute)
 bash scripts/reproduce.sh     # about 1.5 minutes
 ```
@@ -21,7 +21,8 @@ bash scripts/reproduce.sh     # about 1.5 minutes
 `reproduce.sh` starts from the stored LLM answers. It checks all of them again with VAL, tests every random edit (the RQ1
 baseline), finds the change that caused each failure, and rebuilds the tables, the figures and every other number in the
 report. It uses the stored replanning results. The output should match the committed files, so `git status` should show no
-changes in the CSV and TeX files under `results/`.
+changes in the CSV, TeX and TXT files under `results/`. The two figure PDFs always show as changed, because they store the date
+on which they were made.
 
 | In the report | File |
 | --- | --- |
