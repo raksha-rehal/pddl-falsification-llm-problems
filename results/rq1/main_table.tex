@@ -2,23 +2,23 @@
 \toprule
 Mode & Prompt & Valid & Unchanged & Plan fails & Cat.\ agree & Non-trivial [95\% CI] & Tokens & Div. \\
 \midrule
-gemma-4-31b, Thinking off & Zero-shot & 97\% & 8\% & 88\% & 88\% & 88\% [81--93] & 933 & 1.63 \\
-gemma-4-31b, Thinking off & Few-shot & 100\% & 3\% & 95\% & 95\% & 95\% [89--98] & 923 & 1.45 \\
-gemma-4-31b, Thinking off & Both & 98\% & 5\% & 92\% & 92\% & 92\% [87--94] & 928 & 1.54 \\
-gemma-4-31b, Thinking on & Zero-shot & 99\% & 1\% & 98\% & 98\% & 98\% [94--100] & 2948 & 1.59 \\
-gemma-4-31b, Thinking on & Few-shot & 100\% & 1\% & 99\% & 99\% & 99\% [95--100] & 2797 & 1.62 \\
-gemma-4-31b, Thinking on & Both & 100\% & 1\% & 99\% & 99\% & 99\% [96--100] & 2847 & 1.60 \\
-qwen3.8-27b, Thinking off & Zero-shot & 100\% & 14\% & 70\% & 69\% & 67\% [58--75] & 849 & 1.86 \\
-qwen3.8-27b, Thinking off & Few-shot & 100\% & 11\% & 81\% & 80\% & 79\% [70--85] & 844 & 2.11 \\
-qwen3.8-27b, Thinking off & Both & 100\% & 13\% & 76\% & 74\% & 73\% [67--78] & 844 & 1.99 \\
-qwen3.8-27b, Thinking off, plan hidden & Zero-shot & 100\% & 13\% & 53\% & 50\% & 49\% [40--58] & 838 & 2.08 \\
-qwen3.8-27b, Thinking off, plan hidden & Few-shot & 100\% & 6\% & 71\% & 70\% & 69\% [60--77] & 840 & 2.21 \\
-qwen3.8-27b, Thinking off, plan hidden & Both & 100\% & 9\% & 62\% & 60\% & 59\% [53--65] & 839 & 2.14 \\
-qwen3.8-27b, Thinking on & Zero-shot & 100\% & 1\% & 99\% & 99\% & 99\% [95--100] & 4601 & 1.77 \\
-qwen3.8-27b, Thinking on & Few-shot & 100\% & 1\% & 99\% & 99\% & 99\% [95--100] & 3258 & 1.90 \\
-qwen3.8-27b, Thinking on & Both & 100\% & 1\% & 99\% & 99\% & 99\% [97--100] & 3671 & 1.83 \\
-qwen3.8-27b, Thinking on, plan hidden & Zero-shot & 92\% & 0\% & 91\% & 90\% & 90\% [83--94] & 13731 & 2.08 \\
-qwen3.8-27b, Thinking on, plan hidden & Few-shot & 99\% & 0\% & 97\% & 97\% & 97\% [92--99] & 9013 & 2.15 \\
-qwen3.8-27b, Thinking on, plan hidden & Both & 96\% & 0\% & 94\% & 93\% & 93\% [89--96] & 11543 & 2.12 \\
+gemma-4-31b, Thinking off & Zero-shot & 96\% & 11\% & 85\% & 85\% & 85\% [79--89] & 1687 & 1.64 \\
+gemma-4-31b, Thinking off & Few-shot & 100\% & 9\% & 89\% & 89\% & 89\% [84--93] & 1687 & 1.44 \\
+gemma-4-31b, Thinking off & Both & 98\% & 10\% & 87\% & 87\% & 87\% [83--90] & 1687 & 1.54 \\
+gemma-4-31b, Thinking on & Zero-shot & 99\% & 2\% & 97\% & 97\% & 97\% [94--99] & 3656 & 1.66 \\
+gemma-4-31b, Thinking on & Few-shot & 100\% & 2\% & 98\% & 98\% & 98\% [94--99] & 3376 & 1.73 \\
+gemma-4-31b, Thinking on & Both & 100\% & 2\% & 98\% & 98\% & 98\% [95--99] & 3488 & 1.69 \\
+qwen3.8-27b, Thinking off & Zero-shot & 100\% & 15\% & 75\% & 74\% & 72\% [65--78] & 1542 & 1.94 \\
+qwen3.8-27b, Thinking off & Few-shot & 100\% & 11\% & 81\% & 80\% & 79\% [72--84] & 1537 & 2.20 \\
+qwen3.8-27b, Thinking off & Both & 100\% & 13\% & 78\% & 77\% & 76\% [71--80] & 1540 & 2.07 \\
+qwen3.8-27b, Thinking off, plan hidden & Zero-shot & 100\% & 14\% & 48\% & 46\% & 45\% [38--53] & 1542 & 2.20 \\
+qwen3.8-27b, Thinking off, plan hidden & Few-shot & 100\% & 7\% & 68\% & 67\% & 67\% [59--73] & 1540 & 2.25 \\
+qwen3.8-27b, Thinking off, plan hidden & Both & 100\% & 10\% & 58\% & 56\% & 56\% [51--61] & 1541 & 2.23 \\
+qwen3.8-27b, Thinking on & Zero-shot & 100\% & 1\% & 99\% & 99\% & 97\% [94--99] & 5685 & 1.93 \\
+qwen3.8-27b, Thinking on & Few-shot & 100\% & 1\% & 99\% & 99\% & 99\% [97--100] & 3775 & 2.00 \\
+qwen3.8-27b, Thinking on & Both & 100\% & 1\% & 99\% & 99\% & 98\% [96--99] & 4658 & 1.97 \\
+qwen3.8-27b, Thinking on, plan hidden & Zero-shot & 87\% & 0\% & 84\% & 83\% & 82\% [76--87] & 15050 & 2.12 \\
+qwen3.8-27b, Thinking on, plan hidden & Few-shot & 93\% & 0\% & 89\% & 89\% & 89\% [83--93] & 10950 & 2.18 \\
+qwen3.8-27b, Thinking on, plan hidden & Both & 90\% & 0\% & 86\% & 86\% & 85\% [81--89] & 13014 & 2.15 \\
 \bottomrule
 \end{tabular}

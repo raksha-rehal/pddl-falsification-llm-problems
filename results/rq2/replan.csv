@@ -29,6 +29,126 @@ gemma-4-31b_nothinking,instance-10__power_loss__few_shot__s2,recoverable,0,48,0.
 gemma-4-31b_nothinking,instance-10__power_loss__zero_shot__s0,recoverable,0,42,0.04,True,
 gemma-4-31b_nothinking,instance-10__power_loss__zero_shot__s1,recoverable,0,42,0.07,True,
 gemma-4-31b_nothinking,instance-10__power_loss__zero_shot__s2,recoverable,0,40,0.28,True,
+gemma-4-31b_nothinking,instance-11__blocked_path__few_shot__s0,unrecoverable,0,,0.04,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__blocked_path__few_shot__s1,unrecoverable,0,,0.04,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__blocked_path__few_shot__s2,unrecoverable,0,,0.04,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__blocked_path__zero_shot__s0,unrecoverable,0,,0.05,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__blocked_path__zero_shot__s1,unrecoverable,0,,0.05,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__blocked_path__zero_shot__s2,unrecoverable,0,,0.05,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__communication_loss__few_shot__s0,recoverable,0,44,0.12,True,
+gemma-4-31b_nothinking,instance-11__communication_loss__few_shot__s1,recoverable,0,44,0.12,True,
+gemma-4-31b_nothinking,instance-11__communication_loss__few_shot__s2,recoverable,0,43,0.13,True,
+gemma-4-31b_nothinking,instance-11__communication_loss__zero_shot__s0,recoverable,0,44,0.12,True,
+gemma-4-31b_nothinking,instance-11__communication_loss__zero_shot__s1,recoverable,0,43,0.13,True,
+gemma-4-31b_nothinking,instance-11__communication_loss__zero_shot__s2,recoverable,0,43,0.13,True,
+gemma-4-31b_nothinking,instance-11__displaced_object__few_shot__s0,unrecoverable,0,,0.13,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__displaced_object__few_shot__s1,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__displaced_object__few_shot__s2,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__displaced_object__zero_shot__s0,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__displaced_object__zero_shot__s1,unrecoverable,0,,0.13,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__displaced_object__zero_shot__s2,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-11__equipment_fault__few_shot__s0,recoverable,0,44,1.67,True,
+gemma-4-31b_nothinking,instance-11__equipment_fault__few_shot__s1,recoverable,0,44,1.63,True,
+gemma-4-31b_nothinking,instance-11__equipment_fault__few_shot__s2,recoverable,0,44,1.67,True,
+gemma-4-31b_nothinking,instance-11__equipment_fault__zero_shot__s0,recoverable,0,44,1.66,True,
+gemma-4-31b_nothinking,instance-11__equipment_fault__zero_shot__s1,recoverable,0,44,1.66,True,
+gemma-4-31b_nothinking,instance-11__equipment_fault__zero_shot__s2,recoverable,0,44,1.64,True,
+gemma-4-31b_nothinking,instance-11__power_loss__few_shot__s0,unknown,2,,2334.87,,timeout 1800s
+gemma-4-31b_nothinking,instance-11__power_loss__few_shot__s1,unknown,2,,2338.9,,timeout 1800s
+gemma-4-31b_nothinking,instance-11__power_loss__few_shot__s2,recoverable,0,43,0.18,True,
+gemma-4-31b_nothinking,instance-11__power_loss__zero_shot__s0,recoverable,0,47,1.32,True,
+gemma-4-31b_nothinking,instance-11__power_loss__zero_shot__s1,unrecoverable,0,,0.11,,problem proven unsolvable
+gemma-4-31b_nothinking,instance-11__power_loss__zero_shot__s2,recoverable,0,43,0.18,True,
+gemma-4-31b_nothinking,instance-12__blocked_path__few_shot__s0,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__blocked_path__few_shot__s1,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__blocked_path__few_shot__s2,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__blocked_path__zero_shot__s0,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__blocked_path__zero_shot__s1,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__blocked_path__zero_shot__s2,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__communication_loss__few_shot__s0,recoverable,0,21,0.11,True,
+gemma-4-31b_nothinking,instance-12__communication_loss__few_shot__s1,recoverable,0,21,0.11,True,
+gemma-4-31b_nothinking,instance-12__communication_loss__few_shot__s2,recoverable,0,21,0.11,True,
+gemma-4-31b_nothinking,instance-12__communication_loss__zero_shot__s0,recoverable,0,26,0.11,True,
+gemma-4-31b_nothinking,instance-12__communication_loss__zero_shot__s1,recoverable,0,26,0.11,True,
+gemma-4-31b_nothinking,instance-12__communication_loss__zero_shot__s2,recoverable,0,26,0.11,True,
+gemma-4-31b_nothinking,instance-12__displaced_object__few_shot__s0,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-12__displaced_object__few_shot__s1,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-12__displaced_object__few_shot__s2,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-12__displaced_object__zero_shot__s0,unrecoverable,0,,0.15,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-12__displaced_object__zero_shot__s1,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-12__displaced_object__zero_shot__s2,unrecoverable,0,,0.11,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-12__equipment_fault__few_shot__s0,recoverable,2,19,431.4,True,
+gemma-4-31b_nothinking,instance-12__equipment_fault__few_shot__s1,recoverable,2,19,418.76,True,
+gemma-4-31b_nothinking,instance-12__equipment_fault__few_shot__s2,recoverable,2,19,438.48,True,
+gemma-4-31b_nothinking,instance-12__equipment_fault__zero_shot__s0,recoverable,2,19,425.83,True,
+gemma-4-31b_nothinking,instance-12__equipment_fault__zero_shot__s1,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__equipment_fault__zero_shot__s2,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__power_loss__few_shot__s0,recoverable,0,23,0.11,True,
+gemma-4-31b_nothinking,instance-12__power_loss__few_shot__s1,recoverable,0,25,0.11,True,
+gemma-4-31b_nothinking,instance-12__power_loss__few_shot__s2,recoverable,0,26,0.11,True,
+gemma-4-31b_nothinking,instance-12__power_loss__zero_shot__s0,recoverable,0,28,0.17,True,
+gemma-4-31b_nothinking,instance-12__power_loss__zero_shot__s1,recoverable,0,20,0.11,True,
+gemma-4-31b_nothinking,instance-12__power_loss__zero_shot__s2,recoverable,0,22,0.11,True,
+gemma-4-31b_nothinking,instance-15__blocked_path__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__blocked_path__few_shot__s1,unknown,2,,2356.56,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__blocked_path__few_shot__s2,unknown,2,,2361.11,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__blocked_path__zero_shot__s0,unknown,2,,2385.37,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__blocked_path__zero_shot__s1,unknown,2,,2351.49,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__blocked_path__zero_shot__s2,unknown,2,,2379.82,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__communication_loss__few_shot__s0,recoverable,0,58,7.67,True,
+gemma-4-31b_nothinking,instance-15__communication_loss__few_shot__s1,recoverable,0,58,8.16,True,
+gemma-4-31b_nothinking,instance-15__communication_loss__few_shot__s2,recoverable,0,58,7.89,True,
+gemma-4-31b_nothinking,instance-15__communication_loss__zero_shot__s0,recoverable,0,58,7.96,True,
+gemma-4-31b_nothinking,instance-15__communication_loss__zero_shot__s1,recoverable,0,58,7.71,True,
+gemma-4-31b_nothinking,instance-15__communication_loss__zero_shot__s2,recoverable,0,58,7.73,True,
+gemma-4-31b_nothinking,instance-15__displaced_object__few_shot__s0,unrecoverable,0,,0.07,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-15__displaced_object__few_shot__s1,unrecoverable,0,,0.07,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-15__displaced_object__few_shot__s2,unrecoverable,0,,0.07,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-15__displaced_object__zero_shot__s0,unrecoverable,0,,0.07,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-15__displaced_object__zero_shot__s1,unrecoverable,0,,0.07,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-15__displaced_object__zero_shot__s2,unrecoverable,0,,0.07,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-15__equipment_fault__few_shot__s0,recoverable,0,57,3.37,True,
+gemma-4-31b_nothinking,instance-15__equipment_fault__few_shot__s1,recoverable,0,57,3.39,True,
+gemma-4-31b_nothinking,instance-15__equipment_fault__few_shot__s2,recoverable,0,57,3.35,True,
+gemma-4-31b_nothinking,instance-15__equipment_fault__zero_shot__s0,recoverable,0,57,3.35,True,
+gemma-4-31b_nothinking,instance-15__equipment_fault__zero_shot__s1,recoverable,0,57,3.38,True,
+gemma-4-31b_nothinking,instance-15__equipment_fault__zero_shot__s2,recoverable,0,57,3.41,True,
+gemma-4-31b_nothinking,instance-15__power_loss__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__power_loss__few_shot__s1,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__power_loss__few_shot__s2,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__power_loss__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__power_loss__zero_shot__s1,unknown,2,,2264.57,,timeout 1800s
+gemma-4-31b_nothinking,instance-15__power_loss__zero_shot__s2,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-19__blocked_path__few_shot__s0,recoverable,2,109,517.54,True,
+gemma-4-31b_nothinking,instance-19__blocked_path__few_shot__s1,recoverable,2,109,497.79,True,
+gemma-4-31b_nothinking,instance-19__blocked_path__few_shot__s2,recoverable,0,97,128.49,True,
+gemma-4-31b_nothinking,instance-19__blocked_path__zero_shot__s0,recoverable,2,109,505.92,True,
+gemma-4-31b_nothinking,instance-19__blocked_path__zero_shot__s1,recoverable,0,87,3.18,True,
+gemma-4-31b_nothinking,instance-19__blocked_path__zero_shot__s2,recoverable,2,109,513.46,True,
+gemma-4-31b_nothinking,instance-19__communication_loss__few_shot__s0,recoverable,0,87,3.21,True,
+gemma-4-31b_nothinking,instance-19__communication_loss__few_shot__s1,recoverable,0,87,3.18,True,
+gemma-4-31b_nothinking,instance-19__communication_loss__few_shot__s2,recoverable,0,87,3.33,True,
+gemma-4-31b_nothinking,instance-19__communication_loss__zero_shot__s0,recoverable,0,87,3.17,True,
+gemma-4-31b_nothinking,instance-19__communication_loss__zero_shot__s1,recoverable,0,87,3.33,True,
+gemma-4-31b_nothinking,instance-19__communication_loss__zero_shot__s2,recoverable,0,87,3.21,True,
+gemma-4-31b_nothinking,instance-19__displaced_object__few_shot__s0,unrecoverable,0,,0.08,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-19__displaced_object__few_shot__s1,unrecoverable,0,,0.05,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-19__displaced_object__few_shot__s2,unrecoverable,0,,0.03,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-19__displaced_object__zero_shot__s0,unrecoverable,0,,0.03,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-19__displaced_object__zero_shot__s1,unrecoverable,0,,0.03,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-19__displaced_object__zero_shot__s2,unrecoverable,0,,0.03,,goal can be simplified to FALSE
+gemma-4-31b_nothinking,instance-19__equipment_fault__few_shot__s0,recoverable,2,101,450.59,True,
+gemma-4-31b_nothinking,instance-19__equipment_fault__few_shot__s1,recoverable,0,87,3.28,True,
+gemma-4-31b_nothinking,instance-19__equipment_fault__few_shot__s2,recoverable,0,87,3.18,True,
+gemma-4-31b_nothinking,instance-19__equipment_fault__zero_shot__s0,recoverable,2,101,454.13,True,
+gemma-4-31b_nothinking,instance-19__equipment_fault__zero_shot__s1,recoverable,2,101,461.21,True,
+gemma-4-31b_nothinking,instance-19__equipment_fault__zero_shot__s2,recoverable,2,101,457.65,True,
+gemma-4-31b_nothinking,instance-19__power_loss__few_shot__s0,unknown,2,,2268.51,,timeout 1800s
+gemma-4-31b_nothinking,instance-19__power_loss__few_shot__s1,unknown,2,,2276.08,,timeout 1800s
+gemma-4-31b_nothinking,instance-19__power_loss__few_shot__s2,unknown,2,,2289.2,,timeout 1800s
+gemma-4-31b_nothinking,instance-19__power_loss__zero_shot__s0,unknown,2,,2293.23,,timeout 1800s
+gemma-4-31b_nothinking,instance-19__power_loss__zero_shot__s1,unknown,2,,2272.04,,timeout 1800s
+gemma-4-31b_nothinking,instance-19__power_loss__zero_shot__s2,unknown,2,,2283.54,,timeout 1800s
 gemma-4-31b_nothinking,instance-1__blocked_path__few_shot__s0,unrecoverable,0,,0.04,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-1__blocked_path__few_shot__s1,unrecoverable,0,,0.06,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-1__blocked_path__few_shot__s2,unrecoverable,0,,0.04,,goal can be simplified to FALSE
@@ -113,12 +233,12 @@ gemma-4-31b_nothinking,instance-3__equipment_fault__few_shot__s2,unrecoverable,0
 gemma-4-31b_nothinking,instance-3__equipment_fault__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-3__equipment_fault__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-3__equipment_fault__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
-gemma-4-31b_nothinking,instance-3__power_loss__few_shot__s0,unknown,5,,7800.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-3__power_loss__few_shot__s0,unknown,2,,9600.0,,timeout 1800s
 gemma-4-31b_nothinking,instance-3__power_loss__few_shot__s1,recoverable,0,14,0.01,True,
-gemma-4-31b_nothinking,instance-3__power_loss__few_shot__s2,unknown,5,,7800.0,,timeout 1800s
-gemma-4-31b_nothinking,instance-3__power_loss__zero_shot__s0,unknown,2,,7800.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-3__power_loss__few_shot__s2,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-3__power_loss__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
 gemma-4-31b_nothinking,instance-3__power_loss__zero_shot__s1,recoverable,2,21,600.02,True,
-gemma-4-31b_nothinking,instance-3__power_loss__zero_shot__s2,unknown,5,,7800.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-3__power_loss__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 gemma-4-31b_nothinking,instance-4__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-4__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-4__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
@@ -167,12 +287,12 @@ gemma-4-31b_nothinking,instance-5__displaced_object__few_shot__s2,unrecoverable,
 gemma-4-31b_nothinking,instance-5__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-5__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_nothinking,instance-5__displaced_object__zero_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
-gemma-4-31b_nothinking,instance-5__equipment_fault__few_shot__s0,unknown,2,,7800.0,,timeout 1800s
-gemma-4-31b_nothinking,instance-5__equipment_fault__few_shot__s1,unknown,4,,7800.0,,timeout 1800s
-gemma-4-31b_nothinking,instance-5__equipment_fault__few_shot__s2,unknown,5,,7800.0,,timeout 1800s
-gemma-4-31b_nothinking,instance-5__equipment_fault__zero_shot__s0,unknown,5,,7800.0,,timeout 1800s
-gemma-4-31b_nothinking,instance-5__equipment_fault__zero_shot__s1,unknown,2,,7800.0,,timeout 1800s
-gemma-4-31b_nothinking,instance-5__equipment_fault__zero_shot__s2,unknown,5,,7800.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-5__equipment_fault__few_shot__s0,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-5__equipment_fault__few_shot__s1,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-5__equipment_fault__few_shot__s2,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-5__equipment_fault__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-5__equipment_fault__zero_shot__s1,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_nothinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 gemma-4-31b_nothinking,instance-5__power_loss__few_shot__s0,recoverable,0,27,0.01,True,
 gemma-4-31b_nothinking,instance-5__power_loss__few_shot__s1,recoverable,0,27,0.02,True,
 gemma-4-31b_nothinking,instance-5__power_loss__few_shot__s2,recoverable,2,26,600.1,True,
@@ -269,6 +389,126 @@ gemma-4-31b_thinking,instance-10__power_loss__few_shot__s2,recoverable,0,40,0.28
 gemma-4-31b_thinking,instance-10__power_loss__zero_shot__s0,recoverable,0,48,0.06,True,
 gemma-4-31b_thinking,instance-10__power_loss__zero_shot__s1,recoverable,0,42,0.05,True,
 gemma-4-31b_thinking,instance-10__power_loss__zero_shot__s2,recoverable,0,40,0.04,True,
+gemma-4-31b_thinking,instance-11__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__blocked_path__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__blocked_path__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__communication_loss__few_shot__s0,recoverable,0,44,0.07,True,
+gemma-4-31b_thinking,instance-11__communication_loss__few_shot__s1,recoverable,2,53,600.1,True,
+gemma-4-31b_thinking,instance-11__communication_loss__few_shot__s2,recoverable,2,53,600.1,True,
+gemma-4-31b_thinking,instance-11__communication_loss__zero_shot__s0,recoverable,0,44,0.07,True,
+gemma-4-31b_thinking,instance-11__communication_loss__zero_shot__s1,recoverable,0,44,0.07,True,
+gemma-4-31b_thinking,instance-11__communication_loss__zero_shot__s2,recoverable,2,53,600.1,True,
+gemma-4-31b_thinking,instance-11__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__displaced_object__few_shot__s1,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-11__equipment_fault__few_shot__s0,recoverable,0,44,1.6,True,
+gemma-4-31b_thinking,instance-11__equipment_fault__few_shot__s1,recoverable,0,44,1.59,True,
+gemma-4-31b_thinking,instance-11__equipment_fault__few_shot__s2,recoverable,0,44,1.76,True,
+gemma-4-31b_thinking,instance-11__equipment_fault__zero_shot__s0,recoverable,0,44,1.6,True,
+gemma-4-31b_thinking,instance-11__equipment_fault__zero_shot__s1,recoverable,0,44,1.63,True,
+gemma-4-31b_thinking,instance-11__equipment_fault__zero_shot__s2,recoverable,0,44,1.62,True,
+gemma-4-31b_thinking,instance-11__power_loss__few_shot__s0,recoverable,2,49,600.1,True,
+gemma-4-31b_thinking,instance-11__power_loss__few_shot__s1,recoverable,0,47,1.3,True,
+gemma-4-31b_thinking,instance-11__power_loss__few_shot__s2,recoverable,2,56,600.1,True,
+gemma-4-31b_thinking,instance-11__power_loss__zero_shot__s0,recoverable,0,43,0.03,True,
+gemma-4-31b_thinking,instance-11__power_loss__zero_shot__s1,unrecoverable,0,,0.01,,problem proven unsolvable
+gemma-4-31b_thinking,instance-11__power_loss__zero_shot__s2,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_thinking,instance-12__blocked_path__few_shot__s0,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__blocked_path__few_shot__s1,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__blocked_path__few_shot__s2,recoverable,0,23,0.01,True,
+gemma-4-31b_thinking,instance-12__blocked_path__zero_shot__s0,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__blocked_path__zero_shot__s1,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__blocked_path__zero_shot__s2,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__communication_loss__few_shot__s0,recoverable,0,26,0.02,True,
+gemma-4-31b_thinking,instance-12__communication_loss__few_shot__s1,recoverable,0,26,0.02,True,
+gemma-4-31b_thinking,instance-12__communication_loss__few_shot__s2,recoverable,0,26,0.01,True,
+gemma-4-31b_thinking,instance-12__communication_loss__zero_shot__s0,recoverable,0,26,0.02,True,
+gemma-4-31b_thinking,instance-12__communication_loss__zero_shot__s1,recoverable,0,26,0.03,True,
+gemma-4-31b_thinking,instance-12__communication_loss__zero_shot__s2,recoverable,0,26,0.01,True,
+gemma-4-31b_thinking,instance-12__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-12__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-12__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-12__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-12__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-12__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-12__equipment_fault__few_shot__s0,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__equipment_fault__few_shot__s1,recoverable,2,19,439.07,True,
+gemma-4-31b_thinking,instance-12__equipment_fault__few_shot__s2,recoverable,0,23,0.03,True,
+gemma-4-31b_thinking,instance-12__equipment_fault__zero_shot__s0,recoverable,2,19,442.6,True,
+gemma-4-31b_thinking,instance-12__equipment_fault__zero_shot__s1,recoverable,2,19,418.84,True,
+gemma-4-31b_thinking,instance-12__equipment_fault__zero_shot__s2,recoverable,2,19,431.48,True,
+gemma-4-31b_thinking,instance-12__power_loss__few_shot__s0,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__power_loss__few_shot__s1,recoverable,0,26,0.03,True,
+gemma-4-31b_thinking,instance-12__power_loss__few_shot__s2,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__power_loss__zero_shot__s0,recoverable,0,23,0.02,True,
+gemma-4-31b_thinking,instance-12__power_loss__zero_shot__s1,recoverable,0,20,0.01,True,
+gemma-4-31b_thinking,instance-12__power_loss__zero_shot__s2,recoverable,0,26,0.02,True,
+gemma-4-31b_thinking,instance-15__blocked_path__few_shot__s0,unknown,2,,2390.49,,timeout 1800s
+gemma-4-31b_thinking,instance-15__blocked_path__few_shot__s1,unknown,2,,2343.98,,timeout 1800s
+gemma-4-31b_thinking,instance-15__blocked_path__few_shot__s2,unknown,2,,2395.02,,timeout 1800s
+gemma-4-31b_thinking,instance-15__blocked_path__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_thinking,instance-15__blocked_path__zero_shot__s1,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_thinking,instance-15__blocked_path__zero_shot__s2,unknown,2,,2361.66,,timeout 1800s
+gemma-4-31b_thinking,instance-15__communication_loss__few_shot__s0,recoverable,0,58,7.63,True,
+gemma-4-31b_thinking,instance-15__communication_loss__few_shot__s1,unknown,2,,2296.89,,timeout 1800s
+gemma-4-31b_thinking,instance-15__communication_loss__few_shot__s2,recoverable,0,58,8.14,True,
+gemma-4-31b_thinking,instance-15__communication_loss__zero_shot__s0,unknown,2,,2275.91,,timeout 1800s
+gemma-4-31b_thinking,instance-15__communication_loss__zero_shot__s1,unknown,2,,2304.17,,timeout 1800s
+gemma-4-31b_thinking,instance-15__communication_loss__zero_shot__s2,unknown,2,,2313.98,,timeout 1800s
+gemma-4-31b_thinking,instance-15__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-15__displaced_object__few_shot__s1,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-15__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-15__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-15__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-15__displaced_object__zero_shot__s2,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-15__equipment_fault__few_shot__s0,recoverable,0,57,3.35,True,
+gemma-4-31b_thinking,instance-15__equipment_fault__few_shot__s1,recoverable,0,57,3.39,True,
+gemma-4-31b_thinking,instance-15__equipment_fault__few_shot__s2,recoverable,0,57,3.38,True,
+gemma-4-31b_thinking,instance-15__equipment_fault__zero_shot__s0,recoverable,0,57,3.4,True,
+gemma-4-31b_thinking,instance-15__equipment_fault__zero_shot__s1,recoverable,0,57,3.21,True,
+gemma-4-31b_thinking,instance-15__equipment_fault__zero_shot__s2,recoverable,0,57,3.32,True,
+gemma-4-31b_thinking,instance-15__power_loss__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+gemma-4-31b_thinking,instance-15__power_loss__few_shot__s1,recoverable,0,60,10.57,True,
+gemma-4-31b_thinking,instance-15__power_loss__few_shot__s2,recoverable,0,62,58.98,True,
+gemma-4-31b_thinking,instance-15__power_loss__zero_shot__s0,recoverable,0,62,60.35,True,
+gemma-4-31b_thinking,instance-15__power_loss__zero_shot__s1,recoverable,0,62,59.8,True,
+gemma-4-31b_thinking,instance-15__power_loss__zero_shot__s2,recoverable,0,60,7.23,True,
+gemma-4-31b_thinking,instance-19__blocked_path__few_shot__s0,recoverable,0,87,3.34,True,
+gemma-4-31b_thinking,instance-19__blocked_path__few_shot__s1,recoverable,2,109,508.9,True,
+gemma-4-31b_thinking,instance-19__blocked_path__few_shot__s2,recoverable,2,109,510.48,True,
+gemma-4-31b_thinking,instance-19__blocked_path__zero_shot__s0,recoverable,0,87,3.46,True,
+gemma-4-31b_thinking,instance-19__blocked_path__zero_shot__s1,recoverable,2,109,518.62,True,
+gemma-4-31b_thinking,instance-19__blocked_path__zero_shot__s2,recoverable,2,109,589.29,True,
+gemma-4-31b_thinking,instance-19__communication_loss__few_shot__s0,recoverable,0,94,1.39,True,
+gemma-4-31b_thinking,instance-19__communication_loss__few_shot__s1,recoverable,0,94,1.5,True,
+gemma-4-31b_thinking,instance-19__communication_loss__few_shot__s2,recoverable,0,96,1.64,True,
+gemma-4-31b_thinking,instance-19__communication_loss__zero_shot__s0,recoverable,0,87,3.23,True,
+gemma-4-31b_thinking,instance-19__communication_loss__zero_shot__s1,recoverable,0,87,3.4,True,
+gemma-4-31b_thinking,instance-19__communication_loss__zero_shot__s2,recoverable,0,94,1.53,True,
+gemma-4-31b_thinking,instance-19__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-19__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-19__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-19__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-19__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-19__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+gemma-4-31b_thinking,instance-19__equipment_fault__few_shot__s0,recoverable,2,101,497.25,True,
+gemma-4-31b_thinking,instance-19__equipment_fault__few_shot__s1,recoverable,2,101,492.38,True,
+gemma-4-31b_thinking,instance-19__equipment_fault__few_shot__s2,recoverable,2,101,545.78,True,
+gemma-4-31b_thinking,instance-19__equipment_fault__zero_shot__s0,recoverable,2,101,552.34,True,
+gemma-4-31b_thinking,instance-19__equipment_fault__zero_shot__s1,recoverable,2,101,543.78,True,
+gemma-4-31b_thinking,instance-19__equipment_fault__zero_shot__s2,recoverable,2,101,552.02,True,
+gemma-4-31b_thinking,instance-19__power_loss__few_shot__s0,recoverable,0,99,17.05,True,
+gemma-4-31b_thinking,instance-19__power_loss__few_shot__s1,recoverable,0,99,16.7,True,
+gemma-4-31b_thinking,instance-19__power_loss__few_shot__s2,recoverable,0,88,2.58,True,
+gemma-4-31b_thinking,instance-19__power_loss__zero_shot__s0,recoverable,0,88,2.57,True,
+gemma-4-31b_thinking,instance-19__power_loss__zero_shot__s1,recoverable,0,88,2.52,True,
+gemma-4-31b_thinking,instance-19__power_loss__zero_shot__s2,recoverable,0,99,18.1,True,
 gemma-4-31b_thinking,instance-1__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_thinking,instance-1__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_thinking,instance-1__blocked_path__few_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
@@ -339,7 +579,7 @@ gemma-4-31b_thinking,instance-3__communication_loss__few_shot__s0,recoverable,2,
 gemma-4-31b_thinking,instance-3__communication_loss__few_shot__s1,recoverable,2,15,600.1,True,
 gemma-4-31b_thinking,instance-3__communication_loss__few_shot__s2,recoverable,2,15,600.18,True,
 gemma-4-31b_thinking,instance-3__communication_loss__zero_shot__s0,recoverable,2,15,600.22,True,
-gemma-4-31b_thinking,instance-3__communication_loss__zero_shot__s1,unknown,4,,1.66,,ff stopped: 
+gemma-4-31b_thinking,instance-3__communication_loss__zero_shot__s1,unknown,2,,1.78,,ff stopped: 
 gemma-4-31b_thinking,instance-3__communication_loss__zero_shot__s2,recoverable,2,15,600.22,True,
 gemma-4-31b_thinking,instance-3__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_thinking,instance-3__displaced_object__few_shot__s1,unrecoverable,0,,0.02,,goal can be simplified to FALSE
@@ -408,11 +648,11 @@ gemma-4-31b_thinking,instance-5__displaced_object__zero_shot__s0,unrecoverable,0
 gemma-4-31b_thinking,instance-5__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_thinking,instance-5__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 gemma-4-31b_thinking,instance-5__equipment_fault__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
-gemma-4-31b_thinking,instance-5__equipment_fault__few_shot__s1,unknown,2,,7800.0,,timeout 1800s
-gemma-4-31b_thinking,instance-5__equipment_fault__few_shot__s2,unknown,4,,7800.0,,timeout 1800s
-gemma-4-31b_thinking,instance-5__equipment_fault__zero_shot__s0,unknown,2,,7800.0,,timeout 1800s
-gemma-4-31b_thinking,instance-5__equipment_fault__zero_shot__s1,unknown,2,,7800.0,,timeout 1800s
-gemma-4-31b_thinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,7800.0,,timeout 1800s
+gemma-4-31b_thinking,instance-5__equipment_fault__few_shot__s1,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_thinking,instance-5__equipment_fault__few_shot__s2,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_thinking,instance-5__equipment_fault__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_thinking,instance-5__equipment_fault__zero_shot__s1,unknown,2,,9600.0,,timeout 1800s
+gemma-4-31b_thinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 gemma-4-31b_thinking,instance-5__power_loss__few_shot__s0,recoverable,0,27,0.03,True,
 gemma-4-31b_thinking,instance-5__power_loss__few_shot__s1,recoverable,0,27,0.01,True,
 gemma-4-31b_thinking,instance-5__power_loss__few_shot__s2,recoverable,0,25,0.02,True,
@@ -478,7 +718,7 @@ gemma-4-31b_thinking,instance-8__power_loss__few_shot__s1,recoverable,0,26,0.03,
 gemma-4-31b_thinking,instance-8__power_loss__few_shot__s2,recoverable,0,32,0.02,True,
 gemma-4-31b_thinking,instance-8__power_loss__zero_shot__s0,recoverable,0,33,0.02,True,
 gemma-4-31b_thinking,instance-8__power_loss__zero_shot__s1,recoverable,0,33,0.03,True,
-gemma-4-31b_thinking,instance-8__power_loss__zero_shot__s2,unknown,5,,7800.0,,timeout 1800s
+gemma-4-31b_thinking,instance-8__power_loss__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking,instance-10__blocked_path__few_shot__s0,recoverable,0,37,0.02,True,
 qwen3.8-27b_nothinking,instance-10__blocked_path__few_shot__s1,recoverable,0,37,0.04,True,
 qwen3.8-27b_nothinking,instance-10__blocked_path__few_shot__s2,recoverable,0,37,0.04,True,
@@ -509,6 +749,126 @@ qwen3.8-27b_nothinking,instance-10__power_loss__few_shot__s2,recoverable,0,40,0.
 qwen3.8-27b_nothinking,instance-10__power_loss__zero_shot__s0,recoverable,0,41,0.05,True,
 qwen3.8-27b_nothinking,instance-10__power_loss__zero_shot__s1,recoverable,0,44,0.05,True,
 qwen3.8-27b_nothinking,instance-10__power_loss__zero_shot__s2,recoverable,0,41,0.05,True,
+qwen3.8-27b_nothinking,instance-11__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__blocked_path__few_shot__s1,recoverable,0,44,1.78,True,
+qwen3.8-27b_nothinking,instance-11__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__blocked_path__zero_shot__s0,recoverable,2,42,544.53,True,
+qwen3.8-27b_nothinking,instance-11__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__blocked_path__zero_shot__s2,recoverable,2,42,539.2,True,
+qwen3.8-27b_nothinking,instance-11__communication_loss__few_shot__s0,recoverable,0,46,0.06,True,
+qwen3.8-27b_nothinking,instance-11__communication_loss__few_shot__s1,recoverable,0,46,0.05,True,
+qwen3.8-27b_nothinking,instance-11__communication_loss__few_shot__s2,recoverable,0,45,0.08,True,
+qwen3.8-27b_nothinking,instance-11__communication_loss__zero_shot__s0,recoverable,2,53,545.96,True,
+qwen3.8-27b_nothinking,instance-11__communication_loss__zero_shot__s1,recoverable,0,45,0.09,True,
+qwen3.8-27b_nothinking,instance-11__communication_loss__zero_shot__s2,recoverable,0,45,0.08,True,
+qwen3.8-27b_nothinking,instance-11__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__equipment_fault__few_shot__s0,recoverable,0,44,1.62,True,
+qwen3.8-27b_nothinking,instance-11__equipment_fault__few_shot__s1,recoverable,0,44,1.62,True,
+qwen3.8-27b_nothinking,instance-11__equipment_fault__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-11__equipment_fault__zero_shot__s0,recoverable,0,44,1.61,True,
+qwen3.8-27b_nothinking,instance-11__equipment_fault__zero_shot__s1,recoverable,0,44,1.63,True,
+qwen3.8-27b_nothinking,instance-11__equipment_fault__zero_shot__s2,recoverable,0,44,1.64,True,
+qwen3.8-27b_nothinking,instance-11__power_loss__few_shot__s0,recoverable,2,56,544.53,True,
+qwen3.8-27b_nothinking,instance-11__power_loss__few_shot__s1,recoverable,2,56,578.62,True,
+qwen3.8-27b_nothinking,instance-11__power_loss__few_shot__s2,recoverable,0,43,0.03,True,
+qwen3.8-27b_nothinking,instance-11__power_loss__zero_shot__s0,recoverable,0,46,0.09,True,
+qwen3.8-27b_nothinking,instance-11__power_loss__zero_shot__s1,recoverable,0,43,0.02,True,
+qwen3.8-27b_nothinking,instance-11__power_loss__zero_shot__s2,recoverable,0,43,0.02,True,
+qwen3.8-27b_nothinking,instance-12__blocked_path__few_shot__s0,recoverable,0,22,0.02,True,
+qwen3.8-27b_nothinking,instance-12__blocked_path__few_shot__s1,recoverable,0,19,0.02,True,
+qwen3.8-27b_nothinking,instance-12__blocked_path__few_shot__s2,recoverable,0,22,0.02,True,
+qwen3.8-27b_nothinking,instance-12__blocked_path__zero_shot__s0,recoverable,0,22,0.01,True,
+qwen3.8-27b_nothinking,instance-12__blocked_path__zero_shot__s1,recoverable,0,22,0.02,True,
+qwen3.8-27b_nothinking,instance-12__blocked_path__zero_shot__s2,recoverable,0,23,0.02,True,
+qwen3.8-27b_nothinking,instance-12__communication_loss__few_shot__s0,recoverable,0,25,0.02,True,
+qwen3.8-27b_nothinking,instance-12__communication_loss__few_shot__s1,recoverable,0,26,0.01,True,
+qwen3.8-27b_nothinking,instance-12__communication_loss__few_shot__s2,recoverable,0,26,0.02,True,
+qwen3.8-27b_nothinking,instance-12__communication_loss__zero_shot__s0,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__communication_loss__zero_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__communication_loss__zero_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-12__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-12__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-12__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-12__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-12__displaced_object__zero_shot__s2,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-12__equipment_fault__few_shot__s0,recoverable,0,22,0.01,True,
+qwen3.8-27b_nothinking,instance-12__equipment_fault__few_shot__s1,recoverable,0,23,0.02,True,
+qwen3.8-27b_nothinking,instance-12__equipment_fault__few_shot__s2,recoverable,0,23,0.02,True,
+qwen3.8-27b_nothinking,instance-12__equipment_fault__zero_shot__s0,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__equipment_fault__zero_shot__s1,recoverable,0,23,0.01,True,
+qwen3.8-27b_nothinking,instance-12__equipment_fault__zero_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__power_loss__few_shot__s0,recoverable,0,20,0.02,True,
+qwen3.8-27b_nothinking,instance-12__power_loss__few_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__power_loss__few_shot__s2,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking,instance-12__power_loss__zero_shot__s0,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking,instance-12__power_loss__zero_shot__s1,recoverable,0,20,0.02,True,
+qwen3.8-27b_nothinking,instance-12__power_loss__zero_shot__s2,recoverable,0,19,0.01,True,
+qwen3.8-27b_nothinking,instance-15__blocked_path__few_shot__s0,recoverable,0,58,11.15,True,
+qwen3.8-27b_nothinking,instance-15__blocked_path__few_shot__s1,unknown,2,,2345.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__blocked_path__few_shot__s2,recoverable,0,58,11.28,True,
+qwen3.8-27b_nothinking,instance-15__blocked_path__zero_shot__s0,unknown,2,,2368.23,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__blocked_path__zero_shot__s1,unknown,2,,2377.81,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__blocked_path__zero_shot__s2,unknown,2,,2383.21,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__communication_loss__few_shot__s0,recoverable,0,58,8.03,True,
+qwen3.8-27b_nothinking,instance-15__communication_loss__few_shot__s1,recoverable,0,58,7.59,True,
+qwen3.8-27b_nothinking,instance-15__communication_loss__few_shot__s2,recoverable,0,58,7.69,True,
+qwen3.8-27b_nothinking,instance-15__communication_loss__zero_shot__s0,recoverable,0,58,7.93,True,
+qwen3.8-27b_nothinking,instance-15__communication_loss__zero_shot__s1,recoverable,0,58,7.77,True,
+qwen3.8-27b_nothinking,instance-15__communication_loss__zero_shot__s2,recoverable,0,58,7.84,True,
+qwen3.8-27b_nothinking,instance-15__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-15__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-15__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-15__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-15__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-15__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-15__equipment_fault__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__equipment_fault__few_shot__s1,recoverable,0,57,3.43,True,
+qwen3.8-27b_nothinking,instance-15__equipment_fault__few_shot__s2,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__equipment_fault__zero_shot__s0,recoverable,0,57,3.44,True,
+qwen3.8-27b_nothinking,instance-15__equipment_fault__zero_shot__s1,recoverable,0,57,3.39,True,
+qwen3.8-27b_nothinking,instance-15__equipment_fault__zero_shot__s2,recoverable,0,57,3.35,True,
+qwen3.8-27b_nothinking,instance-15__power_loss__few_shot__s0,recoverable,0,60,271.9,True,
+qwen3.8-27b_nothinking,instance-15__power_loss__few_shot__s1,recoverable,0,58,8.06,True,
+qwen3.8-27b_nothinking,instance-15__power_loss__few_shot__s2,unknown,2,,2380.34,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__power_loss__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-15__power_loss__zero_shot__s1,recoverable,0,62,64.14,True,
+qwen3.8-27b_nothinking,instance-15__power_loss__zero_shot__s2,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-19__blocked_path__few_shot__s0,recoverable,2,109,522.94,True,
+qwen3.8-27b_nothinking,instance-19__blocked_path__few_shot__s1,recoverable,0,88,89.68,True,
+qwen3.8-27b_nothinking,instance-19__blocked_path__few_shot__s2,recoverable,2,109,524.75,True,
+qwen3.8-27b_nothinking,instance-19__blocked_path__zero_shot__s0,recoverable,2,109,532.32,True,
+qwen3.8-27b_nothinking,instance-19__blocked_path__zero_shot__s1,recoverable,0,88,3.2,True,
+qwen3.8-27b_nothinking,instance-19__blocked_path__zero_shot__s2,recoverable,2,109,534.65,True,
+qwen3.8-27b_nothinking,instance-19__communication_loss__few_shot__s0,recoverable,0,87,3.44,True,
+qwen3.8-27b_nothinking,instance-19__communication_loss__few_shot__s1,recoverable,0,97,126.01,True,
+qwen3.8-27b_nothinking,instance-19__communication_loss__few_shot__s2,recoverable,0,87,3.3,True,
+qwen3.8-27b_nothinking,instance-19__communication_loss__zero_shot__s0,recoverable,0,87,3.31,True,
+qwen3.8-27b_nothinking,instance-19__communication_loss__zero_shot__s1,recoverable,0,87,3.41,True,
+qwen3.8-27b_nothinking,instance-19__communication_loss__zero_shot__s2,recoverable,0,94,1.49,True,
+qwen3.8-27b_nothinking,instance-19__displaced_object__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-19__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-19__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-19__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-19__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-19__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking,instance-19__equipment_fault__few_shot__s0,recoverable,2,101,485.69,True,
+qwen3.8-27b_nothinking,instance-19__equipment_fault__few_shot__s1,recoverable,2,101,481.55,True,
+qwen3.8-27b_nothinking,instance-19__equipment_fault__few_shot__s2,recoverable,2,101,488.68,True,
+qwen3.8-27b_nothinking,instance-19__equipment_fault__zero_shot__s0,recoverable,0,96,3.06,True,
+qwen3.8-27b_nothinking,instance-19__equipment_fault__zero_shot__s1,recoverable,0,96,3.18,True,
+qwen3.8-27b_nothinking,instance-19__equipment_fault__zero_shot__s2,recoverable,0,96,3.01,True,
+qwen3.8-27b_nothinking,instance-19__power_loss__few_shot__s0,recoverable,0,88,2.86,True,
+qwen3.8-27b_nothinking,instance-19__power_loss__few_shot__s1,unknown,2,,2317.23,,timeout 1800s
+qwen3.8-27b_nothinking,instance-19__power_loss__few_shot__s2,recoverable,0,87,3.41,True,
+qwen3.8-27b_nothinking,instance-19__power_loss__zero_shot__s0,recoverable,0,88,3.54,True,
+qwen3.8-27b_nothinking,instance-19__power_loss__zero_shot__s1,recoverable,0,88,2.52,True,
+qwen3.8-27b_nothinking,instance-19__power_loss__zero_shot__s2,recoverable,0,88,3.56,True,
 qwen3.8-27b_nothinking,instance-1__blocked_path__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-1__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-1__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
@@ -593,11 +953,11 @@ qwen3.8-27b_nothinking,instance-3__equipment_fault__few_shot__s2,unrecoverable,0
 qwen3.8-27b_nothinking,instance-3__equipment_fault__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-3__equipment_fault__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-3__equipment_fault__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
-qwen3.8-27b_nothinking,instance-3__power_loss__few_shot__s0,unknown,2,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-3__power_loss__few_shot__s0,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking,instance-3__power_loss__few_shot__s1,recoverable,2,21,600.04,True,
 qwen3.8-27b_nothinking,instance-3__power_loss__few_shot__s2,recoverable,2,15,600.06,True,
 qwen3.8-27b_nothinking,instance-3__power_loss__zero_shot__s0,recoverable,0,11,0.01,True,
-qwen3.8-27b_nothinking,instance-3__power_loss__zero_shot__s1,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-3__power_loss__zero_shot__s1,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking,instance-3__power_loss__zero_shot__s2,recoverable,2,12,600.16,True,
 qwen3.8-27b_nothinking,instance-4__blocked_path__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-4__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
@@ -605,8 +965,8 @@ qwen3.8-27b_nothinking,instance-4__blocked_path__few_shot__s2,unrecoverable,0,,0
 qwen3.8-27b_nothinking,instance-4__blocked_path__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-4__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-4__blocked_path__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
-qwen3.8-27b_nothinking,instance-4__communication_loss__few_shot__s0,unknown,5,,7219.0,,timeout 1800s
-qwen3.8-27b_nothinking,instance-4__communication_loss__few_shot__s1,unknown,5,,7208.4,,timeout 1800s
+qwen3.8-27b_nothinking,instance-4__communication_loss__few_shot__s0,unknown,2,,7453.8,,-s 2 search space empty (not a proof)
+qwen3.8-27b_nothinking,instance-4__communication_loss__few_shot__s1,unknown,2,,7417.5,,-s 2 search space empty (not a proof)
 qwen3.8-27b_nothinking,instance-4__communication_loss__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-4__communication_loss__zero_shot__s0,recoverable,0,8,0.01,True,
 qwen3.8-27b_nothinking,instance-4__communication_loss__zero_shot__s1,recoverable,0,8,0.01,True,
@@ -648,15 +1008,15 @@ qwen3.8-27b_nothinking,instance-5__displaced_object__zero_shot__s0,unrecoverable
 qwen3.8-27b_nothinking,instance-5__displaced_object__zero_shot__s1,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-5__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking,instance-5__equipment_fault__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
-qwen3.8-27b_nothinking,instance-5__equipment_fault__few_shot__s1,unknown,2,,7800.0,,timeout 1800s
-qwen3.8-27b_nothinking,instance-5__equipment_fault__few_shot__s2,unknown,2,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-5__equipment_fault__few_shot__s1,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-5__equipment_fault__few_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking,instance-5__equipment_fault__zero_shot__s0,recoverable,0,24,0.02,True,
-qwen3.8-27b_nothinking,instance-5__equipment_fault__zero_shot__s1,unknown,2,,7800.0,,timeout 1800s
-qwen3.8-27b_nothinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-5__equipment_fault__zero_shot__s1,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking,instance-5__power_loss__few_shot__s0,recoverable,0,24,0.02,True,
 qwen3.8-27b_nothinking,instance-5__power_loss__few_shot__s1,recoverable,0,27,0.02,True,
 qwen3.8-27b_nothinking,instance-5__power_loss__few_shot__s2,recoverable,0,24,0.02,True,
-qwen3.8-27b_nothinking,instance-5__power_loss__zero_shot__s0,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking,instance-5__power_loss__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking,instance-5__power_loss__zero_shot__s1,recoverable,0,24,0.01,True,
 qwen3.8-27b_nothinking,instance-5__power_loss__zero_shot__s2,recoverable,0,25,0.02,True,
 qwen3.8-27b_nothinking,instance-7__blocked_path__few_shot__s0,recoverable,0,18,0.02,True,
@@ -749,6 +1109,126 @@ qwen3.8-27b_nothinking_noplan,instance-10__power_loss__few_shot__s2,recoverable,
 qwen3.8-27b_nothinking_noplan,instance-10__power_loss__zero_shot__s0,recoverable,0,47,0.05,True,
 qwen3.8-27b_nothinking_noplan,instance-10__power_loss__zero_shot__s1,recoverable,0,44,0.06,True,
 qwen3.8-27b_nothinking_noplan,instance-10__power_loss__zero_shot__s2,recoverable,0,47,0.05,True,
+qwen3.8-27b_nothinking_noplan,instance-11__blocked_path__few_shot__s0,recoverable,0,44,1.75,True,
+qwen3.8-27b_nothinking_noplan,instance-11__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__blocked_path__few_shot__s2,recoverable,0,43,0.09,True,
+qwen3.8-27b_nothinking_noplan,instance-11__blocked_path__zero_shot__s0,recoverable,0,46,0.06,True,
+qwen3.8-27b_nothinking_noplan,instance-11__blocked_path__zero_shot__s1,recoverable,0,46,0.08,True,
+qwen3.8-27b_nothinking_noplan,instance-11__blocked_path__zero_shot__s2,recoverable,0,43,0.09,True,
+qwen3.8-27b_nothinking_noplan,instance-11__communication_loss__few_shot__s0,recoverable,0,43,0.1,True,
+qwen3.8-27b_nothinking_noplan,instance-11__communication_loss__few_shot__s1,recoverable,2,45,513.97,True,
+qwen3.8-27b_nothinking_noplan,instance-11__communication_loss__few_shot__s2,recoverable,0,44,0.07,True,
+qwen3.8-27b_nothinking_noplan,instance-11__communication_loss__zero_shot__s0,recoverable,0,43,0.1,True,
+qwen3.8-27b_nothinking_noplan,instance-11__communication_loss__zero_shot__s1,recoverable,0,45,0.08,True,
+qwen3.8-27b_nothinking_noplan,instance-11__communication_loss__zero_shot__s2,recoverable,0,43,0.11,True,
+qwen3.8-27b_nothinking_noplan,instance-11__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__displaced_object__zero_shot__s2,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__equipment_fault__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-11__equipment_fault__few_shot__s1,recoverable,0,43,0.1,True,
+qwen3.8-27b_nothinking_noplan,instance-11__equipment_fault__few_shot__s2,recoverable,0,42,0.17,True,
+qwen3.8-27b_nothinking_noplan,instance-11__equipment_fault__zero_shot__s0,recoverable,0,43,0.08,True,
+qwen3.8-27b_nothinking_noplan,instance-11__equipment_fault__zero_shot__s1,recoverable,0,43,0.08,True,
+qwen3.8-27b_nothinking_noplan,instance-11__equipment_fault__zero_shot__s2,recoverable,0,43,0.08,True,
+qwen3.8-27b_nothinking_noplan,instance-11__power_loss__few_shot__s0,recoverable,0,46,0.05,True,
+qwen3.8-27b_nothinking_noplan,instance-11__power_loss__few_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-11__power_loss__few_shot__s2,recoverable,0,43,0.15,True,
+qwen3.8-27b_nothinking_noplan,instance-11__power_loss__zero_shot__s0,recoverable,0,43,0.1,True,
+qwen3.8-27b_nothinking_noplan,instance-11__power_loss__zero_shot__s1,recoverable,0,43,0.1,True,
+qwen3.8-27b_nothinking_noplan,instance-11__power_loss__zero_shot__s2,recoverable,0,43,0.09,True,
+qwen3.8-27b_nothinking_noplan,instance-12__blocked_path__few_shot__s0,recoverable,0,22,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__blocked_path__few_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__blocked_path__few_shot__s2,recoverable,0,22,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__blocked_path__zero_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__blocked_path__zero_shot__s1,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__blocked_path__zero_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__communication_loss__few_shot__s0,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__communication_loss__few_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__communication_loss__few_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__communication_loss__zero_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__communication_loss__zero_shot__s1,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__communication_loss__zero_shot__s2,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-12__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-12__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-12__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-12__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-12__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-12__equipment_fault__few_shot__s0,recoverable,2,19,474.7,True,
+qwen3.8-27b_nothinking_noplan,instance-12__equipment_fault__few_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__equipment_fault__few_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__equipment_fault__zero_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__equipment_fault__zero_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__equipment_fault__zero_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__power_loss__few_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__power_loss__few_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__power_loss__few_shot__s2,recoverable,0,21,0.01,True,
+qwen3.8-27b_nothinking_noplan,instance-12__power_loss__zero_shot__s0,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__power_loss__zero_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-12__power_loss__zero_shot__s2,recoverable,0,21,0.02,True,
+qwen3.8-27b_nothinking_noplan,instance-15__blocked_path__few_shot__s0,recoverable,0,62,34.64,True,
+qwen3.8-27b_nothinking_noplan,instance-15__blocked_path__few_shot__s1,recoverable,0,58,7.08,True,
+qwen3.8-27b_nothinking_noplan,instance-15__blocked_path__few_shot__s2,recoverable,0,58,7.92,True,
+qwen3.8-27b_nothinking_noplan,instance-15__blocked_path__zero_shot__s0,recoverable,0,58,7.7,True,
+qwen3.8-27b_nothinking_noplan,instance-15__blocked_path__zero_shot__s1,recoverable,0,58,7.56,True,
+qwen3.8-27b_nothinking_noplan,instance-15__blocked_path__zero_shot__s2,recoverable,0,58,7.17,True,
+qwen3.8-27b_nothinking_noplan,instance-15__communication_loss__few_shot__s0,recoverable,0,58,7.79,True,
+qwen3.8-27b_nothinking_noplan,instance-15__communication_loss__few_shot__s1,unknown,2,,2313.56,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-15__communication_loss__few_shot__s2,recoverable,0,58,7.68,True,
+qwen3.8-27b_nothinking_noplan,instance-15__communication_loss__zero_shot__s0,recoverable,0,58,8.55,True,
+qwen3.8-27b_nothinking_noplan,instance-15__communication_loss__zero_shot__s1,recoverable,0,58,8.2,True,
+qwen3.8-27b_nothinking_noplan,instance-15__communication_loss__zero_shot__s2,recoverable,0,58,7.75,True,
+qwen3.8-27b_nothinking_noplan,instance-15__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-15__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-15__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-15__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-15__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-15__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-15__equipment_fault__few_shot__s0,recoverable,0,58,2.25,True,
+qwen3.8-27b_nothinking_noplan,instance-15__equipment_fault__few_shot__s1,recoverable,0,57,3.35,True,
+qwen3.8-27b_nothinking_noplan,instance-15__equipment_fault__few_shot__s2,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-15__equipment_fault__zero_shot__s0,recoverable,0,57,3.53,True,
+qwen3.8-27b_nothinking_noplan,instance-15__equipment_fault__zero_shot__s1,recoverable,0,57,3.76,True,
+qwen3.8-27b_nothinking_noplan,instance-15__equipment_fault__zero_shot__s2,recoverable,0,57,3.42,True,
+qwen3.8-27b_nothinking_noplan,instance-15__power_loss__few_shot__s0,recoverable,0,58,7.91,True,
+qwen3.8-27b_nothinking_noplan,instance-15__power_loss__few_shot__s1,recoverable,0,58,8.36,True,
+qwen3.8-27b_nothinking_noplan,instance-15__power_loss__few_shot__s2,recoverable,0,58,7.75,True,
+qwen3.8-27b_nothinking_noplan,instance-15__power_loss__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-15__power_loss__zero_shot__s1,unrecoverable,0,,0.02,,problem proven unsolvable
+qwen3.8-27b_nothinking_noplan,instance-15__power_loss__zero_shot__s2,unrecoverable,0,,0.02,,problem proven unsolvable
+qwen3.8-27b_nothinking_noplan,instance-19__blocked_path__few_shot__s0,recoverable,0,87,3.09,True,
+qwen3.8-27b_nothinking_noplan,instance-19__blocked_path__few_shot__s1,recoverable,0,82,3.49,True,
+qwen3.8-27b_nothinking_noplan,instance-19__blocked_path__few_shot__s2,recoverable,0,87,3.01,True,
+qwen3.8-27b_nothinking_noplan,instance-19__blocked_path__zero_shot__s0,recoverable,0,87,3.33,True,
+qwen3.8-27b_nothinking_noplan,instance-19__blocked_path__zero_shot__s1,recoverable,0,87,3.01,True,
+qwen3.8-27b_nothinking_noplan,instance-19__blocked_path__zero_shot__s2,recoverable,0,87,3.16,True,
+qwen3.8-27b_nothinking_noplan,instance-19__communication_loss__few_shot__s0,unknown,2,,2350.54,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-19__communication_loss__few_shot__s1,unknown,2,,2342.89,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-19__communication_loss__few_shot__s2,recoverable,0,87,3.15,True,
+qwen3.8-27b_nothinking_noplan,instance-19__communication_loss__zero_shot__s0,recoverable,0,87,3.24,True,
+qwen3.8-27b_nothinking_noplan,instance-19__communication_loss__zero_shot__s1,recoverable,0,87,3.25,True,
+qwen3.8-27b_nothinking_noplan,instance-19__communication_loss__zero_shot__s2,recoverable,0,87,3.43,True,
+qwen3.8-27b_nothinking_noplan,instance-19__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-19__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-19__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-19__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-19__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_nothinking_noplan,instance-19__displaced_object__zero_shot__s2,recoverable,0,87,3.23,True,
+qwen3.8-27b_nothinking_noplan,instance-19__equipment_fault__few_shot__s0,recoverable,0,84,1.31,True,
+qwen3.8-27b_nothinking_noplan,instance-19__equipment_fault__few_shot__s1,recoverable,0,84,1.31,True,
+qwen3.8-27b_nothinking_noplan,instance-19__equipment_fault__few_shot__s2,recoverable,0,84,1.28,True,
+qwen3.8-27b_nothinking_noplan,instance-19__equipment_fault__zero_shot__s0,recoverable,0,96,3.09,True,
+qwen3.8-27b_nothinking_noplan,instance-19__equipment_fault__zero_shot__s1,recoverable,0,96,3.16,True,
+qwen3.8-27b_nothinking_noplan,instance-19__equipment_fault__zero_shot__s2,recoverable,0,87,1.51,True,
+qwen3.8-27b_nothinking_noplan,instance-19__power_loss__few_shot__s0,recoverable,2,94,553.9,True,
+qwen3.8-27b_nothinking_noplan,instance-19__power_loss__few_shot__s1,recoverable,0,100,5.74,True,
+qwen3.8-27b_nothinking_noplan,instance-19__power_loss__few_shot__s2,recoverable,0,88,3.47,True,
+qwen3.8-27b_nothinking_noplan,instance-19__power_loss__zero_shot__s0,recoverable,0,87,3.31,True,
+qwen3.8-27b_nothinking_noplan,instance-19__power_loss__zero_shot__s1,recoverable,0,88,3.18,True,
+qwen3.8-27b_nothinking_noplan,instance-19__power_loss__zero_shot__s2,recoverable,0,87,3.3,True,
 qwen3.8-27b_nothinking_noplan,instance-1__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking_noplan,instance-1__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking_noplan,instance-1__blocked_path__few_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
@@ -890,11 +1370,11 @@ qwen3.8-27b_nothinking_noplan,instance-5__displaced_object__zero_shot__s2,unreco
 qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__few_shot__s2,recoverable,0,24,0.01,True,
-qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__zero_shot__s0,unknown,2,,7800.0,,timeout 1800s
-qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__zero_shot__s1,unknown,2,,7800.0,,timeout 1800s
-qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__zero_shot__s2,unknown,2,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__zero_shot__s1,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-5__equipment_fault__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking_noplan,instance-5__power_loss__few_shot__s0,recoverable,2,26,600.09,True,
-qwen3.8-27b_nothinking_noplan,instance-5__power_loss__few_shot__s1,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_nothinking_noplan,instance-5__power_loss__few_shot__s1,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_nothinking_noplan,instance-5__power_loss__few_shot__s2,recoverable,0,27,0.02,True,
 qwen3.8-27b_nothinking_noplan,instance-5__power_loss__zero_shot__s0,recoverable,0,27,0.01,True,
 qwen3.8-27b_nothinking_noplan,instance-5__power_loss__zero_shot__s1,recoverable,0,25,0.02,True,
@@ -989,6 +1469,126 @@ qwen3.8-27b_thinking,instance-10__power_loss__few_shot__s2,recoverable,0,42,0.04
 qwen3.8-27b_thinking,instance-10__power_loss__zero_shot__s0,recoverable,0,42,0.04,True,
 qwen3.8-27b_thinking,instance-10__power_loss__zero_shot__s1,recoverable,0,42,0.04,True,
 qwen3.8-27b_thinking,instance-10__power_loss__zero_shot__s2,recoverable,0,42,0.04,True,
+qwen3.8-27b_thinking,instance-11__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__blocked_path__zero_shot__s0,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__blocked_path__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__communication_loss__few_shot__s0,recoverable,0,44,0.07,True,
+qwen3.8-27b_thinking,instance-11__communication_loss__few_shot__s1,recoverable,2,53,600.02,True,
+qwen3.8-27b_thinking,instance-11__communication_loss__few_shot__s2,recoverable,0,44,0.06,True,
+qwen3.8-27b_thinking,instance-11__communication_loss__zero_shot__s0,recoverable,0,44,0.07,True,
+qwen3.8-27b_thinking,instance-11__communication_loss__zero_shot__s1,recoverable,0,44,0.06,True,
+qwen3.8-27b_thinking,instance-11__communication_loss__zero_shot__s2,recoverable,2,53,600.03,True,
+qwen3.8-27b_thinking,instance-11__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-11__equipment_fault__few_shot__s0,recoverable,0,44,1.64,True,
+qwen3.8-27b_thinking,instance-11__equipment_fault__few_shot__s1,recoverable,0,44,1.69,True,
+qwen3.8-27b_thinking,instance-11__equipment_fault__few_shot__s2,recoverable,0,44,1.67,True,
+qwen3.8-27b_thinking,instance-11__equipment_fault__zero_shot__s0,recoverable,0,44,1.64,True,
+qwen3.8-27b_thinking,instance-11__equipment_fault__zero_shot__s1,recoverable,0,44,1.86,True,
+qwen3.8-27b_thinking,instance-11__equipment_fault__zero_shot__s2,recoverable,0,44,1.67,True,
+qwen3.8-27b_thinking,instance-11__power_loss__few_shot__s0,recoverable,2,56,600.04,True,
+qwen3.8-27b_thinking,instance-11__power_loss__few_shot__s1,recoverable,2,56,600.04,True,
+qwen3.8-27b_thinking,instance-11__power_loss__few_shot__s2,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-11__power_loss__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-11__power_loss__zero_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-11__power_loss__zero_shot__s2,recoverable,0,46,0.09,True,
+qwen3.8-27b_thinking,instance-12__blocked_path__few_shot__s0,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__blocked_path__few_shot__s1,recoverable,0,22,0.02,True,
+qwen3.8-27b_thinking,instance-12__blocked_path__few_shot__s2,recoverable,0,22,0.02,True,
+qwen3.8-27b_thinking,instance-12__blocked_path__zero_shot__s0,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__blocked_path__zero_shot__s1,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__blocked_path__zero_shot__s2,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__communication_loss__few_shot__s0,recoverable,0,26,0.01,True,
+qwen3.8-27b_thinking,instance-12__communication_loss__few_shot__s1,recoverable,0,26,0.02,True,
+qwen3.8-27b_thinking,instance-12__communication_loss__few_shot__s2,recoverable,0,26,0.02,True,
+qwen3.8-27b_thinking,instance-12__communication_loss__zero_shot__s0,recoverable,0,26,0.02,True,
+qwen3.8-27b_thinking,instance-12__communication_loss__zero_shot__s1,recoverable,0,26,0.01,True,
+qwen3.8-27b_thinking,instance-12__communication_loss__zero_shot__s2,recoverable,0,26,0.01,True,
+qwen3.8-27b_thinking,instance-12__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-12__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-12__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-12__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-12__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-12__displaced_object__zero_shot__s2,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-12__equipment_fault__few_shot__s0,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__equipment_fault__few_shot__s1,recoverable,0,23,0.03,True,
+qwen3.8-27b_thinking,instance-12__equipment_fault__few_shot__s2,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__equipment_fault__zero_shot__s0,recoverable,2,19,472.84,True,
+qwen3.8-27b_thinking,instance-12__equipment_fault__zero_shot__s1,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__equipment_fault__zero_shot__s2,recoverable,2,19,507.17,True,
+qwen3.8-27b_thinking,instance-12__power_loss__few_shot__s0,recoverable,0,25,0.02,True,
+qwen3.8-27b_thinking,instance-12__power_loss__few_shot__s1,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__power_loss__few_shot__s2,recoverable,0,25,0.02,True,
+qwen3.8-27b_thinking,instance-12__power_loss__zero_shot__s0,recoverable,2,27,514.2,True,
+qwen3.8-27b_thinking,instance-12__power_loss__zero_shot__s1,recoverable,0,23,0.02,True,
+qwen3.8-27b_thinking,instance-12__power_loss__zero_shot__s2,recoverable,0,23,0.01,True,
+qwen3.8-27b_thinking,instance-15__blocked_path__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__blocked_path__few_shot__s1,recoverable,0,58,11.24,True,
+qwen3.8-27b_thinking,instance-15__blocked_path__few_shot__s2,recoverable,0,62,39.7,True,
+qwen3.8-27b_thinking,instance-15__blocked_path__zero_shot__s0,recoverable,0,55,3.94,True,
+qwen3.8-27b_thinking,instance-15__blocked_path__zero_shot__s1,recoverable,0,55,4.45,True,
+qwen3.8-27b_thinking,instance-15__blocked_path__zero_shot__s2,recoverable,0,55,4.52,True,
+qwen3.8-27b_thinking,instance-15__communication_loss__few_shot__s0,unknown,2,,2317.62,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__communication_loss__few_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__communication_loss__few_shot__s2,unknown,2,,2367.97,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__communication_loss__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__communication_loss__zero_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__communication_loss__zero_shot__s2,unknown,2,,2355.65,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__equipment_fault__few_shot__s0,recoverable,0,57,3.29,True,
+qwen3.8-27b_thinking,instance-15__equipment_fault__few_shot__s1,recoverable,0,57,3.38,True,
+qwen3.8-27b_thinking,instance-15__equipment_fault__few_shot__s2,recoverable,0,57,3.4,True,
+qwen3.8-27b_thinking,instance-15__equipment_fault__zero_shot__s0,recoverable,0,57,3.37,True,
+qwen3.8-27b_thinking,instance-15__equipment_fault__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-15__equipment_fault__zero_shot__s2,recoverable,0,57,3.23,True,
+qwen3.8-27b_thinking,instance-15__power_loss__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__power_loss__few_shot__s1,unrecoverable,0,,0.02,,problem proven unsolvable
+qwen3.8-27b_thinking,instance-15__power_loss__few_shot__s2,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-15__power_loss__zero_shot__s0,recoverable,0,58,6.29,True,
+qwen3.8-27b_thinking,instance-15__power_loss__zero_shot__s1,recoverable,0,55,2.09,True,
+qwen3.8-27b_thinking,instance-15__power_loss__zero_shot__s2,recoverable,0,62,61.2,True,
+qwen3.8-27b_thinking,instance-19__blocked_path__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-19__blocked_path__few_shot__s1,recoverable,2,109,600.45,True,
+qwen3.8-27b_thinking,instance-19__blocked_path__few_shot__s2,recoverable,2,109,600.43,True,
+qwen3.8-27b_thinking,instance-19__blocked_path__zero_shot__s0,recoverable,2,109,600.43,True,
+qwen3.8-27b_thinking,instance-19__blocked_path__zero_shot__s1,recoverable,2,109,600.44,True,
+qwen3.8-27b_thinking,instance-19__blocked_path__zero_shot__s2,recoverable,2,109,600.42,True,
+qwen3.8-27b_thinking,instance-19__communication_loss__few_shot__s0,recoverable,0,95,8.42,True,
+qwen3.8-27b_thinking,instance-19__communication_loss__few_shot__s1,recoverable,0,88,3.25,True,
+qwen3.8-27b_thinking,instance-19__communication_loss__few_shot__s2,recoverable,0,94,1.49,True,
+qwen3.8-27b_thinking,instance-19__communication_loss__zero_shot__s0,recoverable,0,88,3.3,True,
+qwen3.8-27b_thinking,instance-19__communication_loss__zero_shot__s1,recoverable,0,96,1.59,True,
+qwen3.8-27b_thinking,instance-19__communication_loss__zero_shot__s2,recoverable,0,88,56.73,True,
+qwen3.8-27b_thinking,instance-19__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-19__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-19__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-19__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-19__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-19__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking,instance-19__equipment_fault__few_shot__s0,recoverable,0,87,1.57,True,
+qwen3.8-27b_thinking,instance-19__equipment_fault__few_shot__s1,recoverable,0,87,1.61,True,
+qwen3.8-27b_thinking,instance-19__equipment_fault__few_shot__s2,recoverable,2,112,600.38,True,
+qwen3.8-27b_thinking,instance-19__equipment_fault__zero_shot__s0,recoverable,2,101,600.23,True,
+qwen3.8-27b_thinking,instance-19__equipment_fault__zero_shot__s1,recoverable,2,101,600.24,True,
+qwen3.8-27b_thinking,instance-19__equipment_fault__zero_shot__s2,recoverable,2,101,600.23,True,
+qwen3.8-27b_thinking,instance-19__power_loss__few_shot__s0,recoverable,0,99,17.89,True,
+qwen3.8-27b_thinking,instance-19__power_loss__few_shot__s1,recoverable,0,88,2.57,True,
+qwen3.8-27b_thinking,instance-19__power_loss__few_shot__s2,recoverable,0,86,3.97,True,
+qwen3.8-27b_thinking,instance-19__power_loss__zero_shot__s0,recoverable,0,88,2.72,True,
+qwen3.8-27b_thinking,instance-19__power_loss__zero_shot__s1,recoverable,2,94,600.4,True,
+qwen3.8-27b_thinking,instance-19__power_loss__zero_shot__s2,recoverable,0,86,2.43,True,
 qwen3.8-27b_thinking,instance-1__blocked_path__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking,instance-1__blocked_path__few_shot__s1,unrecoverable,0,,0.03,,goal can be simplified to FALSE
 qwen3.8-27b_thinking,instance-1__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
@@ -1017,7 +1617,7 @@ qwen3.8-27b_thinking,instance-1__power_loss__few_shot__s0,recoverable,0,26,0.03,
 qwen3.8-27b_thinking,instance-1__power_loss__few_shot__s1,recoverable,0,26,0.02,True,
 qwen3.8-27b_thinking,instance-1__power_loss__few_shot__s2,unrecoverable,0,,0.02,,problem proven unsolvable
 qwen3.8-27b_thinking,instance-1__power_loss__zero_shot__s0,recoverable,0,20,0.03,True,
-qwen3.8-27b_thinking,instance-1__power_loss__zero_shot__s1,unknown,5,,6000.17,,timeout 1800s
+qwen3.8-27b_thinking,instance-1__power_loss__zero_shot__s1,unknown,2,,6000.25,,-s 2 search space empty (not a proof)
 qwen3.8-27b_thinking,instance-1__power_loss__zero_shot__s2,recoverable,0,17,0.02,True,
 qwen3.8-27b_thinking,instance-2__blocked_path__few_shot__s0,recoverable,0,9,0.01,True,
 qwen3.8-27b_thinking,instance-2__blocked_path__few_shot__s1,recoverable,0,9,0.01,True,
@@ -1129,10 +1729,10 @@ qwen3.8-27b_thinking,instance-5__displaced_object__zero_shot__s1,unrecoverable,0
 qwen3.8-27b_thinking,instance-5__displaced_object__zero_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking,instance-5__equipment_fault__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_thinking,instance-5__equipment_fault__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
-qwen3.8-27b_thinking,instance-5__equipment_fault__few_shot__s2,unknown,2,,7800.0,,timeout 1800s
-qwen3.8-27b_thinking,instance-5__equipment_fault__zero_shot__s0,unknown,2,,7800.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-5__equipment_fault__few_shot__s2,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-5__equipment_fault__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_thinking,instance-5__equipment_fault__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
-qwen3.8-27b_thinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,7800.0,,timeout 1800s
+qwen3.8-27b_thinking,instance-5__equipment_fault__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_thinking,instance-5__power_loss__few_shot__s0,recoverable,0,27,0.01,True,
 qwen3.8-27b_thinking,instance-5__power_loss__few_shot__s1,recoverable,0,27,0.02,True,
 qwen3.8-27b_thinking,instance-5__power_loss__few_shot__s2,recoverable,0,27,0.01,True,
@@ -1219,7 +1819,7 @@ qwen3.8-27b_thinking_noplan,instance-10__displaced_object__zero_shot__s2,unrecov
 qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__few_shot__s0,recoverable,0,45,0.05,True,
 qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__few_shot__s1,recoverable,0,39,0.18,True,
 qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__few_shot__s2,recoverable,0,39,0.19,True,
-qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__zero_shot__s0,unknown,4,,0.11,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__zero_shot__s0,unknown,2,,0.11,,ff stopped: ff: parsing problem file
 qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__zero_shot__s1,recoverable,0,42,0.69,True,
 qwen3.8-27b_thinking_noplan,instance-10__equipment_fault__zero_shot__s2,recoverable,0,39,0.19,True,
 qwen3.8-27b_thinking_noplan,instance-10__power_loss__few_shot__s0,recoverable,0,42,0.03,True,
@@ -1227,6 +1827,110 @@ qwen3.8-27b_thinking_noplan,instance-10__power_loss__few_shot__s1,recoverable,0,
 qwen3.8-27b_thinking_noplan,instance-10__power_loss__few_shot__s2,recoverable,0,41,0.09,True,
 qwen3.8-27b_thinking_noplan,instance-10__power_loss__zero_shot__s0,recoverable,0,42,0.04,True,
 qwen3.8-27b_thinking_noplan,instance-10__power_loss__zero_shot__s1,recoverable,0,42,0.04,True,
+qwen3.8-27b_thinking_noplan,instance-11__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__blocked_path__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__blocked_path__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__communication_loss__few_shot__s0,recoverable,0,41,0.1,True,
+qwen3.8-27b_thinking_noplan,instance-11__communication_loss__few_shot__s1,recoverable,0,41,0.1,True,
+qwen3.8-27b_thinking_noplan,instance-11__communication_loss__few_shot__s2,recoverable,0,45,0.08,True,
+qwen3.8-27b_thinking_noplan,instance-11__communication_loss__zero_shot__s0,recoverable,0,41,0.09,True,
+qwen3.8-27b_thinking_noplan,instance-11__communication_loss__zero_shot__s1,recoverable,0,41,0.1,True,
+qwen3.8-27b_thinking_noplan,instance-11__communication_loss__zero_shot__s2,recoverable,0,41,0.1,True,
+qwen3.8-27b_thinking_noplan,instance-11__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__equipment_fault__few_shot__s0,recoverable,0,44,1.77,True,
+qwen3.8-27b_thinking_noplan,instance-11__equipment_fault__few_shot__s1,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__equipment_fault__few_shot__s2,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__equipment_fault__zero_shot__s0,recoverable,0,44,1.65,True,
+qwen3.8-27b_thinking_noplan,instance-11__equipment_fault__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__equipment_fault__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-11__power_loss__few_shot__s0,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-11__power_loss__few_shot__s1,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-11__power_loss__few_shot__s2,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-11__power_loss__zero_shot__s0,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-11__power_loss__zero_shot__s1,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-11__power_loss__zero_shot__s2,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-12__blocked_path__few_shot__s0,recoverable,0,22,0.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__blocked_path__few_shot__s2,recoverable,0,22,0.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__blocked_path__zero_shot__s0,recoverable,0,22,0.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__blocked_path__zero_shot__s1,recoverable,0,22,0.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__communication_loss__few_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__communication_loss__few_shot__s1,recoverable,0,21,0.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__communication_loss__few_shot__s2,recoverable,0,21,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__communication_loss__zero_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__communication_loss__zero_shot__s1,recoverable,0,21,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__communication_loss__zero_shot__s2,recoverable,0,25,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__displaced_object__few_shot__s0,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__displaced_object__few_shot__s1,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__displaced_object__few_shot__s2,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__displaced_object__zero_shot__s0,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__displaced_object__zero_shot__s1,unrecoverable,0,,0.0,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-12__equipment_fault__few_shot__s0,recoverable,2,27,600.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__equipment_fault__few_shot__s1,unknown,2,,0.01,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-12__equipment_fault__few_shot__s2,recoverable,2,27,600.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__equipment_fault__zero_shot__s0,recoverable,0,21,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__equipment_fault__zero_shot__s1,recoverable,0,21,0.01,True,
+qwen3.8-27b_thinking_noplan,instance-12__equipment_fault__zero_shot__s2,recoverable,2,27,600.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__power_loss__few_shot__s0,recoverable,2,27,600.03,True,
+qwen3.8-27b_thinking_noplan,instance-12__power_loss__few_shot__s1,recoverable,2,27,600.03,True,
+qwen3.8-27b_thinking_noplan,instance-12__power_loss__few_shot__s2,recoverable,2,27,600.02,True,
+qwen3.8-27b_thinking_noplan,instance-12__power_loss__zero_shot__s1,recoverable,0,22,0.04,True,
+qwen3.8-27b_thinking_noplan,instance-12__power_loss__zero_shot__s2,unknown,2,,0.01,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-15__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__blocked_path__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__blocked_path__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__communication_loss__few_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-15__communication_loss__few_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-15__communication_loss__few_shot__s2,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-15__communication_loss__zero_shot__s0,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-15__communication_loss__zero_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-15__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__equipment_fault__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__equipment_fault__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__equipment_fault__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__equipment_fault__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__equipment_fault__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__equipment_fault__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-15__power_loss__few_shot__s0,unrecoverable,0,,0.02,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-15__power_loss__few_shot__s1,unknown,2,,2400.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-15__power_loss__few_shot__s2,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-15__power_loss__zero_shot__s0,recoverable,0,62,60.58,True,
+qwen3.8-27b_thinking_noplan,instance-15__power_loss__zero_shot__s1,unrecoverable,0,,0.01,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-15__power_loss__zero_shot__s2,unrecoverable,0,,0.02,,problem proven unsolvable
+qwen3.8-27b_thinking_noplan,instance-19__communication_loss__few_shot__s0,unknown,2,,0.03,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__communication_loss__few_shot__s2,unknown,2,,0.02,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__communication_loss__zero_shot__s1,unknown,2,,0.02,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__displaced_object__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__displaced_object__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__displaced_object__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__displaced_object__zero_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__displaced_object__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__displaced_object__zero_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__equipment_fault__few_shot__s0,unknown,2,,0.02,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__equipment_fault__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
+qwen3.8-27b_thinking_noplan,instance-19__equipment_fault__few_shot__s2,unknown,2,,0.02,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__equipment_fault__zero_shot__s0,unknown,2,,0.03,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__equipment_fault__zero_shot__s2,unknown,2,,0.02,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__power_loss__few_shot__s1,unknown,2,,0.02,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-19__power_loss__zero_shot__s0,recoverable,0,86,3.91,True,
+qwen3.8-27b_thinking_noplan,instance-19__power_loss__zero_shot__s2,recoverable,2,101,600.23,True,
 qwen3.8-27b_thinking_noplan,instance-1__blocked_path__few_shot__s0,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-1__blocked_path__few_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-1__blocked_path__few_shot__s2,unrecoverable,0,,0.01,,goal can be simplified to FALSE
@@ -1253,9 +1957,9 @@ qwen3.8-27b_thinking_noplan,instance-1__equipment_fault__zero_shot__s1,unrecover
 qwen3.8-27b_thinking_noplan,instance-1__equipment_fault__zero_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-1__power_loss__few_shot__s0,unrecoverable,0,,0.02,,problem proven unsolvable
 qwen3.8-27b_thinking_noplan,instance-1__power_loss__few_shot__s1,recoverable,0,10,0.01,True,
-qwen3.8-27b_thinking_noplan,instance-1__power_loss__few_shot__s2,unknown,5,,6000.15,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-1__power_loss__zero_shot__s0,unknown,1,,6000.12,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-1__power_loss__zero_shot__s1,unknown,5,,6000.12,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-1__power_loss__few_shot__s2,unknown,2,,6000.21,,-s 2 search space empty (not a proof)
+qwen3.8-27b_thinking_noplan,instance-1__power_loss__zero_shot__s0,unknown,2,,6000.19,,-s 2 search space empty (not a proof)
+qwen3.8-27b_thinking_noplan,instance-1__power_loss__zero_shot__s1,unknown,2,,6000.19,,-s 2 search space empty (not a proof)
 qwen3.8-27b_thinking_noplan,instance-1__power_loss__zero_shot__s2,unrecoverable,0,,0.02,,problem proven unsolvable
 qwen3.8-27b_thinking_noplan,instance-2__blocked_path__few_shot__s0,recoverable,0,8,0.01,True,
 qwen3.8-27b_thinking_noplan,instance-2__blocked_path__few_shot__s1,recoverable,0,8,0.02,True,
@@ -1315,8 +2019,8 @@ qwen3.8-27b_thinking_noplan,instance-3__power_loss__few_shot__s0,unrecoverable,0
 qwen3.8-27b_thinking_noplan,instance-3__power_loss__few_shot__s1,unrecoverable,0,,0.02,,problem proven unsolvable
 qwen3.8-27b_thinking_noplan,instance-3__power_loss__few_shot__s2,unrecoverable,0,,0.01,,problem proven unsolvable
 qwen3.8-27b_thinking_noplan,instance-3__power_loss__zero_shot__s0,recoverable,2,12,600.03,True,
-qwen3.8-27b_thinking_noplan,instance-3__power_loss__zero_shot__s1,unknown,5,,7800.0,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-3__power_loss__zero_shot__s2,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-3__power_loss__zero_shot__s1,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-3__power_loss__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_thinking_noplan,instance-4__blocked_path__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__blocked_path__few_shot__s1,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__blocked_path__few_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
@@ -1324,11 +2028,11 @@ qwen3.8-27b_thinking_noplan,instance-4__blocked_path__zero_shot__s0,unrecoverabl
 qwen3.8-27b_thinking_noplan,instance-4__blocked_path__zero_shot__s1,unrecoverable,0,,0.01,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__blocked_path__zero_shot__s2,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__communication_loss__few_shot__s0,recoverable,0,9,0.02,True,
-qwen3.8-27b_thinking_noplan,instance-4__communication_loss__few_shot__s1,unknown,5,,7242.69,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-4__communication_loss__few_shot__s2,unknown,5,,7210.39,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-4__communication_loss__few_shot__s1,unknown,2,,7410.18,,-s 2 search space empty (not a proof)
+qwen3.8-27b_thinking_noplan,instance-4__communication_loss__few_shot__s2,unknown,2,,7320.15,,-s 2 search space empty (not a proof)
 qwen3.8-27b_thinking_noplan,instance-4__communication_loss__zero_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__communication_loss__zero_shot__s1,recoverable,0,9,0.04,True,
-qwen3.8-27b_thinking_noplan,instance-4__communication_loss__zero_shot__s2,unknown,5,,7211.13,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-4__communication_loss__zero_shot__s2,unknown,2,,7444.03,,-s 2 search space empty (not a proof)
 qwen3.8-27b_thinking_noplan,instance-4__displaced_object__few_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__displaced_object__few_shot__s1,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-4__displaced_object__few_shot__s2,unrecoverable,0,,0.03,,goal can be simplified to FALSE
@@ -1371,16 +2075,16 @@ qwen3.8-27b_thinking_noplan,instance-5__equipment_fault__few_shot__s2,unrecovera
 qwen3.8-27b_thinking_noplan,instance-5__equipment_fault__zero_shot__s0,unrecoverable,0,,0.02,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-5__equipment_fault__zero_shot__s1,unrecoverable,0,,0.04,,goal can be simplified to FALSE
 qwen3.8-27b_thinking_noplan,instance-5__equipment_fault__zero_shot__s2,unrecoverable,0,,0.03,,goal can be simplified to FALSE
-qwen3.8-27b_thinking_noplan,instance-5__power_loss__few_shot__s0,unknown,2,,7800.0,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-5__power_loss__few_shot__s1,unknown,5,,7800.0,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-5__power_loss__few_shot__s2,unknown,5,,7800.0,,timeout 1800s
-qwen3.8-27b_thinking_noplan,instance-5__power_loss__zero_shot__s0,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-5__power_loss__few_shot__s0,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-5__power_loss__few_shot__s1,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-5__power_loss__few_shot__s2,unknown,2,,9600.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-5__power_loss__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_thinking_noplan,instance-5__power_loss__zero_shot__s1,recoverable,0,25,0.03,True,
-qwen3.8-27b_thinking_noplan,instance-5__power_loss__zero_shot__s2,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-5__power_loss__zero_shot__s2,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_thinking_noplan,instance-7__blocked_path__few_shot__s0,recoverable,0,23,0.02,True,
 qwen3.8-27b_thinking_noplan,instance-7__blocked_path__few_shot__s1,recoverable,0,23,0.04,True,
 qwen3.8-27b_thinking_noplan,instance-7__blocked_path__few_shot__s2,unknown,2,,0.2,,ff stopped: ff: parsing problem file
-qwen3.8-27b_thinking_noplan,instance-7__blocked_path__zero_shot__s0,unknown,1,,0.18,,ff stopped: ff: parsing problem file
+qwen3.8-27b_thinking_noplan,instance-7__blocked_path__zero_shot__s0,unknown,2,,0.18,,ff stopped: ff: parsing problem file
 qwen3.8-27b_thinking_noplan,instance-7__blocked_path__zero_shot__s1,recoverable,0,23,0.03,True,
 qwen3.8-27b_thinking_noplan,instance-7__communication_loss__few_shot__s0,recoverable,0,19,0.02,True,
 qwen3.8-27b_thinking_noplan,instance-7__communication_loss__few_shot__s1,recoverable,0,19,0.02,True,
@@ -1425,7 +2129,7 @@ qwen3.8-27b_thinking_noplan,instance-8__displaced_object__zero_shot__s2,unrecove
 qwen3.8-27b_thinking_noplan,instance-8__equipment_fault__few_shot__s0,recoverable,0,32,0.04,True,
 qwen3.8-27b_thinking_noplan,instance-8__equipment_fault__few_shot__s1,recoverable,0,32,0.02,True,
 qwen3.8-27b_thinking_noplan,instance-8__equipment_fault__few_shot__s2,recoverable,0,30,0.04,True,
-qwen3.8-27b_thinking_noplan,instance-8__equipment_fault__zero_shot__s0,unknown,5,,7800.0,,timeout 1800s
+qwen3.8-27b_thinking_noplan,instance-8__equipment_fault__zero_shot__s0,unknown,2,,9600.0,,timeout 1800s
 qwen3.8-27b_thinking_noplan,instance-8__equipment_fault__zero_shot__s2,recoverable,0,32,0.03,True,
 qwen3.8-27b_thinking_noplan,instance-8__power_loss__few_shot__s0,recoverable,0,35,108.33,True,
 qwen3.8-27b_thinking_noplan,instance-8__power_loss__few_shot__s1,recoverable,0,29,0.03,True,

@@ -1,0 +1,236 @@
+Type-checking navigate
+...action passes type checking.
+Type-checking recharge
+...action passes type checking.
+Type-checking sample_soil
+...action passes type checking.
+Type-checking sample_rock
+...action passes type checking.
+Type-checking drop
+...action passes type checking.
+Type-checking calibrate
+...action passes type checking.
+Type-checking take_image
+...action passes type checking.
+Type-checking communicate_soil_data
+...action passes type checking.
+Type-checking communicate_rock_data
+...action passes type checking.
+Type-checking communicate_image_data
+...action passes type checking.
+Checking plan: /home/jovyan/Desktop/pddl-falsification-llm-problems/results/nominal/instance-12.plan
+Plan to validate:
+
+Plan size: 21
+1:
+(navigate rover2 waypoint7 waypoint0)
+ 
+2:
+(navigate rover3 waypoint7 waypoint3)
+ 
+3:
+(calibrate rover2 camera1 objective1 waypoint0)
+ 
+4:
+(calibrate rover3 camera3 objective3 waypoint3)
+ 
+5:
+(sample_soil rover2 rover2store waypoint0)
+ 
+6:
+(sample_rock rover3 rover3store waypoint3)
+ 
+7:
+(navigate rover2 waypoint0 waypoint7)
+ 
+8:
+(communicate_soil_data rover2 general waypoint0 waypoint7 waypoint2)
+ 
+9:
+(communicate_rock_data rover3 general waypoint3 waypoint3 waypoint2)
+ 
+10:
+(navigate rover1 waypoint4 waypoint6)
+ 
+11:
+(sample_rock rover1 rover1store waypoint6)
+ 
+12:
+(navigate rover1 waypoint6 waypoint4)
+ 
+13:
+(communicate_rock_data rover1 general waypoint6 waypoint4 waypoint2)
+ 
+14:
+(take_image rover3 waypoint3 objective2 camera3 low_res)
+ 
+15:
+(calibrate rover3 camera3 objective3 waypoint3)
+ 
+16:
+(take_image rover3 waypoint3 objective3 camera3 low_res)
+ 
+17:
+(communicate_image_data rover3 general objective2 low_res waypoint3 waypoint2)
+ 
+18:
+(communicate_image_data rover3 general objective3 low_res waypoint3 waypoint2)
+ 
+19:
+(navigate rover2 waypoint7 waypoint3)
+ 
+20:
+(take_image rover2 waypoint3 objective1 camera1 high_res)
+ 
+21:
+(communicate_image_data rover2 general objective1 high_res waypoint3 waypoint2)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (at rover2 waypoint7)
+Adding (at rover2 waypoint0)
+Updating (energy rover2) (50) by 8 decrease
+
+Checking next happening (time 2)
+Deleting (at rover3 waypoint7)
+Adding (at rover3 waypoint3)
+Updating (energy rover3) (50) by 8 decrease
+
+Checking next happening (time 3)
+Adding (calibrated camera1 rover2)
+Updating (energy rover2) (42) by 2 decrease
+
+Checking next happening (time 4)
+Adding (calibrated camera3 rover3)
+Updating (energy rover3) (42) by 2 decrease
+
+Checking next happening (time 5)
+Deleting (empty rover2store)
+Deleting (at_soil_sample waypoint0)
+Adding (full rover2store)
+Adding (have_soil_analysis rover2 waypoint0)
+Updating (energy rover2) (40) by 3 decrease
+
+Checking next happening (time 6)
+Deleting (empty rover3store)
+Deleting (at_rock_sample waypoint3)
+Adding (full rover3store)
+Adding (have_rock_analysis rover3 waypoint3)
+Updating (energy rover3) (40) by 5 decrease
+
+Checking next happening (time 7)
+Deleting (at rover2 waypoint0)
+Adding (at rover2 waypoint7)
+Updating (energy rover2) (37) by 8 decrease
+
+Checking next happening (time 8)
+WARNING: (communicate_soil_data rover2 general waypoint0 waypoint7 waypoint2) adds and deletes the literal (available rover2)
+WARNING: (communicate_soil_data rover2 general waypoint0 waypoint7 waypoint2) adds and deletes the literal (channel_free general)
+Deleting (available rover2)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint0)
+Adding (available rover2)
+Updating (energy rover2) (29) by 4 decrease
+
+Checking next happening (time 9)
+WARNING: (communicate_rock_data rover3 general waypoint3 waypoint3 waypoint2) adds and deletes the literal (available rover3)
+WARNING: (communicate_rock_data rover3 general waypoint3 waypoint3 waypoint2) adds and deletes the literal (channel_free general)
+Deleting (available rover3)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint3)
+Adding (available rover3)
+Updating (energy rover3) (35) by 4 decrease
+
+Checking next happening (time 10)
+Deleting (at rover1 waypoint4)
+Adding (at rover1 waypoint6)
+Updating (energy rover1) (50) by 8 decrease
+
+Checking next happening (time 11)
+Deleting (empty rover1store)
+Deleting (at_rock_sample waypoint6)
+Adding (full rover1store)
+Adding (have_rock_analysis rover1 waypoint6)
+Updating (energy rover1) (42) by 5 decrease
+
+Checking next happening (time 12)
+Deleting (at rover1 waypoint6)
+Adding (at rover1 waypoint4)
+Updating (energy rover1) (37) by 8 decrease
+
+Checking next happening (time 13)
+WARNING: (communicate_rock_data rover1 general waypoint6 waypoint4 waypoint2) adds and deletes the literal (available rover1)
+WARNING: (communicate_rock_data rover1 general waypoint6 waypoint4 waypoint2) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint6)
+Adding (available rover1)
+Updating (energy rover1) (29) by 4 decrease
+
+Checking next happening (time 14)
+Deleting (calibrated camera3 rover3)
+Adding (have_image rover3 objective2 low_res)
+Updating (energy rover3) (31) by 1 decrease
+
+Checking next happening (time 15)
+Adding (calibrated camera3 rover3)
+Updating (energy rover3) (30) by 2 decrease
+
+Checking next happening (time 16)
+Deleting (calibrated camera3 rover3)
+Adding (have_image rover3 objective3 low_res)
+Updating (energy rover3) (28) by 1 decrease
+
+Checking next happening (time 17)
+WARNING: (communicate_image_data rover3 general objective2 low_res waypoint3 waypoint2) adds and deletes the literal (available rover3)
+WARNING: (communicate_image_data rover3 general objective2 low_res waypoint3 waypoint2) adds and deletes the literal (channel_free general)
+Deleting (available rover3)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective2 low_res)
+Adding (available rover3)
+Updating (energy rover3) (27) by 6 decrease
+
+Checking next happening (time 18)
+WARNING: (communicate_image_data rover3 general objective3 low_res waypoint3 waypoint2) adds and deletes the literal (available rover3)
+WARNING: (communicate_image_data rover3 general objective3 low_res waypoint3 waypoint2) adds and deletes the literal (channel_free general)
+Deleting (available rover3)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective3 low_res)
+Adding (available rover3)
+Updating (energy rover3) (21) by 6 decrease
+
+Checking next happening (time 19)
+Deleting (at rover2 waypoint7)
+Adding (at rover2 waypoint3)
+Updating (energy rover2) (25) by 8 decrease
+
+Checking next happening (time 20)
+Deleting (calibrated camera1 rover2)
+Adding (have_image rover2 objective1 high_res)
+Updating (energy rover2) (17) by 1 decrease
+
+Checking next happening (time 21)
+WARNING: (communicate_image_data rover2 general objective1 high_res waypoint3 waypoint2) adds and deletes the literal (available rover2)
+WARNING: (communicate_image_data rover2 general objective1 high_res waypoint3 waypoint2) adds and deletes the literal (channel_free general)
+Deleting (available rover2)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective1 high_res)
+Adding (available rover2)
+Updating (energy rover2) (16) by 6 decrease
+Plan executed successfully - checking goal
+Plan valid
+Final value: 0 
+
+Successful plans:
+Value: 0
+ /home/jovyan/Desktop/pddl-falsification-llm-problems/results/nominal/instance-12.plan 0 
+

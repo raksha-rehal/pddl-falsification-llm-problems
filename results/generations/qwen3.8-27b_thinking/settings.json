@@ -3,6 +3,7 @@
   "thinking": true,
   "reasoning_effort": "xhigh",
   "max_tokens": 32768,
+  "plan_shown": true,
   "temperature": 1.0,
   "top_p": 0.95,
   "top_k": 20,

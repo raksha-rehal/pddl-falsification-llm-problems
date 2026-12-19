@@ -15,13 +15,20 @@ results/rq2/replans/<run>/<job_id>.plan. Progress is shown in the Claude status 
 Resume mode (--resume) re-runs only the problems still "unknown" in replan.csv, with every setting in
 --settings at the same time; the first conclusive answer wins.
 
-Usage: python scripts/rq2_replan.py [--timeout 300]
+Add mode (--add) keeps the answers already in replan.csv and only runs problems not in it yet.
+
+Memory: the container is killed above 64 GB, so when all searches together pass --mem-gb, the largest
+one is stopped and noted as "out of memory" (status unknown).
+
+Usage: python scripts/rq2_replan.py [--timeout 300] [--add]
        python scripts/rq2_replan.py --resume --settings 1 2 4 5 --timeout 1800
 """
 import argparse
 import csv
 import re
+import os
 import subprocess
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -30,7 +37,7 @@ from rq2_progress import Progress
 
 ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = ROOT / "data" / "rovers-numeric" / "domain.pddl"
-FF = ROOT / "tools" / "Metric-FF-v2.1" / "ff"
+FF = ROOT / "tools" / "Metric-FF-v2.1-fixed" / "ff"   # one-line memory fix, see metric-ff-metric-fix.patch
 VAL = ROOT / "tools" / "VAL" / "build" / "bin" / "Validate"
 GEN = ROOT / "results" / "generations"
 OUT = ROOT / "results" / "rq2"
@@ -46,14 +53,50 @@ UNSOLVABLE = ("goal can be simplified to FALSE", "problem proven unsolvable",
               "search space empty", "Problem unsolvable")
 
 
+RUNNING = {}            # running searches: pid -> Popen
+OOM = set()             # pids stopped by the memory guard
+LOCK = threading.Lock()
+
+
+def memory_guard(cap_gb: float):
+    page = os.sysconf("SC_PAGE_SIZE")
+    while True:
+        time.sleep(0.5)
+        with LOCK:
+            mem = {}
+            for pid in RUNNING:
+                try:
+                    with open(f"/proc/{pid}/statm") as f:
+                        mem[pid] = int(f.read().split()[1]) * page / 1e9
+                except (OSError, IndexError):
+                    pass
+            while mem and sum(mem.values()) > cap_gb:
+                pid = max(mem, key=mem.get)
+                mem.pop(pid)
+                OOM.add(pid)
+                RUNNING[pid].kill()
+
+
 def run_ff(problem: Path, setting: str, timeout: int):
     """Returns (status, plan_lines, seconds, note)."""
     t0 = time.time()
+    with LOCK:
+        p = subprocess.Popen([str(FF), "-s", setting, "-o", str(DOMAIN), "-f", str(problem)],
+                             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, errors="replace")
+        RUNNING[p.pid] = p
     try:
-        out = subprocess.run([str(FF), "-s", setting, "-o", str(DOMAIN), "-f", str(problem)],
-                             capture_output=True, text=True, timeout=timeout).stdout
+        out = p.communicate(timeout=timeout)[0]
     except subprocess.TimeoutExpired:
+        p.kill()
+        p.communicate()
         return "unknown", None, timeout, f"timeout {timeout}s"
+    finally:
+        with LOCK:
+            RUNNING.pop(p.pid, None)
+            oom = p.pid in OOM
+            OOM.discard(p.pid)
+    if oom:
+        return "unknown", None, time.time() - t0, "out of memory"
     secs = time.time() - t0
     if "found legal plan" in out:
         steps = re.findall(r"^\s*(?:step\s+)?\d+:\s+(.+)$", out.split("found legal plan", 1)[1], re.M)
@@ -78,21 +121,26 @@ def val_ok(problem: Path, plan: Path) -> bool:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--timeout", type=int, default=300, help="seconds per problem per tier")
-    ap.add_argument("--workers", type=int, default=500, help="parallel planner runs (default: all at once)")
+    ap.add_argument("--workers", type=int, default=60, help="parallel planner runs")
+    ap.add_argument("--mem-gb", type=float, default=48, help="memory cap for all searches together")
+    ap.add_argument("--add", action="store_true", help="keep replan.csv, only run problems not in it")
     ap.add_argument("--resume", action="store_true", help="only re-run unknowns from replan.csv")
     ap.add_argument("--settings", nargs="*", default=["1", "2", "4", "5"], help="settings for --resume")
     args = ap.parse_args()
+    threading.Thread(target=memory_guard, args=(args.mem_gb,), daemon=True).start()
 
     problems = sorted(p for p in GEN.glob("*/problems/*.pddl") if not p.parent.parent.name.startswith("_"))
     rows = {p: {"run": p.parent.parent.name, "job_id": p.stem, "status": "unknown", "setting": "",
                 "plan_len": "", "seconds": 0.0, "val_valid": "", "note": "not run"} for p in problems}
     total_jobs = len(problems)
     tiers = TIERS
-    if args.resume:
+    if args.resume or args.add:
         old = {(r["run"], r["job_id"]): r for r in csv.DictReader(open(OUT / "replan.csv"))}
         for p, r in rows.items():
-            r.update(old[(r["run"], r["job_id"])])
+            r.update(old.get((r["run"], r["job_id"]), {}))
             r["seconds"] = float(r["seconds"] or 0)
+        new = {p for p, r in rows.items() if (r["run"], r["job_id"]) not in old}
+    if args.resume:
         tiers = [args.settings]
 
     def counts():
@@ -101,7 +149,7 @@ def main():
             c[r["status"] if r["status"] in c else "unknown"] += 1
         return c
 
-    todo = [p for p in problems if rows[p]["status"] == "unknown"]
+    todo = [p for p in problems if rows[p]["status"] == "unknown" and (not args.add or p in new)]
     for tier, settings in enumerate(tiers, 1):
         if not todo:
             break

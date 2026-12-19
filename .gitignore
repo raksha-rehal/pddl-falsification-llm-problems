@@ -2,7 +2,7 @@ tools/
 .ipynb_checkpoints/
 __pycache__/
 results/generations/_*/
-results/_*.log
+results/_*
 .claude/settings.local.json
 results/rq2/_progress*
 *.zip

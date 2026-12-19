@@ -9,3 +9,13 @@ instance-7,3,6,2,2,100,30,22,1,2,4,50,50,6,ok,0.009,18,3,0,True
 instance-8,4,6,4,3,133,40,26,3,3,4,50,50,8,ok,0.022,27,6,0,True
 instance-9,4,7,5,3,156,48,32,1,5,5,50,50,8,timeout,300,,,,
 instance-10,4,7,6,4,148,40,28,2,4,5,50,50,11,ok,0.035,41,11,0,True
+instance-11,4,8,4,3,174,56,42,4,4,6,50,50,9,ok,2,43,14,5,True
+instance-12,4,8,4,4,166,54,40,2,1,6,50,50,6,ok,0,21,6,0,True
+instance-13,4,9,5,4,200,62,50,2,4,7,50,50,12,no plan: -s 0 timeout; -s 1 timeout; -s 2 timeout; -s 3 timeout; -s 4 timeout; -s 5 timeout,3602,,,,
+instance-14,4,10,5,4,217,70,58,2,4,5,50,50,8,no plan: -s 0 timeout; -s 1 timeout; -s 2 timeout; -s 3 timeout; -s 4 timeout; -s 5 timeout,3604,,,,
+instance-15,4,11,4,5,255,80,72,6,7,5,50,50,10,ok,8,58,23,7,True
+instance-16,4,12,4,5,267,88,76,3,8,8,50,50,11,no plan: -s 0 timeout; -s 1 timeout; -s 2 timeout; -s 3 timeout; -s 4 timeout; -s 5 timeout,3602,,,,
+instance-17,6,15,7,6,398,160,104,3,8,13,50,50,13,no plan: -s 0 timeout; -s 1 timeout; -s 2 timeout; -s 3 timeout; -s 4 timeout; -s 5 out of memory after 53 min,3604,,,,
+instance-18,6,20,7,7,560,224,146,6,13,11,50,50,11,no plan: -s 0 out of memory after 55 min; -s 1 timeout; -s 2 timeout; -s 3 timeout; -s 4 timeout; -s 5 timeout,3600,,,,
+instance-19,6,20,7,8,578,228,156,9,10,6,50,50,17,ok,4,87,28,7,True
+instance-20,8,25,7,8,834,382,206,8,14,9,50,50,20,no plan: -s 0 timeout; -s 1 timeout; -s 2 timeout; -s 3 timeout; -s 4 timeout; -s 5 timeout,3602,,,,

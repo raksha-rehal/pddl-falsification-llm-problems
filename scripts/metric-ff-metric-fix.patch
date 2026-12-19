@@ -1,0 +1,11 @@
+--- tools/Metric-FF-v2.1/scan-fct_pddl.y	2022-01-29 11:55:17.000000000 +0000
++++ tools/Metric-FF-v2.1-fixed/scan-fct_pddl.y	2026-11-17 00:48:04.923902568 +0000
+@@ -287,7 +287,7 @@
+     exit( 1 );
+   }
+ 
+-  gparse_optimization = $3;
++  gparse_optimization = strcpy((char *) malloc(strlen($3) + 1), $3);
+   gparse_metric = $4;
+ 
+ }

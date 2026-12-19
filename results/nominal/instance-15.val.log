@@ -1,0 +1,550 @@
+Type-checking navigate
+...action passes type checking.
+Type-checking recharge
+...action passes type checking.
+Type-checking sample_soil
+...action passes type checking.
+Type-checking sample_rock
+...action passes type checking.
+Type-checking drop
+...action passes type checking.
+Type-checking calibrate
+...action passes type checking.
+Type-checking take_image
+...action passes type checking.
+Type-checking communicate_soil_data
+...action passes type checking.
+Type-checking communicate_rock_data
+...action passes type checking.
+Type-checking communicate_image_data
+...action passes type checking.
+Checking plan: /home/jovyan/Desktop/pddl-falsification-llm-problems/results/nominal/instance-15.plan
+Plan to validate:
+
+Plan size: 58
+1:
+(navigate rover0 waypoint4 waypoint5)
+ 
+2:
+(calibrate rover0 camera1 objective4 waypoint5)
+ 
+3:
+(navigate rover2 waypoint6 waypoint10)
+ 
+4:
+(sample_soil rover2 rover2store waypoint10)
+ 
+5:
+(navigate rover2 waypoint10 waypoint6)
+ 
+6:
+(communicate_soil_data rover2 general waypoint10 waypoint6 waypoint9)
+ 
+7:
+(sample_soil rover0 rover0store waypoint5)
+ 
+8:
+(navigate rover0 waypoint5 waypoint4)
+ 
+9:
+(drop rover0 rover0store)
+ 
+10:
+(communicate_soil_data rover0 general waypoint5 waypoint4 waypoint9)
+ 
+11:
+(take_image rover0 waypoint4 objective1 camera1 low_res)
+ 
+12:
+(calibrate rover0 camera1 objective4 waypoint4)
+ 
+13:
+(take_image rover0 waypoint4 objective1 camera1 high_res)
+ 
+14:
+(communicate_image_data rover0 general objective1 low_res waypoint4 waypoint9)
+ 
+15:
+(communicate_image_data rover0 general objective1 high_res waypoint4 waypoint9)
+ 
+16:
+(navigate rover3 waypoint4 waypoint2)
+ 
+17:
+(sample_rock rover3 rover3store waypoint2)
+ 
+18:
+(navigate rover3 waypoint2 waypoint4)
+ 
+19:
+(drop rover3 rover3store)
+ 
+20:
+(communicate_rock_data rover3 general waypoint2 waypoint4 waypoint9)
+ 
+21:
+(navigate rover3 waypoint4 waypoint1)
+ 
+22:
+(sample_rock rover3 rover3store waypoint1)
+ 
+23:
+(drop rover3 rover3store)
+ 
+24:
+(navigate rover0 waypoint4 waypoint2)
+ 
+25:
+(recharge rover0 waypoint2)
+ 
+26:
+(sample_soil rover0 rover0store waypoint2)
+ 
+27:
+(navigate rover0 waypoint2 waypoint4)
+ 
+28:
+(drop rover0 rover0store)
+ 
+29:
+(navigate rover0 waypoint4 waypoint0)
+ 
+30:
+(recharge rover0 waypoint0)
+ 
+31:
+(navigate rover0 waypoint0 waypoint4)
+ 
+32:
+(communicate_soil_data rover0 general waypoint2 waypoint4 waypoint9)
+ 
+33:
+(navigate rover0 waypoint4 waypoint0)
+ 
+34:
+(recharge rover0 waypoint0)
+ 
+35:
+(sample_soil rover0 rover0store waypoint0)
+ 
+36:
+(navigate rover0 waypoint0 waypoint4)
+ 
+37:
+(drop rover0 rover0store)
+ 
+38:
+(communicate_soil_data rover0 general waypoint0 waypoint4 waypoint9)
+ 
+39:
+(navigate rover2 waypoint6 waypoint9)
+ 
+40:
+(drop rover2 rover2store)
+ 
+41:
+(navigate rover2 waypoint9 waypoint8)
+ 
+42:
+(sample_soil rover2 rover2store waypoint8)
+ 
+43:
+(communicate_soil_data rover2 general waypoint8 waypoint8 waypoint9)
+ 
+44:
+(navigate rover3 waypoint1 waypoint10)
+ 
+45:
+(recharge rover3 waypoint10)
+ 
+46:
+(navigate rover3 waypoint10 waypoint1)
+ 
+47:
+(navigate rover3 waypoint1 waypoint4)
+ 
+48:
+(navigate rover3 waypoint4 waypoint0)
+ 
+49:
+(recharge rover3 waypoint0)
+ 
+50:
+(navigate rover3 waypoint0 waypoint4)
+ 
+51:
+(communicate_rock_data rover3 general waypoint1 waypoint4 waypoint9)
+ 
+52:
+(navigate rover3 waypoint4 waypoint0)
+ 
+53:
+(recharge rover3 waypoint0)
+ 
+54:
+(recharge rover3 waypoint0)
+ 
+55:
+(navigate rover3 waypoint0 waypoint4)
+ 
+56:
+(navigate rover3 waypoint4 waypoint8)
+ 
+57:
+(sample_rock rover3 rover3store waypoint8)
+ 
+58:
+(communicate_rock_data rover3 general waypoint8 waypoint8 waypoint9)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (at rover0 waypoint4)
+Adding (at rover0 waypoint5)
+Updating (energy rover0) (50) by 8 decrease
+
+Checking next happening (time 2)
+Adding (calibrated camera1 rover0)
+Updating (energy rover0) (42) by 2 decrease
+
+Checking next happening (time 3)
+Deleting (at rover2 waypoint6)
+Adding (at rover2 waypoint10)
+Updating (energy rover2) (50) by 8 decrease
+
+Checking next happening (time 4)
+Deleting (empty rover2store)
+Deleting (at_soil_sample waypoint10)
+Adding (full rover2store)
+Adding (have_soil_analysis rover2 waypoint10)
+Updating (energy rover2) (42) by 3 decrease
+
+Checking next happening (time 5)
+Deleting (at rover2 waypoint10)
+Adding (at rover2 waypoint6)
+Updating (energy rover2) (39) by 8 decrease
+
+Checking next happening (time 6)
+WARNING: (communicate_soil_data rover2 general waypoint10 waypoint6 waypoint9) adds and deletes the literal (available rover2)
+WARNING: (communicate_soil_data rover2 general waypoint10 waypoint6 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover2)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint10)
+Adding (available rover2)
+Updating (energy rover2) (31) by 4 decrease
+
+Checking next happening (time 7)
+Deleting (empty rover0store)
+Deleting (at_soil_sample waypoint5)
+Adding (full rover0store)
+Adding (have_soil_analysis rover0 waypoint5)
+Updating (energy rover0) (40) by 3 decrease
+
+Checking next happening (time 8)
+Deleting (at rover0 waypoint5)
+Adding (at rover0 waypoint4)
+Updating (energy rover0) (37) by 8 decrease
+
+Checking next happening (time 9)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 10)
+WARNING: (communicate_soil_data rover0 general waypoint5 waypoint4 waypoint9) adds and deletes the literal (available rover0)
+WARNING: (communicate_soil_data rover0 general waypoint5 waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint5)
+Adding (available rover0)
+Updating (energy rover0) (29) by 4 decrease
+
+Checking next happening (time 11)
+Deleting (calibrated camera1 rover0)
+Adding (have_image rover0 objective1 low_res)
+Updating (energy rover0) (25) by 1 decrease
+
+Checking next happening (time 12)
+Adding (calibrated camera1 rover0)
+Updating (energy rover0) (24) by 2 decrease
+
+Checking next happening (time 13)
+Deleting (calibrated camera1 rover0)
+Adding (have_image rover0 objective1 high_res)
+Updating (energy rover0) (22) by 1 decrease
+
+Checking next happening (time 14)
+WARNING: (communicate_image_data rover0 general objective1 low_res waypoint4 waypoint9) adds and deletes the literal (available rover0)
+WARNING: (communicate_image_data rover0 general objective1 low_res waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective1 low_res)
+Adding (available rover0)
+Updating (energy rover0) (21) by 6 decrease
+
+Checking next happening (time 15)
+WARNING: (communicate_image_data rover0 general objective1 high_res waypoint4 waypoint9) adds and deletes the literal (available rover0)
+WARNING: (communicate_image_data rover0 general objective1 high_res waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective1 high_res)
+Adding (available rover0)
+Updating (energy rover0) (15) by 6 decrease
+
+Checking next happening (time 16)
+Deleting (at rover3 waypoint4)
+Adding (at rover3 waypoint2)
+Updating (energy rover3) (50) by 8 decrease
+
+Checking next happening (time 17)
+Deleting (empty rover3store)
+Deleting (at_rock_sample waypoint2)
+Adding (full rover3store)
+Adding (have_rock_analysis rover3 waypoint2)
+Updating (energy rover3) (42) by 5 decrease
+
+Checking next happening (time 18)
+Deleting (at rover3 waypoint2)
+Adding (at rover3 waypoint4)
+Updating (energy rover3) (37) by 8 decrease
+
+Checking next happening (time 19)
+Deleting (full rover3store)
+Adding (empty rover3store)
+
+Checking next happening (time 20)
+WARNING: (communicate_rock_data rover3 general waypoint2 waypoint4 waypoint9) adds and deletes the literal (available rover3)
+WARNING: (communicate_rock_data rover3 general waypoint2 waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover3)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint2)
+Adding (available rover3)
+Updating (energy rover3) (29) by 4 decrease
+
+Checking next happening (time 21)
+Deleting (at rover3 waypoint4)
+Adding (at rover3 waypoint1)
+Updating (energy rover3) (25) by 8 decrease
+
+Checking next happening (time 22)
+Deleting (empty rover3store)
+Deleting (at_rock_sample waypoint1)
+Adding (full rover3store)
+Adding (have_rock_analysis rover3 waypoint1)
+Updating (energy rover3) (17) by 5 decrease
+
+Checking next happening (time 23)
+Deleting (full rover3store)
+Adding (empty rover3store)
+
+Checking next happening (time 24)
+Deleting (at rover0 waypoint4)
+Adding (at rover0 waypoint2)
+Updating (energy rover0) (9) by 8 decrease
+
+Checking next happening (time 25)
+Updating (energy rover0) (1) by 20 increase
+Updating (recharges) (0) by 1 increase
+
+Checking next happening (time 26)
+Deleting (empty rover0store)
+Deleting (at_soil_sample waypoint2)
+Adding (full rover0store)
+Adding (have_soil_analysis rover0 waypoint2)
+Updating (energy rover0) (21) by 3 decrease
+
+Checking next happening (time 27)
+Deleting (at rover0 waypoint2)
+Adding (at rover0 waypoint4)
+Updating (energy rover0) (18) by 8 decrease
+
+Checking next happening (time 28)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 29)
+Deleting (at rover0 waypoint4)
+Adding (at rover0 waypoint0)
+Updating (energy rover0) (10) by 8 decrease
+
+Checking next happening (time 30)
+Updating (energy rover0) (2) by 20 increase
+Updating (recharges) (1) by 1 increase
+
+Checking next happening (time 31)
+Deleting (at rover0 waypoint0)
+Adding (at rover0 waypoint4)
+Updating (energy rover0) (22) by 8 decrease
+
+Checking next happening (time 32)
+WARNING: (communicate_soil_data rover0 general waypoint2 waypoint4 waypoint9) adds and deletes the literal (available rover0)
+WARNING: (communicate_soil_data rover0 general waypoint2 waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint2)
+Adding (available rover0)
+Updating (energy rover0) (14) by 4 decrease
+
+Checking next happening (time 33)
+Deleting (at rover0 waypoint4)
+Adding (at rover0 waypoint0)
+Updating (energy rover0) (10) by 8 decrease
+
+Checking next happening (time 34)
+Updating (energy rover0) (2) by 20 increase
+Updating (recharges) (2) by 1 increase
+
+Checking next happening (time 35)
+Deleting (empty rover0store)
+Deleting (at_soil_sample waypoint0)
+Adding (full rover0store)
+Adding (have_soil_analysis rover0 waypoint0)
+Updating (energy rover0) (22) by 3 decrease
+
+Checking next happening (time 36)
+Deleting (at rover0 waypoint0)
+Adding (at rover0 waypoint4)
+Updating (energy rover0) (19) by 8 decrease
+
+Checking next happening (time 37)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 38)
+WARNING: (communicate_soil_data rover0 general waypoint0 waypoint4 waypoint9) adds and deletes the literal (available rover0)
+WARNING: (communicate_soil_data rover0 general waypoint0 waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint0)
+Adding (available rover0)
+Updating (energy rover0) (11) by 4 decrease
+
+Checking next happening (time 39)
+Deleting (at rover2 waypoint6)
+Adding (at rover2 waypoint9)
+Updating (energy rover2) (27) by 8 decrease
+
+Checking next happening (time 40)
+Deleting (full rover2store)
+Adding (empty rover2store)
+
+Checking next happening (time 41)
+Deleting (at rover2 waypoint9)
+Adding (at rover2 waypoint8)
+Updating (energy rover2) (19) by 8 decrease
+
+Checking next happening (time 42)
+Deleting (empty rover2store)
+Deleting (at_soil_sample waypoint8)
+Adding (full rover2store)
+Adding (have_soil_analysis rover2 waypoint8)
+Updating (energy rover2) (11) by 3 decrease
+
+Checking next happening (time 43)
+WARNING: (communicate_soil_data rover2 general waypoint8 waypoint8 waypoint9) adds and deletes the literal (available rover2)
+WARNING: (communicate_soil_data rover2 general waypoint8 waypoint8 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover2)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint8)
+Adding (available rover2)
+Updating (energy rover2) (8) by 4 decrease
+
+Checking next happening (time 44)
+Deleting (at rover3 waypoint1)
+Adding (at rover3 waypoint10)
+Updating (energy rover3) (12) by 8 decrease
+
+Checking next happening (time 45)
+Updating (energy rover3) (4) by 20 increase
+Updating (recharges) (3) by 1 increase
+
+Checking next happening (time 46)
+Deleting (at rover3 waypoint10)
+Adding (at rover3 waypoint1)
+Updating (energy rover3) (24) by 8 decrease
+
+Checking next happening (time 47)
+Deleting (at rover3 waypoint1)
+Adding (at rover3 waypoint4)
+Updating (energy rover3) (16) by 8 decrease
+
+Checking next happening (time 48)
+Deleting (at rover3 waypoint4)
+Adding (at rover3 waypoint0)
+Updating (energy rover3) (8) by 8 decrease
+
+Checking next happening (time 49)
+Updating (energy rover3) (0) by 20 increase
+Updating (recharges) (4) by 1 increase
+
+Checking next happening (time 50)
+Deleting (at rover3 waypoint0)
+Adding (at rover3 waypoint4)
+Updating (energy rover3) (20) by 8 decrease
+
+Checking next happening (time 51)
+WARNING: (communicate_rock_data rover3 general waypoint1 waypoint4 waypoint9) adds and deletes the literal (available rover3)
+WARNING: (communicate_rock_data rover3 general waypoint1 waypoint4 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover3)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint1)
+Adding (available rover3)
+Updating (energy rover3) (12) by 4 decrease
+
+Checking next happening (time 52)
+Deleting (at rover3 waypoint4)
+Adding (at rover3 waypoint0)
+Updating (energy rover3) (8) by 8 decrease
+
+Checking next happening (time 53)
+Updating (energy rover3) (0) by 20 increase
+Updating (recharges) (5) by 1 increase
+
+Checking next happening (time 54)
+Updating (energy rover3) (20) by 20 increase
+Updating (recharges) (6) by 1 increase
+
+Checking next happening (time 55)
+Deleting (at rover3 waypoint0)
+Adding (at rover3 waypoint4)
+Updating (energy rover3) (40) by 8 decrease
+
+Checking next happening (time 56)
+Deleting (at rover3 waypoint4)
+Adding (at rover3 waypoint8)
+Updating (energy rover3) (32) by 8 decrease
+
+Checking next happening (time 57)
+Deleting (empty rover3store)
+Deleting (at_rock_sample waypoint8)
+Adding (full rover3store)
+Adding (have_rock_analysis rover3 waypoint8)
+Updating (energy rover3) (24) by 5 decrease
+
+Checking next happening (time 58)
+WARNING: (communicate_rock_data rover3 general waypoint8 waypoint8 waypoint9) adds and deletes the literal (available rover3)
+WARNING: (communicate_rock_data rover3 general waypoint8 waypoint8 waypoint9) adds and deletes the literal (channel_free general)
+Deleting (available rover3)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint8)
+Adding (available rover3)
+Updating (energy rover3) (19) by 4 decrease
+Plan executed successfully - checking goal
+Plan valid
+Final value: 7 
+
+Successful plans:
+Value: 7
+ /home/jovyan/Desktop/pddl-falsification-llm-problems/results/nominal/instance-15.plan 7 
+

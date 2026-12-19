@@ -2,18 +2,19 @@
 \toprule
 Feature (initial-state change) & Fail. & \% & Plan first fails at & Pos. & Rec. & Unrec. & Unk. \\
 \midrule
-remove can\_traverse used by plan & 225 & 18 & navigate 225 & 0.25 & 85 & 140 & 0 \\
-remove visible used by communicate & 221 & 18 & communicate\_soil\_data 127; communicate\_image\_data 72; communicate\_rock\_data 14 & 0.38 & 207 & 9 & 5 \\
-lower energy below plan need & 214 & 17 & navigate 78; calibrate 34; sample\_rock 24 & 0.4 & 162 & 32 & 20 \\
-remove at\_soil\_sample used by plan & 158 & 13 & sample\_soil 158 & 0.38 & 0 & 158 & 0 \\
-remove at\_rock\_sample used by plan & 126 & 10 & sample\_rock 126 & 0.42 & 0 & 126 & 0 \\
-remove on\_board used by plan & 103 & 8 & calibrate 103 & 0.1 & 33 & 61 & 9 \\
-remove equipped\_for\_imaging used by plan & 102 & 8 & calibrate 102 & 0.08 & 46 & 45 & 11 \\
-remove equipped\_for\_soil\_analysis used by plan & 36 & 3 & sample\_soil 36 & 0.17 & 18 & 17 & 1 \\
-remove equipped\_for\_rock\_analysis used by plan & 23 & 2 & sample\_rock 23 & 0.42 & 3 & 20 & 0 \\
-remove in\_sun where plan recharges & 17 & 1 & recharge 17 & 0.92 & 17 & 0 & 0 \\
-remove visible used by navigate & 13 & 1 & navigate 9; communicate\_soil\_data 3; communicate\_image\_data 1 & 0.32 & 5 & 8 & 0 \\
+remove can\_traverse used by plan & 341 & 19 & navigate 341 & 0.09 & 148 & 175 & 18 \\
+remove visible used by communicate & 294 & 16 & communicate\_soil\_data 181; communicate\_image\_data 73; communicate\_rock\_data 32 & 0.35 & 262 & 9 & 23 \\
+lower energy below plan need & 293 & 16 & navigate 131; sample\_rock 37; calibrate 36 & 0.29 & 214 & 47 & 32 \\
+remove at\_soil\_sample used by plan & 237 & 13 & sample\_soil 237 & 0.24 & 0 & 237 & 0 \\
+remove at\_rock\_sample used by plan & 190 & 10 & sample\_rock 190 & 0.4 & 0 & 190 & 0 \\
+remove on\_board used by plan & 159 & 9 & calibrate 159 & 0.08 & 89 & 61 & 9 \\
+remove equipped\_for\_imaging used by plan & 133 & 7 & calibrate 133 & 0.07 & 77 & 45 & 11 \\
+remove in\_sun where plan recharges & 57 & 3 & recharge 56; take\_image 1 & 0.63 & 41 & 0 & 16 \\
+remove equipped\_for\_soil\_analysis used by plan & 51 & 3 & sample\_soil 51 & 0.17 & 30 & 17 & 4 \\
+remove equipped\_for\_rock\_analysis used by plan & 41 & 2 & sample\_rock 41 & 0.42 & 7 & 34 & 0 \\
+remove visible used by navigate & 19 & 1 & navigate 10; communicate\_rock\_data 5; communicate\_soil\_data 3 & 0.25 & 11 & 8 & 0 \\
+remove supports used by plan & 8 & 0 & take\_image 6; calibrate 2 & 0.17 & 6 & 2 & 0 \\
 remove calibration\_target used by plan & 6 & 0 & calibrate 6 & 0.09 & 3 & 2 & 1 \\
-remove supports used by plan & 6 & 0 & take\_image 4; calibrate 2 & 0.17 & 4 & 2 & 0 \\
+remove visible\_from used by plan & 1 & 0 & take\_image 1 & 0.19 & 0 & 0 & 1 \\
 \bottomrule
 \end{tabular}
