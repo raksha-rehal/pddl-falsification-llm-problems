@@ -11,8 +11,10 @@ so that a correct ("nominal") plan fails. The plan validator VAL checks every an
 ## Reproduce the results (no GPU)
 
 You need Linux, Python 3.12 or newer, `git`, `curl`, `cmake`, `make`, a C/C++ compiler, `flex`, `bison` and `patch`.
+On Ubuntu or Debian, the first command below installs the build tools. On Windows, use WSL.
 
 ```bash
+sudo apt install git curl cmake build-essential flex bison patch
 pip install matplotlib==3.10.9
 bash scripts/setup_tools.sh   # downloads and builds VAL and Metric-FF into tools/ (about 1 minute)
 bash scripts/reproduce.sh     # about 1.5 minutes
